@@ -1,0 +1,119 @@
+{
+ "reel": "dodge",
+ "style": "punch",
+ "voice": "hook",
+ "series": "AI LEARNS DODGE, PART 2",
+ "constants": [
+  100,
+  6,
+  83,
+  0,
+  2
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "100 AIs DODGE ROCKS.",
+    "THEN I ADD A STORM."
+   ],
+   "stat": "26 / 100",
+   "say": "A hundred AIs learn to dodge. Then I add a storm.",
+   "cap": "Gen 1: 26 of 100 survive."
+  },
+  {
+   "gen": 2,
+   "head": [
+    "GEN 2.",
+    "83 SURVIVE."
+   ],
+   "stat": "83 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen two, eighty three survive.",
+   "cap": "Gen 2: 83. Nearly solved.",
+   "sfx": {
+    "text": "83 / 100!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.6
+   }
+  },
+  {
+   "gen": 3,
+   "head": [
+    "ROCK STORM.",
+    "0 SURVIVE."
+   ],
+   "stat": "0 / 100",
+   "stat_col": "RED",
+   "say": "Gen three, I add the storm. Zero survive.",
+   "cap": "Rock storm. Every AI dies.",
+   "sfx": {
+    "text": "ROCK STORM!",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.0
+   }
+  },
+  {
+   "gen": 8,
+   "head": [
+    "GEN 8.",
+    "STILL 0."
+   ],
+   "stat": "0 / 100",
+   "stat_col": "RED",
+   "say": "Six generations in a row, zero.",
+   "cap": "6 generations. Not one survivor."
+  },
+  {
+   "gen": 9,
+   "head": [
+    "GEN 9.",
+    "1 SURVIVES."
+   ],
+   "stat": "1 / 100",
+   "say": "Gen nine, one survives.",
+   "cap": "Gen 9: the first one makes it."
+  },
+  {
+   "gen": 20,
+   "head": [
+    "GEN 20.",
+    "29 SURVIVE."
+   ],
+   "stat": "29 / 100",
+   "say": "Gen twenty, twenty nine.",
+   "cap": "Gen 20: 29 live through the storm."
+  },
+  {
+   "gen": 43,
+   "head": [
+    "GEN 43.",
+    "40 SURVIVE."
+   ],
+   "stat": "40 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen forty three, forty. Their best since the storm.",
+   "cap": "Gen 43: 40. Best since the storm."
+  }
+ ],
+ "end": [
+  "Part 2.",
+  "83 before.",
+  "40 after."
+ ],
+ "end_say": "Is 40 a comeback, or a failure? Comment.",
+ "post": {
+  "title": "83 of my AIs dodged every rock. I added a storm. 0 for 6 generations",
+  "caption": "A rock storm took my AIs from 83 survivors to 0. Gen 1: 26 of 100 dodged every rock. Gen 2: 83. At gen 3 I added a rock storm and not one survived, 6 generations in a row. Gen 9: 1 survived. Gen 20: 29. Gen 43: 40, their best since the storm. Gen 60: 32. Each AI is a small neural network; the best dodgers each generation get copied with small mutations, and nobody tells them how to move.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "dodge",
+   "shipwithpip"
+  ],
+  "pinned": "Each AI is a tiny neural net steering left or right. Every generation the best dodgers get copied with random mutations. At gen 3 the rock storm starts and they have to relearn from zero.",
+  "notes": "Seed 3138. Per-gen survivors of 100: 1:26 2:83 3:0 4:0 5:0 6:0 7:0 8:0 9:1 11:10 20:29 43:40 60:32. Storm at gen 3. Gens 3 to 8 at 0 = 6 gens. 83 - 0 = 83 lost. Best after storm 40 at gen 43. Idea test: question yes, reaction yes, unrealistic yes (83 to 0), relatable no = 3 of 4."
+ }
+}
