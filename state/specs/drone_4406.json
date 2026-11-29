@@ -1,0 +1,105 @@
+{
+ "reel": "drone",
+ "style": "punch",
+ "voice": "none",
+ "series": "AI LEARNS TO FLY, PART 3",
+ "constants": [
+  39,
+  3
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "0 DRONES FINISH.",
+    "THEN I HALVE THE RINGS."
+   ],
+   "stat": "0 DONE",
+   "say": "AI drones learn this course. Then I halve the rings.",
+   "cap": "Gen 1: zero drones finish."
+  },
+  {
+   "gen": 9,
+   "head": [
+    "GEN 9.",
+    "25 MAKE IT."
+   ],
+   "stat": "25 DONE",
+   "say": "By gen 9, twenty five drones finish.",
+   "cap": "Gen 9: 25 finish the course."
+  },
+  {
+   "gen": 41,
+   "head": [
+    "GEN 41.",
+    "41 FINISH."
+   ],
+   "stat": "41 DONE",
+   "stat_col": "GREEN",
+   "say": "Gen 41 is their best run yet.",
+   "cap": "Gen 41: best yet, 41 finish."
+  },
+  {
+   "gen": 42,
+   "head": [
+    "RINGS HALVED.",
+    "2 LEFT."
+   ],
+   "stat": "2 DONE",
+   "stat_col": "RED",
+   "say": "Then I halve the rings. Only two make it.",
+   "cap": "Half the ring size. 39 fewer finish.",
+   "sfx": {
+    "text": "-39",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 45,
+   "head": [
+    "3 GENS LATER.",
+    "12 ADAPT."
+   ],
+   "stat": "12 DONE",
+   "say": "Three generations later, twelve have adapted.",
+   "cap": "Gen 45: 12 squeeze through."
+  },
+  {
+   "gen": 59,
+   "head": [
+    "GEN 59.",
+    "THEY CAME BACK."
+   ],
+   "stat": "24 DONE",
+   "stat_col": "GREEN",
+   "say": "By gen 59, twenty four fly through rings half the size.",
+   "cap": "Gen 59: 24 through tiny rings.",
+   "sfx": {
+    "text": "24!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.6
+   }
+  }
+ ],
+ "end": [
+  "Part 3.",
+  "Big rings: 41.",
+  "Half rings: 24."
+ ],
+ "end_say": "Should I shrink the rings again or add wind? Comment.",
+ "post": {
+  "title": "My AI drones mastered the course. I halved the rings.",
+  "caption": "My AI drones mastered the course, so I halved the rings. Gen 1: 0 finished. By gen 41, 41 drones finished. I halved the rings at gen 42 and only 2 made it, 39 fewer. 3 generations later 12 had adapted, and by gen 59, 24 were flying through rings half the size. No instructions, just evolution: each generation the best fliers are copied with small random tweaks.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "drone",
+   "shipwithpip"
+  ],
+  "pinned": "Every generation the drones that get furthest through the rings survive and get copied with small random mutations. Nobody tells them how to fly.",
+  "notes": "Seed 4406. done per gen: g1 0, g9 25, g41 41 (phase 0 peak), g42 2 (rings halved, phase 1), g45 12, g59 24, g73 21. Derived: 41 - 2 = 39; 45 - 42 = 3. Idea test: relatable no, question yes, reaction yes, unrealistic yes = 3 of 4."
+ }
+}
