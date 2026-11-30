@@ -11,6 +11,7 @@ Plan from Ansh, Nov 25 2026 (audit: https://claude.ai/artifact/BrVQeB76XyjkXbiUf
 ## Steps
 1. `cd /home/claude/shipwithpip && bash tools/setup.sh && python3 tools/sim.py plan` gives sim, series part, voice mode, used seeds, earlier topics, review_due. Never make a sim in `retired`.
 2. If `review_due`: section Review below, then continue.
+2b. Vote count (Ansh, Nov 30 2026, engagement plan; skip if the last reel had no vote line): the last posted reel asked "Next: A or B?" (A = this run's `plan` sim, B = the sim after it in `sim_rotation`). Get its `commentCount` from free `vidiq_instagram_owner_insights` (mode reels, limit 3). Only if it is 1+, call `vidiq_instagram_comment_list` once on its permalink (5 credits, first page only) and count comments naming A or B. If B wins outright, swap A and B in `state/state.json` `sim_rotation` and rerun `plan`. Tie, no votes or no comments: A. Say "you picked" on screen only when B won by votes.
 3. `python3 tools/sim.py seeds SIM 3` prints one arc line per fresh seed (stats + per-gen numbers). Pick an arc that starts low, climbs, pays off, has the twist (hoops moves the hoop, maze blocks, dodge adds rocks, pole pushes, moon doubles gravity, drone halves rings, keepups adds a ball, hunt lets prey learn, password stalls), and tells a different story from `earlier_topics`. None good: one more call with 3 new seeds, then switch to the next sim in rotation (set `sim_index`). `shortcut`/`drone` need `--record g1,g2,..` on build.
 4. Write `/tmp/spec.json` (punch style, keys below) from the arc numbers only.
 5. `python3 tools/sim.py build SIM SEED /tmp/spec.json [--kw ..] [--record ..]` (about 2 min) renders and prints `ok`, duration, issues; then Read `/tmp/sheet.png`: text not overflowing, arena not empty, counters match. Fix the spec and rebuild if not ok.
@@ -27,14 +28,19 @@ Plan from Ansh, Nov 25 2026 (audit: https://claude.ai/artifact/BrVQeB76XyjkXbiUf
             "say": "A hundred AIs learn this shot. Then I move the hoop.", "cap": "100 AIs. Never shot a ball. Gen 1: 2 in."},
            {"gen": 8, "head": ["100 AIs.", "1 HOOP."], "stat": "93 / 100", "stat_col": "GREEN", "say": "...", "cap": "Gen 8: 93/100. Solved.",
             "sfx": {"text": "93 / 100!", "col": "LIME", "burst": "GREEN", "t": 1.6}}],
- "end": ["Part 3.", "100 AIs.", "0 instructions."], "end_say": "<either/or question about this reel>? Comment.",
- "post": {"title": "...", "caption": "<second hook line>. <what happened with real numbers>. <what the algorithm is>.",
+ "end": ["Part 3.", "93 / 100.", "Maze or drone?"], "end_say": "Next: maze or drone? Comment one.",
+ "post": {"title": "...", "caption": "<hook line>. <the payoff number>.",
           "tags": ["ai", "machinelearning", "<sim word>", "shipwithpip"], "pinned": "<how the sim works>",
           "notes": "Seed N. Per-gen numbers. Derived arithmetic. Idea test: relatable/question/reaction/unrealistic = x of 4."}}
 ```
 - 6 to 8 beats plus the end; reel 20 to 35 s (`beat_max` 3.6 default; lower it or drop a beat if longer).
 - Beat 1 = gen 1 (the swarm, from frame 1); its `head` is the hook: specific number or twist, a stranger gets it in under 5 s, passes 2 of 4 (relatable, raises a question, provokes a reaction, seems unrealistic). Its `say` is the only voiced line in `hook` mode (under 12 words).
 - `cap` 8 words or fewer, carries the story; `say` is still required on every beat (checked). No beat that only repeats a number; one `sfx` on the payoff and one on the twist.
+- Engagement rules (Ansh, Nov 30 2026: views fine, likes 0.37%, 1 comment in 12 reels):
+  - Predict first: beat 1 `cap` asks for a guess before the reveal, e.g. "Guess the gen they solve it." The payoff beat `cap` names the answer, e.g. "Gen 8. Did you guess it?"
+  - Vote last: `end_say` is exactly "Next: <A> or <B>? Comment one." with A = the next sim in `sim_rotation` after this run, B = the one after that (both not retired). The end card's last line is "<A> or <B>?". Never offer anything step 2b cannot deliver.
+  - Pick a side, not an opinion: when the arc allows, beat 1 or end may ask a two-sided question (AI vs human, comeback vs failure) but the vote line stays last.
+  - Short caption: `post.caption` is 1 or 2 sentences (the hook plus the payoff number), no gen-by-gen list; the full numbers stay in `post.notes`.
 - Series part N from `plan`; each part should be harder or different from the last (new twist outcome, bigger `--kw npop=` only if the arc still works, different seed). Caption tags 3 to 5. Never promise anything the pipeline will not do.
 
 ## Review (every 48 h, free tools only)
