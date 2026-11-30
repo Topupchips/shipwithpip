@@ -1,0 +1,110 @@
+{
+ "reel": "snake",
+ "style": "punch",
+ "voice": "none",
+ "series": "AI LEARNS SNAKE, PART 2",
+ "constants": [
+  16,
+  0,
+  6,
+  10,
+  14,
+  2,
+  1000
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "16 AI SNAKES.",
+    "0 HAVE EVER EATEN."
+   ],
+   "stat": "0 / 16",
+   "say": "Sixteen AI snakes. None has ever eaten an apple.",
+   "cap": "Game 1: 0 of 16 eat."
+  },
+  {
+   "gen": 30,
+   "head": [
+    "GAME 30.",
+    "10 EAT."
+   ],
+   "stat": "10 / 16",
+   "say": "Game thirty, ten of them eat.",
+   "cap": "Game 30: 6 still starve."
+  },
+  {
+   "gen": 150,
+   "head": [
+    "GAME 150.",
+    "BEST: 23."
+   ],
+   "stat": "14 / 16",
+   "say": "Game 150, 14 eat. The best gets 23.",
+   "cap": "Game 150: one snake eats 23."
+  },
+  {
+   "gen": 500,
+   "head": [
+    "GAME 500.",
+    "ALL 16 EAT."
+   ],
+   "stat": "16 / 16",
+   "stat_col": "GREEN",
+   "say": "Game five hundred, all sixteen eat.",
+   "cap": "Game 500: not one snake starves.",
+   "sfx": {
+    "text": "16 / 16!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 500,
+   "head": [
+    "NEW RECORD:",
+    "41 APPLES."
+   ],
+   "stat": "41",
+   "stat_col": "GREEN",
+   "say": "And one snake eats forty one.",
+   "cap": "Best snake: 41 apples."
+  },
+  {
+   "gen": 1500,
+   "head": [
+    "1000 MORE GAMES.",
+    "BEST: 40."
+   ],
+   "stat": "40",
+   "stat_col": "RED",
+   "say": "A thousand more games. The best eats forty.",
+   "cap": "1000 more games. No new record.",
+   "sfx": {
+    "text": "40 < 41",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.2
+   }
+  }
+ ],
+ "end": [
+  "Part 2.",
+  "0 of 16.",
+  "Then 16 of 16."
+ ],
+ "end_say": "Did 1000 more games help, or was 41 the limit? Comment.",
+ "post": {
+  "title": "16 AI snakes had never eaten an apple. By game 500, all 16 did",
+  "caption": "My 16 AI snakes went from 0 apples to a record of 41. Game 1: 0 of 16 ate anything. Game 30: 10 ate, best 8. Game 150: 14 ate, best 23. Game 500: all 16 ate and one snake hit 41. Then 1000 more games and the best was 40. Each snake is a small neural network; the best players get copied with small mutations, and nobody tells them where the apple is.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "snake",
+   "shipwithpip"
+  ],
+  "pinned": "Each snake is a tiny neural net choosing up, down, left or right. After each round the best snakes get copied with random mutations. Nobody programs the moves.",
+  "notes": "Seed 3821. Checkpoints (games): 1, 30, 150, 500, 1500. Snakes eating of 16: 0, 10, 14, 16, 16 (zeros 16, 6, 2, 0, 0). Best: 0, 8, 23, 41, 40. 16 - 6 = 10, 16 - 2 = 14, 1500 - 500 = 1000. Idea test: relatable yes (snake), question yes, reaction yes, unrealistic no = 3 of 4."
+ }
+}
