@@ -1,0 +1,108 @@
+{
+ "reel": "hunt",
+ "style": "punch",
+ "voice": "hook",
+ "series": "AI LEARNS HUNT, PART 3",
+ "constants": [
+  2,
+  17,
+  9
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "AI WOLVES VS AI RABBITS.",
+    "GEN 1: 18 CATCHES."
+   ],
+   "stat": "18",
+   "say": "My AI wolves hunt. Then I let their prey learn too.",
+   "cap": "Guess who wins: wolves or rabbits?"
+  },
+  {
+   "gen": 4,
+   "head": [
+    "GEN 4.",
+    "THEY GET WORSE."
+   ],
+   "stat": "12",
+   "stat_col": "RED",
+   "say": "Gen four, they get worse.",
+   "cap": "Gen 4: down to 12 catches."
+  },
+  {
+   "gen": 16,
+   "head": [
+    "GEN 16.",
+    "24 CATCHES."
+   ],
+   "stat": "24",
+   "say": "Gen sixteen, twenty four catches.",
+   "cap": "Gen 16: the wolves figured it out."
+  },
+  {
+   "gen": 19,
+   "head": [
+    "PEAK: 26.",
+    "NOW RABBITS LEARN."
+   ],
+   "stat": "26",
+   "stat_col": "GREEN",
+   "say": "Gen nineteen, twenty six. Now the rabbits learn too.",
+   "cap": "Gen 19: rabbits start learning.",
+   "sfx": {
+    "text": "RABBITS LEARN",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 23,
+   "head": [
+    "GEN 23.",
+    "RABBITS ESCAPE."
+   ],
+   "stat": "14",
+   "stat_col": "RED",
+   "say": "Gen twenty three, only fourteen.",
+   "cap": "Gen 23: catches almost halved."
+  },
+  {
+   "gen": 36,
+   "head": [
+    "GEN 36.",
+    "9 CATCHES."
+   ],
+   "stat": "9",
+   "stat_col": "GREEN",
+   "say": "Gen thirty six, nine. Half of gen one.",
+   "cap": "Rabbits win. Did you guess it?",
+   "sfx": {
+    "text": "RABBITS WIN",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.4
+   }
+  }
+ ],
+ "end": [
+  "Part 3.",
+  "26 down to 9.",
+  "Shortcut or keepups?"
+ ],
+ "end_say": "Next: shortcut or keepups? Comment one.",
+ "post": {
+  "title": "My AI wolves hit 26 catches. Then the rabbits learned and it fell to 9",
+  "caption": "My AI wolves hit 26 catches. Then I let the rabbits learn and it fell to 9, half of gen 1.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "wolves",
+   "hunt",
+   "shipwithpip"
+  ],
+  "pinned": "Wolves and rabbits are tiny neural nets. After each generation the best get copied with random mutations. From gen 19 the rabbits evolve too. Nobody programs the moves.",
+  "notes": "Seed 2607. Catches per gen: 1:18, 4:12, 16:24, 19:26 (prey learning starts), 23:14, 30:10, 36:9. 26 - 9 = 17, 18 / 2 = 9. Idea test: relatable yes (wolves vs rabbits), question yes (who wins), reaction yes, unrealistic no = 3 of 4."
+ }
+}
