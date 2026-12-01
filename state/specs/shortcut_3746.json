@@ -1,0 +1,111 @@
+{
+ "reel": "shortcut",
+ "style": "punch",
+ "voice": "none",
+ "series": "AI LEARNS SHORTCUT, PART 2",
+ "constants": [
+  100,
+  1,
+  2,
+  3,
+  4,
+  0,
+  20,
+  40,
+  37
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "100 AI CARS.",
+    "1 SHORTCUT."
+   ],
+   "stat": "1 / 100",
+   "say": "A hundred AI cars race. One takes the shortcut.",
+   "cap": "Guess: how many take it by gen 40?"
+  },
+  {
+   "gen": 2,
+   "head": [
+    "GEN 2.",
+    "2 CUT THROUGH."
+   ],
+   "stat": "2 / 100",
+   "say": "Gen two. Two cars cut through.",
+   "cap": "Gen 2: twice as many shortcut cars."
+  },
+  {
+   "gen": 3,
+   "head": [
+    "GEN 3.",
+    "3 LAPS."
+   ],
+   "stat": "1 / 100",
+   "say": "Gen three. Three laps, one shortcut car left.",
+   "cap": "Gen 3: 3 laps. Only 1 cuts."
+  },
+  {
+   "gen": 4,
+   "head": [
+    "GEN 4.",
+    "NOBODY CUTS."
+   ],
+   "stat": "0 / 100",
+   "stat_col": "RED",
+   "say": "Gen four. Four laps. Nobody takes it.",
+   "cap": "Gen 4: 4 laps, 0 shortcuts.",
+   "sfx": {
+    "text": "0 / 100",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 20,
+   "head": [
+    "THE BEST CAR",
+    "NEVER TOOK IT."
+   ],
+   "stat": "0 / 100",
+   "say": "Gen twenty. The best car never once took it.",
+   "cap": "Gen 20: the winner never cut."
+  },
+  {
+   "gen": 40,
+   "head": [
+    "GEN 40.",
+    "STILL ZERO."
+   ],
+   "stat": "0 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen forty. Zero for thirty seven gens straight.",
+   "cap": "Zero. 37 gens straight. Did you guess?",
+   "sfx": {
+    "text": "37 GENS AT 0!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.6
+   }
+  }
+ ],
+ "end": [
+  "Part 2.",
+  "0 / 100.",
+  "Keepups or password?"
+ ],
+ "end_say": "Next: keepups or password? Comment one.",
+ "post": {
+  "title": "100 AI cars found a shortcut. By gen 4, none took it",
+  "caption": "100 AI cars found a shortcut, then evolution dropped it. From gen 4 to gen 40: 0 of 100 took it.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "racing",
+   "shipwithpip"
+  ],
+  "pinned": "100 cars, each driven by a small neural net. Every generation the cars that get furthest are copied with small mutations. A gap in the wall is a shortcut; none of the best cars ever used it.",
+  "notes": "Seed 3746. Cars using shortcut per gen: g1 1, g2 2, g3 1, g4 to g40 0. Best car never used it (top_used False all 40 gens). Laps: g1 2, g2 2, g3 3, g4 to g40 4. Derived: gens 4 to 40 inclusive = 37 gens at 0. Population 100. Idea test: relatable yes, question yes, reaction yes, unrealistic no = 3 of 4."
+ }
+}
