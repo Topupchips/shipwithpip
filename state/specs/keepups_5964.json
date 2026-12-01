@@ -1,0 +1,117 @@
+{
+ "reel": "keepups",
+ "style": "punch",
+ "voice": "hook",
+ "series": "AI LEARNS KEEPUPS, PART 4",
+ "constants": [
+  100,
+  8,
+  15,
+  21,
+  13
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "100 AIs. 1 BALL.",
+    "THEN I ADD A 2ND."
+   ],
+   "stat": "1 / 100",
+   "say": "A hundred AIs learn to juggle a ball. Then I add a second ball.",
+   "cap": "Guess the gen one beats two balls."
+  },
+  {
+   "gen": 4,
+   "head": [
+    "LEARNING.",
+    "1 BALL."
+   ],
+   "stat": "21 / 100",
+   "say": "By gen four, twenty one keep it up.",
+   "cap": "Gen 4: 21 keep it up."
+  },
+  {
+   "gen": 7,
+   "head": [
+    "ALMOST",
+    "MASTERED."
+   ],
+   "stat": "58 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen seven, fifty eight.",
+   "cap": "Gen 7: 58 of 100. Then this."
+  },
+  {
+   "gen": 8,
+   "head": [
+    "2 BALLS.",
+    "0 SURVIVE."
+   ],
+   "stat": "0 / 100",
+   "say": "Second ball. Zero survive.",
+   "cap": "Gen 8: second ball. All 100 drop.",
+   "sfx": {
+    "text": "2 BALLS!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.2
+   }
+  },
+  {
+   "gen": 15,
+   "head": [
+    "8 GENS.",
+    "STILL 0."
+   ],
+   "stat": "0 / 100",
+   "say": "Eight generations. Still zero.",
+   "cap": "Gen 15: still zero."
+  },
+  {
+   "gen": 16,
+   "head": [
+    "FIRST ONE.",
+    "BOTH BALLS UP."
+   ],
+   "stat": "1 / 100",
+   "say": "Gen sixteen, the first one.",
+   "cap": "Gen 16. Did you guess it?"
+  },
+  {
+   "gen": 29,
+   "head": [
+    "0 TO 13.",
+    "2 BALLS."
+   ],
+   "stat": "13 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen twenty nine, thirteen juggle both.",
+   "cap": "Gen 29: 13 juggle both.",
+   "sfx": {
+    "text": "13 / 100!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.6
+   }
+  }
+ ],
+ "end": [
+  "Part 4.",
+  "0 to 13.",
+  "Password or pole?"
+ ],
+ "end_say": "Next: password or pole? Comment one.",
+ "post": {
+  "title": "I gave 100 AIs a second ball. 0 survived, then 13 did",
+  "caption": "100 AIs learned keepups, then I added a second ball and all 100 dropped. By gen 29, 13 could juggle both.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "keepups",
+   "shipwithpip"
+  ],
+  "pinned": "Each AI is a small neural net that moves a paddle. Every generation the best keepers breed the next 100. At gen 8 a second ball drops in.",
+  "notes": "Seed 5964. Survivors of 100: g1 1, g2 2, g3 9, g4 21, g5 37, g6 34, g7 58; second ball at g8: g8 to g15 0, g16 1, g18 2, g21 4, g23 5, g26 6, g28 10, g29 13, then 10 to 13 through g42. Derived: g8 to g15 = 8 gens at zero; 29 - 8 = 21 gens with two balls to reach 13. Idea test: relatable/question/reaction/unrealistic = 3 of 4 (question, reaction, relatable)."
+ }
+}

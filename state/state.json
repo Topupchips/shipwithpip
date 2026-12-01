@@ -3,7 +3,7 @@
   "cycle": [
     "sim"
   ],
-  "cycle_index": 12,
+  "cycle_index": 13,
   "sim_rotation": [
     "pole",
     "moon",
@@ -20,7 +20,7 @@
     "keepups",
     "password"
   ],
-  "sim_index": 12,
+  "sim_index": 13,
   "account": {
     "platform": "INSTAGRAM",
     "username": "shipwithpip",
@@ -50,7 +50,7 @@
     "hook",
     "none"
   ],
-  "voice_index": 12,
+  "voice_index": 13,
   "style": "punch",
   "paused_formats": [
     "whatif",
