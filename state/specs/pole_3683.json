@@ -1,0 +1,120 @@
+{
+ "reel": "pole",
+ "style": "punch",
+ "voice": "hook",
+ "series": "AI LEARNS POLE, PART 5",
+ "constants": [
+  50,
+  42,
+  1,
+  41,
+  40,
+  8,
+  6
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "50 AIs. 0 BALANCE.",
+    "THEN I SHOVE THEM."
+   ],
+   "stat": "0 / 50",
+   "say": "Fifty AIs learn to balance a pole. Then I shove them.",
+   "cap": "Guess how fast they recover."
+  },
+  {
+   "gen": 5,
+   "head": [
+    "GEN 5.",
+    "9 STAY UP."
+   ],
+   "stat": "9 / 50",
+   "say": "Gen five, nine stay up.",
+   "cap": "Gen 5: 9 poles stay up."
+  },
+  {
+   "gen": 9,
+   "head": [
+    "GEN 9.",
+    "42 STAY UP."
+   ],
+   "stat": "42 / 50",
+   "stat_col": "GREEN",
+   "say": "Gen nine, forty two.",
+   "cap": "8 gens to reach 42."
+  },
+  {
+   "gen": 10,
+   "head": [
+    "I SHOVE.",
+    "1 SURVIVES."
+   ],
+   "stat": "1 / 50",
+   "stat_col": "RED",
+   "say": "Gen ten, I shove every cart. One survives.",
+   "cap": "The shove: 41 poles fall.",
+   "sfx": {
+    "text": "SHOVE!",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.0
+   }
+  },
+  {
+   "gen": 13,
+   "head": [
+    "GEN 13.",
+    "19 ADAPT."
+   ],
+   "stat": "19 / 50",
+   "say": "Gen thirteen, nineteen adapt.",
+   "cap": "Gen 13: 19 hold through it."
+  },
+  {
+   "gen": 14,
+   "head": [
+    "GEN 14.",
+    "34 HOLD."
+   ],
+   "stat": "34 / 50",
+   "say": "Gen fourteen, thirty four.",
+   "cap": "Gen 14: 34. Almost back."
+  },
+  {
+   "gen": 16,
+   "head": [
+    "GEN 16.",
+    "40 HOLD."
+   ],
+   "stat": "40 / 50",
+   "stat_col": "GREEN",
+   "say": "Gen sixteen, forty. Back in six generations.",
+   "cap": "6 gens. Did you guess it?",
+   "sfx": {
+    "text": "40 / 50!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.4
+   }
+  }
+ ],
+ "end": [
+  "Part 5.",
+  "1 to 40 in 6 gens.",
+  "Moon or flappy?"
+ ],
+ "end_say": "Next: moon or flappy? Comment one.",
+ "post": {
+  "title": "I shoved 42 balancing AIs down to 1. They came back in 6 gens",
+  "caption": "My AIs took 8 generations to learn to balance, then one shove dropped 42 to 1. They were back to 40 in 6 generations.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "cartpole",
+   "shipwithpip"
+  ],
+  "pinned": "Each cart is driven by a small neural network that sees the pole angle and decides which way to push. No one tells it how. The carts that keep the pole up longest get copied with random mutations into the next generation, and from gen 10 every cart gets shoved.",
+  "notes": "Seed 3683, push_at 10, final 16. Per gen surv: 0,0,0,2,9,27,34,36,42 | push 1,3,6,19,34,34,40. Derived: 42 - 1 = 41 fell; gen 9 - gen 1 = 8 gens to learn; gen 16 - gen 10 = 6 gens to recover. Idea test: relatable yes, question yes, reaction yes, unrealistic no = 3 of 4."
+ }
+}
