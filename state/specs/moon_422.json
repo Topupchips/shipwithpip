@@ -1,0 +1,123 @@
+{
+ "reel": "moon",
+ "style": "punch",
+ "voice": "none",
+ "series": "AI LEARNS TO LAND, PART 4",
+ "constants": [
+  100,
+  7,
+  42,
+  8
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "100 AI PROBES.",
+    "I DOUBLE GRAVITY."
+   ],
+   "stat": "4 / 100",
+   "say": "A hundred AI probes learn to hit the Moon. Then I double gravity.",
+   "cap": "Gen 1: 4 hit. Guess the comeback gen."
+  },
+  {
+   "gen": 4,
+   "head": [
+    "THEY'RE",
+    "LEARNING."
+   ],
+   "stat": "43 / 100",
+   "say": "By gen four, forty three land the shot.",
+   "cap": "Gen 4: 43 of 100 hit."
+  },
+  {
+   "gen": 8,
+   "head": [
+    "90 / 100.",
+    "TOO EASY?"
+   ],
+   "stat": "90 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen eight. Ninety out of a hundred.",
+   "cap": "Gen 8: 90 hit. Time for my twist.",
+   "sfx": {
+    "text": "90 / 100!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 9,
+   "head": [
+    "GRAVITY",
+    "X2."
+   ],
+   "stat": "0 / 100",
+   "stat_col": "RED",
+   "say": "I double gravity. Zero hit.",
+   "cap": "Gravity doubled. Every probe falls short.",
+   "sfx": {
+    "text": "0 / 100",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.2
+   }
+  },
+  {
+   "gen": 11,
+   "head": [
+    "8 TO 50",
+    "IN 1 GEN."
+   ],
+   "stat": "50 / 100",
+   "say": "Then they jump from eight to fifty in one generation.",
+   "cap": "Gen 10: 8. Gen 11: 50."
+  },
+  {
+   "gen": 14,
+   "head": [
+    "ALMOST",
+    "BACK."
+   ],
+   "stat": "79 / 100",
+   "say": "Seventy nine by gen fourteen.",
+   "cap": "Gen 14: 79. Still under 90."
+  },
+  {
+   "gen": 17,
+   "head": [
+    "97 / 100.",
+    "BETTER THAN BEFORE."
+   ],
+   "stat": "97 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen seventeen. Ninety seven. Seven more than before the twist.",
+   "cap": "Gen 17: 97. Did you guess it?",
+   "sfx": {
+    "text": "97 / 100!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.6
+   }
+  }
+ ],
+ "end": [
+  "Part 4.",
+  "0 to 97.",
+  "Flappy or walk?"
+ ],
+ "end_say": "Next: flappy or walk? Comment one.",
+ "post": {
+  "title": "I doubled gravity and 0 AI probes hit the Moon. Gen 17: 97",
+  "caption": "I doubled gravity and 0 of 100 AI probes hit the Moon. 8 generations later, 97 did.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "moon",
+   "shipwithpip"
+  ],
+  "pinned": "Each probe is a tiny neural net picking launch angle and power. The best ones each generation get copied with small mutations. At gen 9 I doubled the Moon's gravity.",
+  "notes": "Seed 422. Hits per gen of 100: g1 4, g2 23, g3 39, g4 43, g5 63, g6 72, g7 84, g8 90, gravity x2 at g9: 0, g10 8, g11 50, g12 62, g13 74, g14 79, g15 80, g16 82, g17 97. Derived: 97 - 90 = 7, 50 - 8 = 42, 17 - 9 = 8 gens to recover. Idea test: question, reaction, unrealistic = 3 of 4."
+ }
+}
