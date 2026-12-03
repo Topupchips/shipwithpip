@@ -1,0 +1,119 @@
+{
+ "reel": "flappy",
+ "style": "punch",
+ "voice": "hook",
+ "series": "AI LEARNS FLAPPY, PART 4",
+ "constants": [
+  100,
+  22,
+  6,
+  50
+ ],
+ "beats": [
+  {
+   "gen": 1,
+   "head": [
+    "100 AI BIRDS.",
+    "22 PIPES."
+   ],
+   "stat": "0 / 100",
+   "say": "A hundred AI birds. Twenty two pipes. Guess when one makes it.",
+   "cap": "Guess the gen one finishes."
+  },
+  {
+   "gen": 5,
+   "head": [
+    "GEN 5.",
+    "STILL 2 PIPES."
+   ],
+   "stat": "0 / 100",
+   "stat_col": "RED",
+   "say": "Gen five. Still stuck at two pipes.",
+   "cap": "Five gens. Nobody past pipe 2."
+  },
+  {
+   "gen": 6,
+   "head": [
+    "GEN 6.",
+    "7 PIPES."
+   ],
+   "stat": "0 / 100",
+   "say": "Gen six. One bird reaches seven.",
+   "cap": "Best bird: 7 pipes."
+  },
+  {
+   "gen": 7,
+   "head": [
+    "GEN 7.",
+    "ALL 22."
+   ],
+   "stat": "3 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen seven. Three birds clear all twenty two.",
+   "cap": "Gen 7. Did you guess it?",
+   "sfx": {
+    "text": "3 / 100!",
+    "col": "LIME",
+    "burst": "GREEN",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 8,
+   "head": [
+    "GEN 8.",
+    "35 FINISH."
+   ],
+   "stat": "35 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen eight. Thirty five finish.",
+   "cap": "3 to 35 in one gen."
+  },
+  {
+   "gen": 16,
+   "head": [
+    "GEN 16.",
+    "THEN IT SLIPS."
+   ],
+   "stat": "34 / 100",
+   "stat_col": "RED",
+   "say": "Gen sixteen. They slip back to thirty four.",
+   "cap": "Gen 13 had 47. Now 34.",
+   "sfx": {
+    "text": "34 / 100",
+    "col": "RED",
+    "burst": "RED",
+    "t": 1.4
+   }
+  },
+  {
+   "gen": 18,
+   "head": [
+    "GEN 18.",
+    "HALF THE FLOCK."
+   ],
+   "stat": "50 / 100",
+   "stat_col": "GREEN",
+   "say": "Gen eighteen. Fifty birds finish.",
+   "cap": "50 of 100. Half the flock."
+  }
+ ],
+ "end": [
+  "Part 4.",
+  "50 / 100.",
+  "Walk or lander?"
+ ],
+ "end_say": "Next: walk or lander? Comment one.",
+ "post": {
+  "title": "My AI birds were stuck at 2 pipes for 5 generations. Gen 7 cleared all 22",
+  "caption": "My AI birds were stuck at 2 pipes for 5 generations, then 3 cleared all 22. By gen 18, 50 of 100 finish.",
+  "tags": [
+   "ai",
+   "machinelearning",
+   "flappybird",
+   "shipwithpip"
+  ],
+  "pinned": "100 AI birds per generation. Each bird has a tiny neural network that decides when to flap. The best birds from each generation are copied and mutated to make the next one. Nobody tells them how to fly.",
+  "notes": "Seed 9892, npop 100, maxsteps 1500, 22 pipes is the full course. Per gen survivors/pipes: g1-g5 0 surv, 2 pipes (g5 best 206); g6 0 surv, 7 pipes; g7 3 surv, 22; g8 35; g9 35; g10 41; g11 43; g12 39; g13 47; g14 39; g15 40; g16 34; g17 34; g18 50. Derived: 6 gens with no finisher (g1 to g6); 50 of 100 = half. Idea test: relatable 1, question 1 (guess the gen), reaction 1 (slip back), unrealistic 0 = 3 of 4. Review due but skipped: owner insights tool gone, replacement analytics tools cost 5 credits; vote count skipped for same reason, A kept."
+ }
+}
