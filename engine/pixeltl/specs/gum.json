@@ -1,0 +1,118 @@
+{
+ "id": "gum",
+ "kit": "gut",
+ "short": "GUM",
+ "title": [
+  "WHAT HAPPENS WHEN",
+  "YOU SWALLOW GUM"
+ ],
+ "intro_tag": "GULP",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "SWALLOWED"
+   ],
+   "anchor": "gum",
+   "at": "esoph"
+  },
+  {
+   "tag": "8 SEC",
+   "text": [
+    "LANDS IN THE",
+    "STOMACH"
+   ],
+   "anchor": "gum",
+   "at": "stomach"
+  },
+  {
+   "tag": "MIN 30",
+   "text": [
+    "ACID CAN'T",
+    "DISSOLVE IT"
+   ],
+   "anchor": "stomach",
+   "on": [
+    "acid"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 3",
+   "text": [
+    "PUSHED INTO THE",
+    "INTESTINE"
+   ],
+   "anchor": "gum",
+   "off": [
+    "acid"
+   ],
+   "ff": 2,
+   "at": "small"
+  },
+  {
+   "tag": "HOUR 4",
+   "text": [
+    "SUGAR + FLAVOUR",
+    "ABSORBED"
+   ],
+   "anchor": "gum",
+   "on": [
+    "absorb"
+   ],
+   "ff": 2,
+   "at": "small2"
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "GUM BASE",
+    "CAN'T DIGEST"
+   ],
+   "anchor": "gum",
+   "off": [
+    "absorb"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 12",
+   "text": [
+    "INTO THE COLON"
+   ],
+   "anchor": "gum",
+   "ff": 2,
+   "at": "cecum"
+  },
+  {
+   "tag": "HOUR 20",
+   "text": [
+    "MOVES WITH",
+    "EVERYTHING ELSE"
+   ],
+   "anchor": "gum",
+   "ff": 2,
+   "at": "colon_across"
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "OUT. NOT",
+    "7 YEARS"
+   ],
+   "anchor": "colon",
+   "ff": 2,
+   "at": "exit"
+  }
+ ],
+ "end_tag": "DAY 2",
+ "post": {
+  "caption": "Your teacher said gum stays in you for 7 years. Guess how long it really takes.",
+  "tags": [
+   "myths",
+   "body",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "popcorn",
+ "kit": "kernel",
+ "short": "POPCORN",
+ "title": [
+  "WHY POPCORN",
+  "POPS"
+ ],
+ "intro_tag": "REAL TIME",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "HEAT ON"
+   ],
+   "anchor": "hull",
+   "on": [
+    "heat"
+   ]
+  },
+  {
+   "tag": "MIN 1",
+   "text": [
+    "WATER INSIDE",
+    "HEATS UP"
+   ],
+   "anchor": "water",
+   "ff": 2
+  },
+  {
+   "tag": "MIN 2",
+   "text": [
+    "WATER TURNS",
+    "TO STEAM"
+   ],
+   "anchor": "water",
+   "on": [
+    "steam"
+   ],
+   "sfx": [
+    "sizzle"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "MIN 2.5",
+   "text": [
+    "STARCH GOES",
+    "SOFT + GOOEY"
+   ],
+   "anchor": "starch",
+   "on": [
+    "soft"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "180\u00b0C",
+   "text": [
+    "HULL GIVES WAY"
+   ],
+   "anchor": "crack",
+   "on": [
+    "crack"
+   ],
+   "sfx": [
+    "crack"
+   ]
+  },
+  {
+   "tag": "+0.03 SEC",
+   "text": [
+    "STARCH BLASTS",
+    "OUT AS FOAM"
+   ],
+   "anchor": "foam",
+   "on": [
+    "pop"
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "tag": "+1 SEC",
+   "text": [
+    "COOLS INTO",
+    "POPCORN"
+   ],
+   "anchor": "foam",
+   "off": [
+    "heat"
+   ]
+  }
+ ],
+ "end_tag": "DONE",
+ "post": {
+  "caption": "Every kernel is a tiny pressure cooker. Guess the temperature it bursts at.",
+  "tags": [
+   "popcorn",
+   "food",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}

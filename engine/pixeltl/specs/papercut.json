@@ -1,0 +1,148 @@
+{
+ "id": "papercut",
+ "kit": "skin",
+ "short": "PAPER CUT",
+ "title": [
+  "WHY A PAPER CUT",
+  "HURTS SO MUCH"
+ ],
+ "params": {
+  "bg": "desk",
+  "actor": "paper",
+  "object": "blade",
+  "mark": "line",
+  "site": [
+   112,
+   70
+  ]
+ },
+ "intro_sfx": [
+  "whoosh@1.6"
+ ],
+ "beats": [
+  {
+   "tag": "0.01 SEC",
+   "text": [
+    "PAPER EDGE",
+    "SLICES IN"
+   ],
+   "anchor": "gap",
+   "on": [
+    "object",
+    "gap"
+   ],
+   "sfx": [
+    "crack"
+   ]
+  },
+  {
+   "tag": "0.02 SEC",
+   "text": [
+    "ONLY THE TOP",
+    "LAYERS CUT"
+   ],
+   "anchor": "epi"
+  },
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "NERVE ENDINGS",
+    "EXPOSED"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "BARELY BLEEDS"
+   ],
+   "anchor": "bead",
+   "on": [
+    "bleed"
+   ]
+  },
+  {
+   "tag": "1 MIN",
+   "text": [
+    "IT STAYS OPEN",
+    "AND STINGS"
+   ],
+   "anchor": "gap",
+   "sfx": [
+    "zap"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "5 MIN",
+   "text": [
+    "PLATELETS",
+    "PLUG IT"
+   ],
+   "anchor": "gap",
+   "on": [
+    "clot"
+   ],
+   "off": [
+    "bleed"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "WHITE CELLS",
+    "GUARD IT"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "NEW CELLS",
+    "CRAWL IN"
+   ],
+   "anchor": "gap",
+   "on": [
+    "newcells"
+   ],
+   "off": [
+    "nerve"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 3",
+   "text": [
+    "SEALED"
+   ],
+   "anchor": "surf",
+   "off": [
+    "clot",
+    "wbc",
+    "newcells"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "DAY 3",
+ "post": {
+  "caption": "A paper cut barely bleeds. That's exactly why it hurts so much.",
+  "tags": [
+   "papercut",
+   "biology",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}

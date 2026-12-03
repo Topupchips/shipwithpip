@@ -1,0 +1,186 @@
+{
+ "id": "jellyfish",
+ "kit": "skin",
+ "short": "JELLYFISH",
+ "title": [
+  "WHAT A JELLYFISH STING",
+  "DOES TO YOUR SKIN"
+ ],
+ "params": {
+  "bg": "sea",
+  "actor": "jelly",
+  "object": "tentacle",
+  "venom": [
+   230,
+   120,
+   255
+  ],
+  "mark": "welts"
+ },
+ "intro_sfx": [
+  "whoosh@1.0"
+ ],
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "TENTACLE",
+    "TOUCHES SKIN"
+   ],
+   "anchor": "tentacle",
+   "on": [
+    "object"
+   ]
+  },
+  {
+   "tag": "700 NANOSEC",
+   "text": [
+    "STINGER CELLS",
+    "FIRE"
+   ],
+   "anchor": "thread",
+   "on": [
+    "fire"
+   ],
+   "sfx": [
+    "crack"
+   ]
+  },
+  {
+   "tag": "0.01 SEC",
+   "text": [
+    "VENOM SHOOTS IN"
+   ],
+   "anchor": "site",
+   "on": [
+    "venom"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "THOUSANDS MORE",
+    "FIRE"
+   ],
+   "anchor": "tentacle",
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "5 SEC",
+   "text": [
+    "SKIN CELLS",
+    "DAMAGED"
+   ],
+   "anchor": "site",
+   "on": [
+    "damage"
+   ]
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "BURNING PAIN"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "1 MIN",
+   "text": [
+    "TENTACLE",
+    "RINSED OFF"
+   ],
+   "anchor": "tentacle",
+   "off": [
+    "object",
+    "fire"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "5 MIN",
+   "text": [
+    "HISTAMINE",
+    "RELEASED"
+   ],
+   "anchor": "mast",
+   "on": [
+    "mast"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "20 MIN",
+   "text": [
+    "RED WELTS RISE"
+   ],
+   "anchor": "fluid",
+   "on": [
+    "red",
+    "swell"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 4",
+   "text": [
+    "WHITE CELLS",
+    "MOVE IN"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "off": [
+    "nerve"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "PAIN FADES"
+   ],
+   "anchor": "surf_r",
+   "off": [
+    "swell",
+    "damage",
+    "mast"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "WEEK 2",
+   "text": [
+    "MARKS FADE"
+   ],
+   "anchor": "surf",
+   "off": [
+    "red",
+    "venom",
+    "wbc"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "WEEK 2",
+ "post": {
+  "caption": "A jellyfish sting fires faster than almost anything in nature. Guess how fast before the first timestamp.",
+  "tags": [
+   "jellyfish",
+   "ocean",
+   "biology",
+   "shipwithpip"
+  ]
+ },
+ "sources": [
+  "Nuchter et al. 2006 Curr Biol: nematocyst discharge ~700 ns"
+ ]
+}

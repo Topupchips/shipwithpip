@@ -1,0 +1,146 @@
+{
+ "id": "splinter",
+ "kit": "skin",
+ "short": "SPLINTER",
+ "title": [
+  "WHAT YOUR BODY",
+  "DOES TO A SPLINTER"
+ ],
+ "params": {
+  "bg": "deck",
+  "actor": "splinter",
+  "object": "splinter",
+  "mark": "dot",
+  "site": [
+   118,
+   96
+  ]
+ },
+ "beats": [
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "WOOD SPEARS IN"
+   ],
+   "anchor": "shaft",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "tag": "0.2 SEC",
+   "text": [
+    "NERVES FIRE"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "1 MIN",
+   "text": [
+    "BACTERIA",
+    "HITCH A RIDE"
+   ],
+   "anchor": "bact",
+   "on": [
+    "bacteria"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 1",
+   "text": [
+    "WHITE CELLS",
+    "SWARM IN"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 12",
+   "text": [
+    "RED, WARM,",
+    "SWOLLEN"
+   ],
+   "anchor": "fluid",
+   "on": [
+    "red",
+    "swell"
+   ],
+   "off": [
+    "nerve"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "PUS FORMS"
+   ],
+   "anchor": "pus",
+   "on": [
+    "pus"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 4",
+   "text": [
+    "PUSHED TOWARD",
+    "THE SURFACE"
+   ],
+   "anchor": "shaft",
+   "on": [
+    "push"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 5",
+   "text": [
+    "IT COMES OUT"
+   ],
+   "anchor": "surf",
+   "off": [
+    "object",
+    "pus",
+    "bacteria"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 10",
+   "text": [
+    "HEALED"
+   ],
+   "anchor": "surf_r",
+   "off": [
+    "wbc",
+    "red",
+    "swell"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "DAY 10",
+ "post": {
+  "caption": "Leave a small splinter alone and your body tries to push it out. Guess how long it takes.",
+  "tags": [
+   "splinter",
+   "biology",
+   "body",
+   "shipwithpip"
+  ]
+ }
+}

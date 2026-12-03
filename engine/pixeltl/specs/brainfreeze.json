@@ -1,0 +1,128 @@
+{
+ "id": "brainfreeze",
+ "kit": "head",
+ "short": "BRAIN FREEZE",
+ "title": [
+  "WHAT BRAIN FREEZE",
+  "ACTUALLY IS"
+ ],
+ "intro_tag": "REAL TIME",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "ICE CREAM HITS",
+    "ROOF OF MOUTH"
+   ],
+   "anchor": "ice",
+   "on": [
+    "ice"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "PALATE CHILLS",
+    "FAST"
+   ],
+   "anchor": "palate",
+   "on": [
+    "cold"
+   ]
+  },
+  {
+   "tag": "3 SEC",
+   "text": [
+    "VESSELS SQUEEZE"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "squeeze"
+   ]
+  },
+  {
+   "tag": "5 SEC",
+   "text": [
+    "THEN RUSH",
+    "WIDE OPEN"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "dilate"
+   ],
+   "off": [
+    "squeeze"
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "tag": "6 SEC",
+   "text": [
+    "NERVE FIRES"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "7 SEC",
+   "text": [
+    "BRAIN FEELS IT",
+    "IN FOREHEAD"
+   ],
+   "anchor": "forehead",
+   "on": [
+    "pain"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "FIX: TONGUE ON",
+    "THE ROOF"
+   ],
+   "anchor": "palate",
+   "on": [
+    "tongue"
+   ],
+   "off": [
+    "ice"
+   ]
+  },
+  {
+   "tag": "30 SEC",
+   "text": [
+    "WARMS UP.",
+    "PAIN GONE"
+   ],
+   "anchor": "brain",
+   "off": [
+    "cold",
+    "dilate",
+    "nerve",
+    "pain",
+    "tongue"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "30 SEC",
+ "post": {
+  "caption": "The pain is in your mouth. Your brain blames your forehead.",
+  "tags": [
+   "brainfreeze",
+   "icecream",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}

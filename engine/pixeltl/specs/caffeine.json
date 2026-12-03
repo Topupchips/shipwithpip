@@ -1,0 +1,123 @@
+{
+ "id": "caffeine",
+ "kit": "synapse",
+ "short": "CAFFEINE",
+ "title": [
+  "WHAT CAFFEINE DOES",
+  "TO YOUR BRAIN"
+ ],
+ "start": [
+  "adeno",
+  "sleepy"
+ ],
+ "intro_tag": "SIP",
+ "beats": [
+  {
+   "tag": "0 MIN",
+   "text": [
+    "ADENOSINE",
+    "= SLEEPY SIGNAL"
+   ],
+   "anchor": "adeno"
+  },
+  {
+   "tag": "MIN 10",
+   "text": [
+    "CAFFEINE HITS",
+    "YOUR BLOOD"
+   ],
+   "anchor": "blood",
+   "on": [
+    "blood"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "MIN 45",
+   "text": [
+    "PEAK LEVEL"
+   ],
+   "anchor": "blood",
+   "ff": 2
+  },
+  {
+   "tag": "MIN 50",
+   "text": [
+    "IT BLOCKS THE",
+    "RECEPTORS"
+   ],
+   "anchor": "caff",
+   "on": [
+    "block"
+   ],
+   "sfx": [
+    "pop"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 1",
+   "text": [
+    "SLEEPY SIGNAL",
+    "CAN'T LAND"
+   ],
+   "anchor": "receptor",
+   "off": [
+    "sleepy"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 2",
+   "text": [
+    "YOU FEEL AWAKE"
+   ],
+   "anchor": "neuron",
+   "on": [
+    "awake"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 5",
+   "text": [
+    "HALF THE",
+    "CAFFEINE GONE"
+   ],
+   "anchor": "blood",
+   "on": [
+    "half"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "ADENOSINE PILED",
+    "UP = CRASH"
+   ],
+   "anchor": "adeno",
+   "on": [
+    "crash"
+   ],
+   "off": [
+    "awake",
+    "block"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "HOUR 6",
+ "post": {
+  "caption": "Caffeine doesn't give you energy. It hides how tired you already are.",
+  "tags": [
+   "coffee",
+   "caffeine",
+   "brain",
+   "shipwithpip"
+  ]
+ }
+}

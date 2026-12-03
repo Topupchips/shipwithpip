@@ -1,0 +1,176 @@
+{
+ "id": "mosquito",
+ "kit": "skin",
+ "short": "MOSQUITO",
+ "title": [
+  "WHAT A MOSQUITO BITE",
+  "DOES TO YOUR SKIN"
+ ],
+ "params": {
+  "bg": "garden",
+  "actor": "mosquito",
+  "object": "proboscis",
+  "venom": [
+   140,
+   230,
+   200
+  ],
+  "mark": "bump"
+ },
+ "start": [
+  "abdomen"
+ ],
+ "intro_sfx": [
+  "buzz@2.4"
+ ],
+ "beats": [
+  {
+   "tag": "1 SEC",
+   "text": [
+    "6 NEEDLES",
+    "SLIDE IN"
+   ],
+   "anchor": "shaft",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "tag": "5 SEC",
+   "text": [
+    "HUNTING FOR",
+    "A VESSEL"
+   ],
+   "anchor": "tip",
+   "on": [
+    "probe"
+   ]
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "SALIVA STOPS",
+    "CLOTTING"
+   ],
+   "anchor": "tip",
+   "on": [
+    "saliva"
+   ]
+  },
+  {
+   "tag": "30 SEC",
+   "text": [
+    "FOUND ONE.",
+    "DRINKING"
+   ],
+   "anchor": "shaft",
+   "on": [
+    "draw"
+   ],
+   "off": [
+    "probe"
+   ],
+   "sfx": [
+    "pump"
+   ]
+  },
+  {
+   "tag": "2 MIN",
+   "text": [
+    "FULL.",
+    "FLIES OFF"
+   ],
+   "anchor": "abdomen",
+   "off": [
+    "object",
+    "abdomen",
+    "draw"
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "3 MIN",
+   "text": [
+    "IMMUNE SYSTEM",
+    "SPOTS SALIVA"
+   ],
+   "anchor": "mast",
+   "on": [
+    "mast"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "20 MIN",
+   "text": [
+    "ITCHY RED BUMP"
+   ],
+   "anchor": "fluid",
+   "on": [
+    "red",
+    "swell",
+    "nerve"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "WHITE CELLS",
+    "CLEAN UP"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "off": [
+    "nerve"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "ITCH FADES"
+   ],
+   "anchor": "surf_r",
+   "off": [
+    "swell",
+    "mast"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 4",
+   "text": [
+    "GONE"
+   ],
+   "anchor": "surf",
+   "off": [
+    "red",
+    "wbc",
+    "saliva"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "DAY 4",
+ "post": {
+  "caption": "It isn't one needle. It's six. Guess what the saliva does before she drinks.",
+  "tags": [
+   "mosquito",
+   "biology",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}

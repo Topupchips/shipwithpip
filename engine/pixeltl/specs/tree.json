@@ -1,0 +1,111 @@
+{
+ "id": "tree",
+ "kit": "tree",
+ "short": "LIGHTNING TREE",
+ "title": [
+  "WHAT LIGHTNING",
+  "DOES TO A TREE"
+ ],
+ "intro_sfx": [
+  "boom@2.0"
+ ],
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "LIGHTNING",
+    "STRIKES"
+   ],
+   "anchor": "bark",
+   "on": [
+    "bolt"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "tag": "0.0001 SEC",
+   "text": [
+    "CURRENT RUNS",
+    "UNDER THE BARK"
+   ],
+   "anchor": "cambium"
+  },
+  {
+   "tag": "0.001 SEC",
+   "text": [
+    "SAP FLASH-BOILS"
+   ],
+   "anchor": "sap",
+   "on": [
+    "boil"
+   ],
+   "off": [
+    "bolt"
+   ],
+   "sfx": [
+    "sizzle"
+   ]
+  },
+  {
+   "tag": "0.01 SEC",
+   "text": [
+    "STEAM BLASTS",
+    "BARK OFF"
+   ],
+   "anchor": "bark",
+   "on": [
+    "blast"
+   ],
+   "sfx": [
+    "crack"
+   ]
+  },
+  {
+   "tag": "1 MIN",
+   "text": [
+    "BURN SCAR LEFT"
+   ],
+   "anchor": "scar",
+   "off": [
+    "boil"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "YEAR 1",
+   "text": [
+    "NEW WOOD ROLLS",
+    "IN FROM EDGES"
+   ],
+   "anchor": "scar",
+   "on": [
+    "grow"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "YEAR 5",
+   "text": [
+    "SCAR SEALS",
+    "OVER"
+   ],
+   "anchor": "bark",
+   "on": [
+    "seal"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "YEAR 5",
+ "post": {
+  "caption": "The tree doesn't burn. It boils from the inside. Guess how long the scar takes to close.",
+  "tags": [
+   "lightning",
+   "trees",
+   "nature",
+   "shipwithpip"
+  ]
+ }
+}

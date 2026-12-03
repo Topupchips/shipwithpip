@@ -1,0 +1,122 @@
+{
+ "id": "knuckles",
+ "kit": "joint",
+ "short": "KNUCKLES",
+ "title": [
+  "WHAT CRACKING YOUR",
+  "KNUCKLES REALLY DOES"
+ ],
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "FINGER PULLED"
+   ],
+   "anchor": "bone_r",
+   "on": [
+    "pull"
+   ]
+  },
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "JOINT SPACE",
+    "STRETCHES"
+   ],
+   "anchor": "capsule",
+   "on": [
+    "pressure"
+   ]
+  },
+  {
+   "tag": "0.2 SEC",
+   "text": [
+    "PRESSURE DROPS"
+   ],
+   "anchor": "fluid"
+  },
+  {
+   "tag": "0.3 SEC",
+   "text": [
+    "GAS CAVITY",
+    "OPENS = POP"
+   ],
+   "anchor": "bubble",
+   "on": [
+    "bubble"
+   ],
+   "off": [
+    "pressure"
+   ],
+   "sfx": [
+    "pop"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "BUBBLE STAYS"
+   ],
+   "anchor": "bubble",
+   "on": [
+    "release"
+   ]
+  },
+  {
+   "tag": "10 MIN",
+   "text": [
+    "CAN'T CRACK IT",
+    "AGAIN YET"
+   ],
+   "anchor": "bubble",
+   "ff": 2
+  },
+  {
+   "tag": "20 MIN",
+   "text": [
+    "GAS DISSOLVES",
+    "BACK"
+   ],
+   "anchor": "fluid",
+   "on": [
+    "dissolve"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "60 YEARS",
+   "text": [
+    "ONE DOCTOR",
+    "CRACKED 1 HAND"
+   ],
+   "anchor": "cart",
+   "ff": 2
+  },
+  {
+   "tag": "RESULT",
+   "text": [
+    "NO ARTHRITIS",
+    "IN EITHER HAND"
+   ],
+   "anchor": "cart",
+   "on": [
+    "healthy"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "60 YEARS",
+ "post": {
+  "caption": "The crack isn't a bubble popping. It's a bubble being born. Guess how long until you can crack it again.",
+  "tags": [
+   "knuckles",
+   "body",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "sources": [
+  "Kawchuk et al. 2015 PLOS ONE (cavity inception, ~20 min refractory)",
+  "Unger 1998 Arthritis Rheum (60 years, one hand)"
+ ]
+}

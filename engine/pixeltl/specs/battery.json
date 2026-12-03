@@ -1,0 +1,128 @@
+{
+ "id": "battery",
+ "kit": "battery",
+ "short": "BATTERY",
+ "title": [
+  "WHAT HAPPENS INSIDE",
+  "A BURNING BATTERY"
+ ],
+ "params": {
+  "shake_on": [
+   "nail",
+   "vent"
+  ]
+ },
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "NAIL PIERCES",
+    "THE CELL"
+   ],
+   "anchor": "nail",
+   "on": [
+    "nail"
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "tag": "0.01 SEC",
+   "text": [
+    "SEPARATOR",
+    "TORN"
+   ],
+   "anchor": "sep",
+   "on": [
+    "breach"
+   ]
+  },
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "SHORT CIRCUIT"
+   ],
+   "anchor": "short",
+   "on": [
+    "short"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "HEAT SPIKES"
+   ],
+   "anchor": "heat",
+   "on": [
+    "heat"
+   ],
+   "sfx": [
+    "sizzle"
+   ]
+  },
+  {
+   "tag": "5 SEC",
+   "text": [
+    "ELECTROLYTE",
+    "BOILS INTO GAS"
+   ],
+   "anchor": "gas",
+   "on": [
+    "gas"
+   ],
+   "sfx": [
+    "sizzle"
+   ]
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "CELL SWELLS"
+   ],
+   "anchor": "case",
+   "on": [
+    "swell"
+   ]
+  },
+  {
+   "tag": "15 SEC",
+   "text": [
+    "THERMAL RUNAWAY"
+   ],
+   "anchor": "heat",
+   "on": [
+    "runaway"
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "tag": "20 SEC",
+   "text": [
+    "VENTS. FLAMES."
+   ],
+   "anchor": "fire",
+   "on": [
+    "vent"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  }
+ ],
+ "end_tag": "1 MIN",
+ "post": {
+  "caption": "This is why airlines ask about damaged batteries. Guess how fast it goes from dent to flames.",
+  "tags": [
+   "battery",
+   "tech",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}

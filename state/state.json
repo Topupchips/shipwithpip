@@ -1,7 +1,7 @@
 {
-  "next": "sim",
+  "next": "timeline",
   "cycle": [
-    "sim"
+    "timeline"
   ],
   "cycle_index": 17,
   "sim_rotation": [
@@ -51,9 +51,10 @@
     "none"
   ],
   "voice_index": 17,
-  "style": "punch",
+  "style": "timeline",
   "paused_formats": [
-    "whatif",
-    "visual"
+    "sim",
+    "visual",
+    "whatif"
   ]
 }

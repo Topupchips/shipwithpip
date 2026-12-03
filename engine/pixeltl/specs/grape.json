@@ -1,0 +1,109 @@
+{
+ "id": "grape",
+ "kit": "grape",
+ "short": "GRAPE PLASMA",
+ "title": [
+  "WHY GRAPES MAKE",
+  "PLASMA IN A MICROWAVE"
+ ],
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "MICROWAVE ON"
+   ],
+   "anchor": "field",
+   "on": [
+    "field"
+   ],
+   "sfx": [
+    "rise"
+   ]
+  },
+  {
+   "tag": "0.5 SEC",
+   "text": [
+    "GRAPES TRAP",
+    "THE WAVES"
+   ],
+   "anchor": "grape",
+   "on": [
+    "trap"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "HEAT FROM",
+    "THE CENTER"
+   ],
+   "anchor": "grape"
+  },
+  {
+   "tag": "2 SEC",
+   "text": [
+    "HOTSPOT WHERE",
+    "THEY TOUCH"
+   ],
+   "anchor": "bridge",
+   "on": [
+    "focus"
+   ]
+  },
+  {
+   "tag": "2.5 SEC",
+   "text": [
+    "ELECTRONS",
+    "RIPPED OFF"
+   ],
+   "anchor": "ions",
+   "on": [
+    "ions"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "3 SEC",
+   "text": [
+    "PLASMA!"
+   ],
+   "anchor": "plasma",
+   "on": [
+    "plasma"
+   ],
+   "sfx": [
+    "boom"
+   ]
+  },
+  {
+   "tag": "4 SEC",
+   "text": [
+    "DON'T TRY THIS",
+    "AT HOME"
+   ],
+   "anchor": "grape",
+   "off": [
+    "plasma",
+    "field",
+    "trap",
+    "focus",
+    "ions"
+   ]
+  }
+ ],
+ "end_tag": "4 SEC",
+ "post": {
+  "caption": "Two grapes, one microwave, and a tiny ball of plasma. Physicists only explained it in 2019.",
+  "tags": [
+   "physics",
+   "microwave",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "sources": [
+  "Khattak, Bianucci, Slepkov 2019 PNAS: Mie resonance hotspot at the junction"
+ ]
+}

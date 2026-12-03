@@ -1,0 +1,167 @@
+{
+ "id": "sunburn",
+ "kit": "skin",
+ "short": "SUNBURN",
+ "title": [
+  "WHAT A SUNBURN",
+  "DOES TO YOUR SKIN"
+ ],
+ "params": {
+  "bg": "beach",
+  "actor": "sun",
+  "object": "uv",
+  "mark": "tan",
+  "site": [
+   112,
+   66
+  ]
+ },
+ "intro_tag": "REAL TIME",
+ "beats": [
+  {
+   "tag": "0 MIN",
+   "text": [
+    "UV LIGHT",
+    "HITS SKIN"
+   ],
+   "anchor": "epi",
+   "on": [
+    "object"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "UVB BREAKS DNA"
+   ],
+   "anchor": "dna",
+   "on": [
+    "dna"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "30 MIN",
+   "text": [
+    "CELLS DETECT",
+    "THE DAMAGE"
+   ],
+   "anchor": "dna",
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 2",
+   "text": [
+    "BADLY HIT CELLS",
+    "SELF-DESTRUCT"
+   ],
+   "anchor": "epi",
+   "on": [
+    "apoptosis"
+   ],
+   "off": [
+    "object"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 4",
+   "text": [
+    "VESSELS WIDEN",
+    "= RED"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "red"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 12",
+   "text": [
+    "PEAK RED",
+    "+ PAIN"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve",
+    "swell"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "WHITE CELLS",
+    "CLEAR DEBRIS"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "off": [
+    "nerve"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 3",
+   "text": [
+    "MELANIN MADE",
+    "= TAN"
+   ],
+   "anchor": "melanin",
+   "on": [
+    "melanin"
+   ],
+   "off": [
+    "swell"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 5",
+   "text": [
+    "DEAD LAYER",
+    "PEELS OFF"
+   ],
+   "anchor": "peel",
+   "on": [
+    "peel"
+   ],
+   "off": [
+    "red",
+    "dna",
+    "apoptosis"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 10",
+   "text": [
+    "NEW SKIN"
+   ],
+   "anchor": "surf",
+   "off": [
+    "wbc",
+    "peel"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "DAY 10",
+ "post": {
+  "caption": "The burn shows up hours after the damage is done. Guess when it peaks.",
+  "tags": [
+   "sunburn",
+   "skincare",
+   "biology",
+   "shipwithpip"
+  ]
+ }
+}

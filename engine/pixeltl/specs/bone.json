@@ -1,0 +1,131 @@
+{
+ "id": "bone",
+ "kit": "bone",
+ "short": "BROKEN BONE",
+ "title": [
+  "HOW A BROKEN BONE",
+  "HEALS ITSELF"
+ ],
+ "params": {
+  "shake_on": [
+   "snap"
+  ]
+ },
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "BONE SNAPS"
+   ],
+   "anchor": "crack",
+   "on": [
+    "snap"
+   ],
+   "sfx": [
+    "crack"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "VESSELS INSIDE",
+    "TEAR"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "tear"
+   ]
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "BLOOD CLOT",
+    "FILLS THE GAP"
+   ],
+   "anchor": "clot",
+   "on": [
+    "clot"
+   ],
+   "off": [
+    "tear"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 3",
+   "text": [
+    "WHITE CELLS",
+    "CLEAN UP"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "WEEK 1",
+   "text": [
+    "SOFT CALLUS",
+    "(CARTILAGE)"
+   ],
+   "anchor": "callus",
+   "on": [
+    "soft"
+   ],
+   "off": [
+    "clot"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "WEEK 3",
+   "text": [
+    "HARD CALLUS",
+    "(NEW BONE)"
+   ],
+   "anchor": "callus",
+   "on": [
+    "hard"
+   ],
+   "off": [
+    "soft",
+    "wbc"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "WEEK 8",
+   "text": [
+    "GAP BRIDGED"
+   ],
+   "anchor": "gap",
+   "on": [
+    "bridge"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "MONTH 6",
+   "text": [
+    "REMODELED",
+    "TO SHAPE"
+   ],
+   "anchor": "bone",
+   "on": [
+    "remodel"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "MONTH 6",
+ "post": {
+  "caption": "Bone is one of the few tissues that heals without a scar. Guess the week it bridges the gap.",
+  "tags": [
+   "bones",
+   "body",
+   "biology",
+   "shipwithpip"
+  ]
+ }
+}

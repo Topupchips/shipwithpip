@@ -1,0 +1,213 @@
+{
+ "id": "bee",
+ "kit": "skin",
+ "title": [
+  "WHAT A BEE STING",
+  "DOES TO YOUR SKIN"
+ ],
+ "params": {
+  "bg": "garden",
+  "actor": "bee",
+  "object": "stinger",
+  "mark": "dot"
+ },
+ "start": [
+  "abdomen"
+ ],
+ "intro_sfx": [
+  "buzz@2.3",
+  "thud@2.25"
+ ],
+ "beats": [
+  {
+   "tag": "0.01 SEC",
+   "text": [
+    "STINGER",
+    "PIERCES SKIN"
+   ],
+   "anchor": "surf",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "BARBS HOOK IN"
+   ],
+   "anchor": "barb",
+   "on": [
+    "barbs"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "BEE RIPS FREE",
+    "(AND WILL DIE)"
+   ],
+   "anchor": "abdomen",
+   "off": [
+    "abdomen"
+   ],
+   "on": [
+    "sac"
+   ]
+  },
+  {
+   "tag": "5 SEC",
+   "text": [
+    "SAC KEEPS",
+    "PUMPING VENOM"
+   ],
+   "anchor": "sac",
+   "on": [
+    "venom"
+   ],
+   "sfx": [
+    "pump"
+   ]
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "MELITTIN",
+    "POPS CELLS"
+   ],
+   "anchor": "site",
+   "on": [
+    "damage"
+   ],
+   "sfx": [
+    "pump"
+   ]
+  },
+  {
+   "tag": "15 SEC",
+   "text": [
+    "PAIN NERVE FIRES"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve"
+   ],
+   "sfx": [
+    "zap",
+    "pump"
+   ]
+  },
+  {
+   "tag": "30 SEC",
+   "ff": 2,
+   "text": [
+    "STINGER",
+    "SCRAPED OUT"
+   ],
+   "anchor": "shaft",
+   "off": [
+    "object",
+    "sac",
+    "barbs"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "1 MIN",
+   "ff": 2,
+   "text": [
+    "MAST CELLS",
+    "DUMP HISTAMINE"
+   ],
+   "anchor": "mast",
+   "on": [
+    "mast"
+   ],
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "5 MIN",
+   "ff": 2,
+   "text": [
+    "VESSELS WIDEN",
+    "= REDNESS"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "red"
+   ]
+  },
+  {
+   "tag": "20 MIN",
+   "ff": 2,
+   "text": [
+    "FLUID LEAKS",
+    "= SWELLING"
+   ],
+   "anchor": "fluid",
+   "on": [
+    "swell"
+   ],
+   "off": [
+    "nerve"
+   ]
+  },
+  {
+   "tag": "HOUR 4",
+   "ff": 2,
+   "text": [
+    "WHITE CELLS",
+    "MOVE IN"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "off": [
+    "mast"
+   ]
+  },
+  {
+   "tag": "DAY 2",
+   "ff": 2,
+   "text": [
+    "SWELLING FADES"
+   ],
+   "anchor": "surf_r",
+   "off": [
+    "red",
+    "swell",
+    "venom",
+    "damage"
+   ]
+  },
+  {
+   "tag": "DAY 5",
+   "ff": 2,
+   "text": [
+    "BACK TO NORMAL"
+   ],
+   "anchor": "surf",
+   "off": [
+    "wbc"
+   ]
+  }
+ ],
+ "end_tag": "DAY 5",
+ "post": {
+  "caption": "Guess how long the venom sac keeps pumping after the bee is gone. Next: jellyfish or mosquito?",
+  "tags": [
+   "bees",
+   "biology",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "short": "BEE STING"
+}

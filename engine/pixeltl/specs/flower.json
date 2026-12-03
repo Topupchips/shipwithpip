@@ -1,0 +1,115 @@
+{
+ "id": "flower",
+ "kit": "stem",
+ "short": "WILTING FLOWER",
+ "title": [
+  "WHY CUT FLOWERS",
+  "WILT"
+ ],
+ "params": {
+  "outro_wilt": false
+ },
+ "intro_tag": "SNIP",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "STEM IS CUT"
+   ],
+   "anchor": "cut",
+   "sfx": [
+    "crack"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "AIR GETS SUCKED",
+    "INTO THE TUBES"
+   ],
+   "anchor": "air",
+   "on": [
+    "air"
+   ]
+  },
+  {
+   "tag": "1 MIN",
+   "text": [
+    "IN THE VASE,",
+    "WATER RISES"
+   ],
+   "anchor": "flow",
+   "on": [
+    "flow"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "BUBBLES BLOCK",
+    "SOME TUBES"
+   ],
+   "anchor": "air",
+   "ff": 2
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "BACTERIA GROW",
+    "IN THE WATER"
+   ],
+   "anchor": "water",
+   "on": [
+    "bacteria"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 4",
+   "text": [
+    "SLIME CLOGS",
+    "THE TUBES"
+   ],
+   "anchor": "clog",
+   "on": [
+    "clog"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 5",
+   "text": [
+    "WATER STOPS.",
+    "PETALS DROOP"
+   ],
+   "anchor": "tube",
+   "on": [
+    "stop"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "FIX",
+   "text": [
+    "RECUT + CHANGE",
+    "THE WATER"
+   ],
+   "anchor": "cut",
+   "on": [
+    "recut"
+   ],
+   "ff": 2
+  }
+ ],
+ "end_tag": "DAY 6",
+ "post": {
+  "caption": "Your flowers aren't dying of thirst. Their straws are clogged.",
+  "tags": [
+   "flowers",
+   "plants",
+   "science",
+   "shipwithpip"
+  ]
+ }
+}
