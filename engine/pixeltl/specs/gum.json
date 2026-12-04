@@ -14,7 +14,8 @@
     "SWALLOWED"
    ],
    "anchor": "gum",
-   "at": "esoph"
+   "at": "esoph",
+   "say": "You swallow it."
   },
   {
    "tag": "8 SEC",
@@ -23,7 +24,8 @@
     "STOMACH"
    ],
    "anchor": "gum",
-   "at": "stomach"
+   "at": "stomach",
+   "say": "Eight seconds later, it lands in your stomach."
   },
   {
    "tag": "MIN 30",
@@ -35,7 +37,8 @@
    "on": [
     "acid"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Stomach acid can't dissolve it."
   },
   {
    "tag": "HOUR 3",
@@ -48,7 +51,8 @@
     "acid"
    ],
    "ff": 2,
-   "at": "small"
+   "at": "small",
+   "say": "So it gets pushed into your intestine."
   },
   {
    "tag": "HOUR 4",
@@ -61,7 +65,8 @@
     "absorb"
    ],
    "ff": 2,
-   "at": "small2"
+   "at": "small2",
+   "say": "The sugar and flavour get absorbed."
   },
   {
    "tag": "HOUR 6",
@@ -73,7 +78,8 @@
    "off": [
     "absorb"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "But the gum base can't be digested."
   },
   {
    "tag": "HOUR 12",
@@ -82,7 +88,8 @@
    ],
    "anchor": "gum",
    "ff": 2,
-   "at": "cecum"
+   "at": "cecum",
+   "say": "Twelve hours in, it reaches your colon."
   },
   {
    "tag": "HOUR 20",
@@ -92,7 +99,8 @@
    ],
    "anchor": "gum",
    "ff": 2,
-   "at": "colon_across"
+   "at": "colon_across",
+   "say": "It moves along with everything else."
   },
   {
    "tag": "DAY 2",
@@ -102,7 +110,8 @@
    ],
    "anchor": "colon",
    "ff": 2,
-   "at": "exit"
+   "at": "exit",
+   "say": "Two days later, it's out. Not seven years."
   }
  ],
  "end_tag": "DAY 2",
@@ -114,5 +123,6 @@
    "science",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Your teacher lied to you about swallowing gum."
 }

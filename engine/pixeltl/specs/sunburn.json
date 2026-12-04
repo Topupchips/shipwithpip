@@ -27,7 +27,8 @@
    "anchor": "epi",
    "on": [
     "object"
-   ]
+   ],
+   "say": "UV light hits your skin."
   },
   {
    "tag": "1 SEC",
@@ -40,7 +41,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "UVB breaks the DNA in your skin cells."
   },
   {
    "tag": "30 MIN",
@@ -49,7 +51,8 @@
     "THE DAMAGE"
    ],
    "anchor": "dna",
-   "ff": 2
+   "ff": 2,
+   "say": "Your cells detect the damage."
   },
   {
    "tag": "HOUR 2",
@@ -64,7 +67,8 @@
    "off": [
     "object"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "The worst hit cells self destruct."
   },
   {
    "tag": "HOUR 4",
@@ -76,7 +80,8 @@
    "on": [
     "red"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Blood vessels widen. Now it's red."
   },
   {
    "tag": "HOUR 12",
@@ -92,7 +97,8 @@
    "sfx": [
     "zap"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Twelve hours in, the redness and pain peak."
   },
   {
    "tag": "DAY 2",
@@ -107,7 +113,8 @@
    "off": [
     "nerve"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "White blood cells clear out the dead cells."
   },
   {
    "tag": "DAY 3",
@@ -122,7 +129,8 @@
    "off": [
     "swell"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Melanin builds up. That's your tan."
   },
   {
    "tag": "DAY 5",
@@ -139,7 +147,8 @@
     "dna",
     "apoptosis"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "The dead layer peels off."
   },
   {
    "tag": "DAY 10",
@@ -151,7 +160,8 @@
     "wbc",
     "peel"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "New skin underneath."
   }
  ],
  "end_tag": "DAY 10",
@@ -163,5 +173,6 @@
    "biology",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "A sunburn starts hours before it turns red."
 }

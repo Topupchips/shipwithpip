@@ -18,7 +18,8 @@
     "ADENOSINE",
     "= SLEEPY SIGNAL"
    ],
-   "anchor": "adeno"
+   "anchor": "adeno",
+   "say": "All day, adenosine builds up. It's your sleepy signal."
   },
   {
    "tag": "MIN 10",
@@ -30,7 +31,8 @@
    "on": [
     "blood"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Ten minutes in, caffeine hits your blood."
   },
   {
    "tag": "MIN 45",
@@ -38,7 +40,8 @@
     "PEAK LEVEL"
    ],
    "anchor": "blood",
-   "ff": 2
+   "ff": 2,
+   "say": "It peaks in about forty five minutes."
   },
   {
    "tag": "MIN 50",
@@ -53,7 +56,8 @@
    "sfx": [
     "pop"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "It blocks the adenosine receptors."
   },
   {
    "tag": "HOUR 1",
@@ -65,7 +69,8 @@
    "off": [
     "sleepy"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "So the sleepy signal can't land."
   },
   {
    "tag": "HOUR 2",
@@ -79,7 +84,8 @@
    "sfx": [
     "zap"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "You feel awake."
   },
   {
    "tag": "HOUR 5",
@@ -91,7 +97,8 @@
    "on": [
     "half"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Five hours later, half the caffeine is gone."
   },
   {
    "tag": "HOUR 6",
@@ -107,7 +114,8 @@
     "awake",
     "block"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "The adenosine that piled up hits. That's the crash."
   }
  ],
  "end_tag": "HOUR 6",
@@ -119,5 +127,6 @@
    "brain",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Caffeine doesn't actually give you energy."
 }

@@ -28,7 +28,8 @@
    ],
    "sfx": [
     "thud"
-   ]
+   ],
+   "say": "Wood spears into your skin."
   },
   {
    "tag": "0.2 SEC",
@@ -41,7 +42,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "Nerves fire."
   },
   {
    "tag": "1 MIN",
@@ -53,7 +55,8 @@
    "on": [
     "bacteria"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Bacteria hitch a ride in on it."
   },
   {
    "tag": "HOUR 1",
@@ -65,7 +68,8 @@
    "on": [
     "wbc"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "White blood cells swarm in."
   },
   {
    "tag": "HOUR 12",
@@ -81,7 +85,8 @@
    "off": [
     "nerve"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "It gets red, warm and swollen."
   },
   {
    "tag": "DAY 2",
@@ -92,7 +97,8 @@
    "on": [
     "pus"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Pus forms around it."
   },
   {
    "tag": "DAY 4",
@@ -104,7 +110,8 @@
    "on": [
     "push"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Your body pushes it toward the surface."
   },
   {
    "tag": "DAY 5",
@@ -117,7 +124,8 @@
     "pus",
     "bacteria"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Until it comes out."
   },
   {
    "tag": "DAY 10",
@@ -130,7 +138,8 @@
     "red",
     "swell"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Ten days later, healed."
   }
  ],
  "end_tag": "DAY 10",
@@ -142,5 +151,6 @@
    "body",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Your body has a plan for every splinter."
 }

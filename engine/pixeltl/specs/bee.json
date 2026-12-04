@@ -31,7 +31,8 @@
    ],
    "sfx": [
     "thud"
-   ]
+   ],
+   "say": "The stinger punches through your skin."
   },
   {
    "tag": "0.1 SEC",
@@ -41,7 +42,8 @@
    "anchor": "barb",
    "on": [
     "barbs"
-   ]
+   ],
+   "say": "It's covered in barbs, so it hooks in."
   },
   {
    "tag": "1 SEC",
@@ -55,7 +57,8 @@
    ],
    "on": [
     "sac"
-   ]
+   ],
+   "say": "The bee rips free. That kills it."
   },
   {
    "tag": "5 SEC",
@@ -69,7 +72,8 @@
    ],
    "sfx": [
     "pump"
-   ]
+   ],
+   "say": "But the venom sac keeps pumping on its own."
   },
   {
    "tag": "10 SEC",
@@ -83,7 +87,8 @@
    ],
    "sfx": [
     "pump"
-   ]
+   ],
+   "say": "Melittin starts bursting your cells open."
   },
   {
    "tag": "15 SEC",
@@ -97,7 +102,8 @@
    "sfx": [
     "zap",
     "pump"
-   ]
+   ],
+   "say": "That's when the pain hits."
   },
   {
    "tag": "30 SEC",
@@ -114,7 +120,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "Scrape the stinger out, fast."
   },
   {
    "tag": "1 MIN",
@@ -129,7 +136,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "Mast cells dump histamine."
   },
   {
    "tag": "5 MIN",
@@ -141,7 +149,8 @@
    "anchor": "vessel",
    "on": [
     "red"
-   ]
+   ],
+   "say": "Blood vessels widen. That's the red."
   },
   {
    "tag": "20 MIN",
@@ -156,7 +165,8 @@
    ],
    "off": [
     "nerve"
-   ]
+   ],
+   "say": "Fluid leaks out. That's the swelling."
   },
   {
    "tag": "HOUR 4",
@@ -171,7 +181,8 @@
    ],
    "off": [
     "mast"
-   ]
+   ],
+   "say": "White blood cells arrive to clean up."
   },
   {
    "tag": "DAY 2",
@@ -185,7 +196,8 @@
     "swell",
     "venom",
     "damage"
-   ]
+   ],
+   "say": "By day two, the swelling goes down."
   },
   {
    "tag": "DAY 5",
@@ -196,7 +208,8 @@
    "anchor": "surf",
    "off": [
     "wbc"
-   ]
+   ],
+   "say": "Five days later, like nothing happened."
   }
  ],
  "end_tag": "DAY 5",
@@ -209,5 +222,6 @@
    "shipwithpip"
   ]
  },
- "short": "BEE STING"
+ "short": "BEE STING",
+ "hook_say": "This is what a bee sting actually does to you."
 }

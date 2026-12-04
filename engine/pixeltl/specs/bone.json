@@ -23,7 +23,8 @@
    ],
    "sfx": [
     "crack"
-   ]
+   ],
+   "say": "The bone snaps."
   },
   {
    "tag": "1 SEC",
@@ -34,7 +35,8 @@
    "anchor": "vessel",
    "on": [
     "tear"
-   ]
+   ],
+   "say": "The blood vessels inside tear."
   },
   {
    "tag": "HOUR 6",
@@ -49,7 +51,8 @@
    "off": [
     "tear"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "A blood clot fills the gap."
   },
   {
    "tag": "DAY 3",
@@ -61,7 +64,8 @@
    "on": [
     "wbc"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "White blood cells clean up the debris."
   },
   {
    "tag": "WEEK 1",
@@ -76,7 +80,8 @@
    "off": [
     "clot"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "A week in, soft cartilage forms a bridge."
   },
   {
    "tag": "WEEK 3",
@@ -92,7 +97,8 @@
     "soft",
     "wbc"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "By week three, it hardens into new bone."
   },
   {
    "tag": "WEEK 8",
@@ -103,7 +109,8 @@
    "on": [
     "bridge"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Around week eight, the gap is bridged."
   },
   {
    "tag": "MONTH 6",
@@ -115,7 +122,8 @@
    "on": [
     "remodel"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Over months, it's remodeled back to shape."
   }
  ],
  "end_tag": "MONTH 6",
@@ -127,5 +135,6 @@
    "biology",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "A broken bone heals without a scar. Here's how."
 }

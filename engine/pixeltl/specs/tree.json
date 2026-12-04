@@ -22,7 +22,8 @@
    ],
    "sfx": [
     "boom"
-   ]
+   ],
+   "say": "Lightning strikes."
   },
   {
    "tag": "0.0001 SEC",
@@ -30,7 +31,8 @@
     "CURRENT RUNS",
     "UNDER THE BARK"
    ],
-   "anchor": "cambium"
+   "anchor": "cambium",
+   "say": "The current races down the wet layer under the bark."
   },
   {
    "tag": "0.001 SEC",
@@ -46,7 +48,8 @@
    ],
    "sfx": [
     "sizzle"
-   ]
+   ],
+   "say": "The sap flash boils."
   },
   {
    "tag": "0.01 SEC",
@@ -60,7 +63,8 @@
    ],
    "sfx": [
     "crack"
-   ]
+   ],
+   "say": "Steam blasts the bark right off."
   },
   {
    "tag": "1 MIN",
@@ -71,7 +75,8 @@
    "off": [
     "boil"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "It leaves a burn scar."
   },
   {
    "tag": "YEAR 1",
@@ -83,7 +88,8 @@
    "on": [
     "grow"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Year after year, new wood rolls in from the edges."
   },
   {
    "tag": "YEAR 5",
@@ -95,7 +101,8 @@
    "on": [
     "seal"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Until the scar seals over."
   }
  ],
  "end_tag": "YEAR 5",
@@ -107,5 +114,6 @@
    "nature",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Lightning doesn't burn a tree. It boils it."
 }

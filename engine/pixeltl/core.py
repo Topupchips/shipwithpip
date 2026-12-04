@@ -38,8 +38,10 @@ class Timeline:
         self.intro = spec.get('intro', 3.0)
         self.bd = spec.get('beat', 2.0)
         self.beats = spec['beats']
-        self.tb = [self.intro + i * self.bd for i in range(len(self.beats))]
-        self.t_end = self.intro + len(self.beats) * self.bd
+        self.tb = []; acc = self.intro
+        for b in self.beats:
+            self.tb.append(acc); acc += b.get('dur', self.bd)
+        self.t_end = acc
         self.dur = self.t_end + spec.get('outro', 3.0)
         self.on, self.off = {}, {}
         for n in spec.get('start', []): self.on[n] = -1.0
@@ -102,6 +104,7 @@ class Reel:
     def __init__(self, spec):
         from kits import KITS
         self.spec = spec
+        self.vo = prepare_vo(spec)
         self.tl = Timeline(spec)
         self.kit = KITS[spec['kit']](self.tl, spec.get('params', {}))
 
@@ -213,14 +216,29 @@ class Reel:
               'sizzle': lambda s, b: noise_burst(s + 0.1, 1.8, 0.08, True), 'rise': lambda s, b: rise_tone(s, s + 2.0),
               'buzz': lambda s, b: buzz(s, s + 2.0), 'whoosh': lambda s, b: whoosh(s + 0.2, s + 0.9)}
         for s in self.spec.get('intro_sfx', []):
-            nm, at = s.split('@'); at = float(at)
+            nm, at = s.split('@'); at = float(at) * tl.intro / 3.0
             if nm == 'buzz': buzz(0, at)
             elif nm in fx: fx[nm](at - 0.6 if nm == 'thud' else at, None)
         for tb, b in zip(tl.tb, tl.beats):
             for nm in b.get('sfx', []): fx[nm](tb, b)
         a = a / max(1e-6, np.max(np.abs(a))) * 0.8
+        if self.vo:
+            v = np.zeros(n)
+            for at, clip in self.vo_times():
+                i0 = int(at * SR); seg_ = clip[:max(0, n - i0)]; v[i0:i0 + len(seg_)] += seg_
+            env_ = np.convolve(np.abs(v) > 0.01, np.ones(SR // 5) / (SR // 5), 'same')
+            a = a * (1 - 0.6 * np.clip(env_ * 3, 0, 1)) + 0.95 * v
+            a = a / max(1e-6, np.max(np.abs(a))) * 0.9
         s = (np.stack([a, a], 1) * 32767).astype(np.int16)
         w = wave.open(path, 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(s.tobytes()); w.close()
+
+    def vo_times(self):
+        tl = self.tl; out = []
+        if 'hook' in self.vo: out.append((0.3, self.vo['hook']))
+        for i, tb in enumerate(tl.tb):
+            if i in self.vo: out.append((tb + 0.15, self.vo[i]))
+        if 'end' in self.vo: out.append((tl.t_end + 0.7, self.vo['end']))
+        return out
 
     def render(self, out):
         tmpv = out + '.v.part.mp4'; tmpw = out + '.wav'; tmp = out + '.part.mp4'
@@ -244,6 +262,80 @@ class Reel:
         sh = Image.new('RGB', (240 * cols, 427 * rows))
         for i, im in enumerate(ims): sh.paste(im, ((i % cols) * 240, (i // cols) * 427))
         sh.save(path)
+
+
+KOKORO = os.environ.get('KOKORO_DIR', os.path.expanduser('~/kokoro-multi-lang-v1_0'))
+
+
+def tts(text, voice, speed):
+    import hashlib, soundfile as sf
+    os.makedirs('/tmp/vo', exist_ok=True)
+    p = '/tmp/vo/' + hashlib.md5(f'{text}|{voice}|{speed}'.encode()).hexdigest() + '.wav'
+    if not os.path.exists(p):
+        sys.path.insert(0, os.path.dirname(HERE))
+        import voice as V
+        x, sr = V.say(KOKORO, text, voice, speed)
+        sf.write(p, x, sr)
+    import soundfile as sf
+    x, sr = sf.read(p, dtype='float32')
+    x = x / max(1e-6, float(np.abs(x).max())) * 0.9
+    if sr != 44100:
+        x = np.interp(np.arange(int(len(x) * 44100 / sr)) * sr / 44100, np.arange(len(x)), x).astype(np.float32)
+    return x
+
+
+LEX_ADD = {'melittin': 'm ˈ ɛ l ə t ə n', 'uv': 'j ˌ u v ˈ i', 'uvb': 'j ˌ u v ˌ i b ˈ i', 'nanoseconds': 'n ˈ æ n O s ˌ ɛ k ə n d z'}
+
+
+def patch_lexicon(lines):
+    """Kokoro silently skips words missing from its lexicon. Add fixed entries and derive -s/-es/-ed forms
+    from base words it knows. Returns words still missing (rephrase those)."""
+    import re
+    p = os.path.join(KOKORO, 'lexicon-us-en.txt')
+    lex = {}
+    for ln in open(p, encoding='utf-8'):
+        parts = ln.rstrip('\n').split(' ', 1)
+        if len(parts) == 2: lex.setdefault(parts[0].lower(), parts[1])
+    add, missing = {}, []
+    voiceless = set('p t k f θ s ʃ'.split())
+    for l in lines:
+        for w in re.findall(r"[A-Za-z']+", l):
+            lw = w.lower()
+            if lw in lex or lw in add: continue
+            if lw in LEX_ADD: add[lw] = LEX_ADD[lw]; continue
+            ph = None
+            for base, suf in ((lw[:-1], 's'), (lw[:-2], 'es'), (lw[:-1], 'd'), (lw[:-2], 'ed')):
+                if lw.endswith(suf) and base in lex:
+                    b = lex[base]; last = b.split()[-1]
+                    if suf in ('s', 'es'): ph = b + (' ə z' if last in ('s', 'z', 'ʃ', 'ʧ') else (' s' if last in voiceless else ' z'))
+                    else: ph = b + (' ə d' if last in ('t', 'd') else (' t' if last in voiceless else ' d'))
+                    break
+            if ph: add[lw] = ph
+            else: missing.append(w)
+    if add:
+        with open(p, 'a', encoding='utf-8') as fh: fh.writelines(f'{w} {ph}\n' for w, ph in add.items())
+    return missing
+
+
+def prepare_vo(spec):
+    """Generate narration clips and stretch beats/intro/outro to fit them. Returns {key: samples}."""
+    if spec.get('no_vo') or not any('say' in b for b in spec['beats']) or not os.path.exists(os.path.join(KOKORO, 'model.onnx')):
+        return {}
+    voice = spec.get('voice', 'am_michael'); speed = spec.get('speed', 1.12)
+    miss = patch_lexicon([spec.get('hook_say', ''), spec.get('end_say', '')] + [b.get('say', '') for b in spec['beats']])
+    if miss: print('VO WARNING: voice will skip these words, rephrase them:', ' '.join(sorted(set(miss))), file=sys.stderr)
+    vo = {}
+    if spec.get('hook_say'):
+        vo['hook'] = tts(spec['hook_say'], voice, speed)
+        spec['intro'] = max(spec.get('intro', 3.0), len(vo['hook']) / 44100 + 0.9)
+    for i, b in enumerate(spec['beats']):
+        if b.get('say'):
+            vo[i] = tts(b['say'], voice, speed)
+            b['dur'] = max(b.get('dur', spec.get('beat', 2.0)), len(vo[i]) / 44100 + 0.45)
+    if spec.get('end_say'):
+        vo['end'] = tts(spec['end_say'], voice, speed)
+        spec['outro'] = max(spec.get('outro', 3.0), len(vo['end']) / 44100 + 1.4)
+    return vo
 
 
 def check(spec):

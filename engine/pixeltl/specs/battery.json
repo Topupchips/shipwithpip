@@ -25,7 +25,8 @@
    ],
    "sfx": [
     "thud"
-   ]
+   ],
+   "say": "A nail goes straight through the cell."
   },
   {
    "tag": "0.01 SEC",
@@ -36,7 +37,8 @@
    "anchor": "sep",
    "on": [
     "breach"
-   ]
+   ],
+   "say": "It tears the thin separator layer."
   },
   {
    "tag": "0.1 SEC",
@@ -49,7 +51,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "The two sides touch. Short circuit."
   },
   {
    "tag": "1 SEC",
@@ -62,7 +65,8 @@
    ],
    "sfx": [
     "sizzle"
-   ]
+   ],
+   "say": "Heat spikes instantly."
   },
   {
    "tag": "5 SEC",
@@ -76,7 +80,8 @@
    ],
    "sfx": [
     "sizzle"
-   ]
+   ],
+   "say": "The electrolyte boils into gas."
   },
   {
    "tag": "10 SEC",
@@ -86,7 +91,8 @@
    "anchor": "case",
    "on": [
     "swell"
-   ]
+   ],
+   "say": "The whole cell swells up."
   },
   {
    "tag": "15 SEC",
@@ -99,7 +105,8 @@
    ],
    "sfx": [
     "rise"
-   ]
+   ],
+   "say": "Now heat makes more heat. Thermal runaway."
   },
   {
    "tag": "20 SEC",
@@ -112,7 +119,8 @@
    ],
    "sfx": [
     "boom"
-   ]
+   ],
+   "say": "And it vents. In flames."
   }
  ],
  "end_tag": "1 MIN",
@@ -124,5 +132,6 @@
    "science",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "This is what happens inside a battery when it gets punctured."
 }

@@ -18,7 +18,8 @@
    ],
    "sfx": [
     "rise"
-   ]
+   ],
+   "say": "Microwave on."
   },
   {
    "tag": "0.5 SEC",
@@ -29,7 +30,8 @@
    "anchor": "grape",
    "on": [
     "trap"
-   ]
+   ],
+   "say": "Each grape traps the microwaves inside it."
   },
   {
    "tag": "1 SEC",
@@ -37,7 +39,8 @@
     "HEAT FROM",
     "THE CENTER"
    ],
-   "anchor": "grape"
+   "anchor": "grape",
+   "say": "So it heats from the center out."
   },
   {
    "tag": "2 SEC",
@@ -48,7 +51,8 @@
    "anchor": "bridge",
    "on": [
     "focus"
-   ]
+   ],
+   "say": "The energy piles up where the grapes touch."
   },
   {
    "tag": "2.5 SEC",
@@ -62,7 +66,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "It rips electrons off atoms."
   },
   {
    "tag": "3 SEC",
@@ -75,7 +80,8 @@
    ],
    "sfx": [
     "boom"
-   ]
+   ],
+   "say": "Plasma."
   },
   {
    "tag": "4 SEC",
@@ -90,7 +96,8 @@
     "trap",
     "focus",
     "ions"
-   ]
+   ],
+   "say": "Seriously, don't try this at home."
   }
  ],
  "end_tag": "4 SEC",
@@ -105,5 +112,6 @@
  },
  "sources": [
   "Khattak, Bianucci, Slepkov 2019 PNAS: Mie resonance hotspot at the junction"
- ]
+ ],
+ "hook_say": "Two grapes in a microwave make plasma. Here's why."
 }

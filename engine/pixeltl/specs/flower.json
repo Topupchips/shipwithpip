@@ -19,7 +19,8 @@
    "anchor": "cut",
    "sfx": [
     "crack"
-   ]
+   ],
+   "say": "The stem gets cut."
   },
   {
    "tag": "1 SEC",
@@ -30,7 +31,8 @@
    "anchor": "air",
    "on": [
     "air"
-   ]
+   ],
+   "say": "Air gets sucked into the water tubes."
   },
   {
    "tag": "1 MIN",
@@ -42,7 +44,8 @@
    "on": [
     "flow"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "In the vase, water rises up the stem."
   },
   {
    "tag": "DAY 1",
@@ -51,7 +54,8 @@
     "SOME TUBES"
    ],
    "anchor": "air",
-   "ff": 2
+   "ff": 2,
+   "say": "But air bubbles block some tubes."
   },
   {
    "tag": "DAY 2",
@@ -63,7 +67,8 @@
    "on": [
     "bacteria"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Bacteria start growing in the water."
   },
   {
    "tag": "DAY 4",
@@ -75,7 +80,8 @@
    "on": [
     "clog"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Their slime clogs the tubes."
   },
   {
    "tag": "DAY 5",
@@ -87,7 +93,8 @@
    "on": [
     "stop"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Water stops. The petals droop."
   },
   {
    "tag": "FIX",
@@ -99,7 +106,8 @@
    "on": [
     "recut"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "The fix. Recut the stem and change the water."
   }
  ],
  "end_tag": "DAY 6",
@@ -111,5 +119,6 @@
    "science",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Your flowers aren't dying of thirst."
 }

@@ -51,6 +51,7 @@ def build(argv):
         a, b = spec(rest[0])['short'], spec(rest[1])['short']
         sp['end_text'] = [f'NEXT: {a}', f'OR {b}?']
         sp['post']['vote'] = f'Next: {a.lower()} or {b.lower()}? Comment one.'
+        sp['end_say'] = f'Next. {a.lower()}, or {b.lower()}? Comment one.'
     tmp = '/tmp/_spec.json'; json.dump(sp, open(tmp, 'w'))
     r = sh(f'cd {ENG} && python3 core.py {tmp} {out} --sheet /tmp/sheet.png')
     print(r.stdout.strip() or r.stderr[-1500:])

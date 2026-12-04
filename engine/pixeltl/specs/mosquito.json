@@ -36,7 +36,8 @@
    ],
    "sfx": [
     "thud"
-   ]
+   ],
+   "say": "Six needles slide into your skin."
   },
   {
    "tag": "5 SEC",
@@ -47,7 +48,8 @@
    "anchor": "tip",
    "on": [
     "probe"
-   ]
+   ],
+   "say": "She probes around, hunting for a blood vessel."
   },
   {
    "tag": "10 SEC",
@@ -58,7 +60,8 @@
    "anchor": "tip",
    "on": [
     "saliva"
-   ]
+   ],
+   "say": "Her saliva stops your blood from clotting."
   },
   {
    "tag": "30 SEC",
@@ -75,7 +78,8 @@
    ],
    "sfx": [
     "pump"
-   ]
+   ],
+   "say": "Found one. Now she drinks."
   },
   {
    "tag": "2 MIN",
@@ -92,7 +96,8 @@
    "sfx": [
     "whoosh"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Full. She flies off."
   },
   {
    "tag": "3 MIN",
@@ -104,7 +109,8 @@
    "on": [
     "mast"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Your immune system spots her saliva."
   },
   {
    "tag": "20 MIN",
@@ -120,7 +126,8 @@
    "sfx": [
     "zap"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "And you get an itchy red bump."
   },
   {
    "tag": "HOUR 6",
@@ -135,7 +142,8 @@
    "off": [
     "nerve"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "White blood cells clean it up."
   },
   {
    "tag": "DAY 2",
@@ -147,7 +155,8 @@
     "swell",
     "mast"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "By day two, the itch fades."
   },
   {
    "tag": "DAY 4",
@@ -160,7 +169,8 @@
     "wbc",
     "saliva"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Four days later, it's gone."
   }
  ],
  "end_tag": "DAY 4",
@@ -172,5 +182,6 @@
    "science",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "A mosquito bite is way weirder than you think."
 }

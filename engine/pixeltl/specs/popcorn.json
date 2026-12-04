@@ -16,7 +16,8 @@
    "anchor": "hull",
    "on": [
     "heat"
-   ]
+   ],
+   "say": "Heat on."
   },
   {
    "tag": "MIN 1",
@@ -25,7 +26,8 @@
     "HEATS UP"
    ],
    "anchor": "water",
-   "ff": 2
+   "ff": 2,
+   "say": "The water inside starts heating up."
   },
   {
    "tag": "MIN 2",
@@ -40,7 +42,8 @@
    "sfx": [
     "sizzle"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "It turns to steam, but the hull traps it."
   },
   {
    "tag": "MIN 2.5",
@@ -52,7 +55,8 @@
    "on": [
     "soft"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "The starch goes soft and gooey."
   },
   {
    "tag": "180\u00b0C",
@@ -65,7 +69,8 @@
    ],
    "sfx": [
     "crack"
-   ]
+   ],
+   "say": "At about a hundred and eighty degrees, the hull gives way."
   },
   {
    "tag": "+0.03 SEC",
@@ -79,7 +84,8 @@
    ],
    "sfx": [
     "pop"
-   ]
+   ],
+   "say": "The starch blasts out as foam."
   },
   {
    "tag": "+1 SEC",
@@ -90,7 +96,8 @@
    "anchor": "foam",
    "off": [
     "heat"
-   ]
+   ],
+   "say": "And cools into popcorn."
   }
  ],
  "end_tag": "DONE",
@@ -102,5 +109,6 @@
    "science",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Every popcorn kernel is a tiny pressure cooker."
 }

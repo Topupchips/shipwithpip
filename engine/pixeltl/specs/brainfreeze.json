@@ -17,7 +17,8 @@
    "anchor": "ice",
    "on": [
     "ice"
-   ]
+   ],
+   "say": "Ice cream hits the roof of your mouth."
   },
   {
    "tag": "1 SEC",
@@ -28,7 +29,8 @@
    "anchor": "palate",
    "on": [
     "cold"
-   ]
+   ],
+   "say": "It chills fast."
   },
   {
    "tag": "3 SEC",
@@ -38,7 +40,8 @@
    "anchor": "vessel",
    "on": [
     "squeeze"
-   ]
+   ],
+   "say": "The blood vessels there squeeze tight."
   },
   {
    "tag": "5 SEC",
@@ -55,7 +58,8 @@
    ],
    "sfx": [
     "rise"
-   ]
+   ],
+   "say": "Then rush wide open."
   },
   {
    "tag": "6 SEC",
@@ -68,7 +72,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "A nerve fires."
   },
   {
    "tag": "7 SEC",
@@ -82,7 +87,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "And your brain feels it in your forehead."
   },
   {
    "tag": "10 SEC",
@@ -96,7 +102,8 @@
    ],
    "off": [
     "ice"
-   ]
+   ],
+   "say": "The fix. Press your tongue to the roof."
   },
   {
    "tag": "30 SEC",
@@ -112,7 +119,8 @@
     "pain",
     "tongue"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "It warms up. Pain gone."
   }
  ],
  "end_tag": "30 SEC",
@@ -124,5 +132,6 @@
    "science",
    "shipwithpip"
   ]
- }
+ },
+ "hook_say": "Brain freeze isn't actually in your brain."
 }

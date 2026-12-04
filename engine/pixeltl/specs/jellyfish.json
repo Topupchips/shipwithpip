@@ -30,7 +30,8 @@
    "anchor": "tentacle",
    "on": [
     "object"
-   ]
+   ],
+   "say": "A tentacle brushes your skin."
   },
   {
    "tag": "700 NANOSEC",
@@ -44,7 +45,8 @@
    ],
    "sfx": [
     "crack"
-   ]
+   ],
+   "say": "Its stinger cells fire in seven hundred nanoseconds."
   },
   {
    "tag": "0.01 SEC",
@@ -54,7 +56,8 @@
    "anchor": "site",
    "on": [
     "venom"
-   ]
+   ],
+   "say": "Tiny harpoons shoot venom straight in."
   },
   {
    "tag": "1 SEC",
@@ -65,7 +68,8 @@
    "anchor": "tentacle",
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "Then thousands more fire."
   },
   {
    "tag": "5 SEC",
@@ -76,7 +80,8 @@
    "anchor": "site",
    "on": [
     "damage"
-   ]
+   ],
+   "say": "The venom damages your skin cells."
   },
   {
    "tag": "10 SEC",
@@ -89,7 +94,8 @@
    ],
    "sfx": [
     "zap"
-   ]
+   ],
+   "say": "Your nerves light up. Burning pain."
   },
   {
    "tag": "1 MIN",
@@ -102,7 +108,8 @@
     "object",
     "fire"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Rinse the tentacle off with seawater."
   },
   {
    "tag": "5 MIN",
@@ -114,7 +121,8 @@
    "on": [
     "mast"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Your body releases histamine."
   },
   {
    "tag": "20 MIN",
@@ -126,7 +134,8 @@
     "red",
     "swell"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Red welts rise where it touched."
   },
   {
    "tag": "HOUR 4",
@@ -141,7 +150,8 @@
    "off": [
     "nerve"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "White blood cells move in."
   },
   {
    "tag": "DAY 2",
@@ -154,7 +164,8 @@
     "damage",
     "mast"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "By day two, the pain fades."
   },
   {
    "tag": "WEEK 2",
@@ -167,7 +178,8 @@
     "venom",
     "wbc"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "In about two weeks, the marks fade too."
   }
  ],
  "end_tag": "WEEK 2",
@@ -182,5 +194,6 @@
  },
  "sources": [
   "Nuchter et al. 2006 Curr Biol: nematocyst discharge ~700 ns"
- ]
+ ],
+ "hook_say": "A jellyfish sting is one of the fastest things in nature."
 }

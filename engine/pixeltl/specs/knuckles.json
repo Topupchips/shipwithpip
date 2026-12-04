@@ -15,7 +15,8 @@
    "anchor": "bone_r",
    "on": [
     "pull"
-   ]
+   ],
+   "say": "You pull your finger."
   },
   {
    "tag": "0.1 SEC",
@@ -26,14 +27,16 @@
    "anchor": "capsule",
    "on": [
     "pressure"
-   ]
+   ],
+   "say": "The joint space stretches."
   },
   {
    "tag": "0.2 SEC",
    "text": [
     "PRESSURE DROPS"
    ],
-   "anchor": "fluid"
+   "anchor": "fluid",
+   "say": "Pressure in the fluid drops."
   },
   {
    "tag": "0.3 SEC",
@@ -50,7 +53,8 @@
    ],
    "sfx": [
     "pop"
-   ]
+   ],
+   "say": "A gas cavity suddenly opens. That's the pop."
   },
   {
    "tag": "1 SEC",
@@ -60,7 +64,8 @@
    "anchor": "bubble",
    "on": [
     "release"
-   ]
+   ],
+   "say": "And the bubble stays there."
   },
   {
    "tag": "10 MIN",
@@ -69,7 +74,8 @@
     "AGAIN YET"
    ],
    "anchor": "bubble",
-   "ff": 2
+   "ff": 2,
+   "say": "That's why you can't crack it again right away."
   },
   {
    "tag": "20 MIN",
@@ -81,7 +87,8 @@
    "on": [
     "dissolve"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "After about twenty minutes, the gas dissolves back."
   },
   {
    "tag": "60 YEARS",
@@ -90,7 +97,8 @@
     "CRACKED 1 HAND"
    ],
    "anchor": "cart",
-   "ff": 2
+   "ff": 2,
+   "say": "One doctor cracked only one hand for sixty years."
   },
   {
    "tag": "RESULT",
@@ -102,7 +110,8 @@
    "on": [
     "healthy"
    ],
-   "ff": 2
+   "ff": 2,
+   "say": "Neither hand got arthritis."
   }
  ],
  "end_tag": "60 YEARS",
@@ -118,5 +127,6 @@
  "sources": [
   "Kawchuk et al. 2015 PLOS ONE (cavity inception, ~20 min refractory)",
   "Unger 1998 Arthritis Rheum (60 years, one hand)"
- ]
+ ],
+ "hook_say": "Cracking your knuckles isn't a bubble popping."
 }
