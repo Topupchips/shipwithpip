@@ -1,0 +1,25 @@
+{
+ "id": "latecoffee",
+ "kit": "synapse",
+ "short": "4 PM COFFEE",
+ "title": ["WHAT A 4 PM COFFEE", "DOES TO YOUR SLEEP"],
+ "start": ["adeno", "sleepy"],
+ "intro_tag": "SIP",
+ "hook_say": "That afternoon coffee is still in you at bedtime.",
+ "beats": [
+  {"tag": "0 MIN", "text": ["4 PM COFFEE"], "anchor": "blood", "on": ["blood"], "sfx": ["pop"], "say": "You drink a coffee at four in the afternoon."},
+  {"tag": "MIN 45", "text": ["PEAK IN YOUR", "BLOOD"], "anchor": "blood", "ff": 2, "say": "It peaks in your blood within an hour."},
+  {"tag": "MIN 50", "text": ["SLEEPY SIGNAL", "BLOCKED"], "anchor": "caff", "on": ["block"], "off": ["sleepy"], "ff": 2, "say": "It blocks your sleepy signal."},
+  {"tag": "HOUR 1", "text": ["YOU FEEL AWAKE"], "anchor": "neuron", "on": ["awake"], "ff": 2, "say": "You feel awake."},
+  {"tag": "HOUR 5", "text": ["UP TO HALF", "STILL IN YOU"], "anchor": "blood", "on": ["half"], "ff": 2, "say": "Five hours later, up to half is still in you."},
+  {"tag": "HOUR 6", "text": ["10 PM BEDTIME", "STILL BLOCKED"], "anchor": "receptor", "ff": 2, "say": "Ten at night. Bedtime. Your receptors are still blocked."},
+  {"tag": "HOUR 7", "text": ["YOU MAY NOT", "NOTICE IT"], "anchor": "neuron", "ff": 2, "say": "You may not even notice it."},
+  {"tag": "HOUR 14", "text": ["1 HOUR LESS", "SLEEP"], "anchor": "adeno", "on": ["crash"], "off": ["awake", "block"], "sfx": ["zap"], "ff": 2, "say": "Caffeine six hours before bed cut sleep by an hour."}
+ ],
+ "end_tag": "HOUR 14",
+ "post": {"caption": "Your 4 PM coffee is still working at bedtime. Guess how much sleep it can cost you.", "tags": ["coffee", "sleep", "caffeine", "shipwithpip"]},
+ "sources": [
+  "https://sleepeducation.org/sleep-caffeine/ (AASM): peak blood level within 30 to 60 minutes; half-life 3 to 5 hours; caffeine 6 hours before bedtime reduced total sleep time by 1 hour; effects can occur even when you are unaware of them",
+  "https://aasm.org/late-afternoon-and-early-evening-caffeine-can-disrupt-sleep/ (Drake et al. 2013, J Clin Sleep Med, the study behind the 6 hour finding)"
+ ]
+}
