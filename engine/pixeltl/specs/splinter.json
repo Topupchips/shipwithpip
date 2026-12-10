@@ -152,5 +152,10 @@
    "shipwithpip"
   ]
  },
- "hook_say": "Your body has a plan for every splinter."
+ "hook_say": "Your body can push a splinter out by itself.",
+ "hook_text": [
+  "YOUR BODY CAN",
+  "PUSH A SPLINTER",
+  "OUT BY ITSELF"
+ ]
 }

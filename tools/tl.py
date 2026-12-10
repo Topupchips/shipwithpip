@@ -5,6 +5,7 @@
   tl.py build ID [OUT]           render engine/pixeltl/specs/ID.json -> /tmp/reel.mp4 + /tmp/sheet.png
   tl.py prep ID                  host /tmp/reel.mp4, print URL and exact caption
   tl.py log ID PERMALINK "note"  log, advance queue, commit and push
+  tl.py logtrial ID PERMALINK "note"  log a Trial Reel remix (queue not advanced)
   tl.py fail ID "reason"         log a failure (queue not advanced)
   tl.py swap                     swap the next two queue items (vote result B won)
   tl.py add ID                   append a new spec id to the end of the queue
@@ -28,8 +29,20 @@ def upcoming(d, k=3):
     return rest[:k]
 
 
+TR = os.path.join(ROOT, 'state', 'trial.json')
+def trials(): return json.load(open(TR)) if os.path.exists(TR) else {'done': []}
+
+
+def mode():
+    from zoneinfo import ZoneInfo
+    h = datetime.datetime.now(ZoneInfo('America/Halifax')).hour
+    return 'trial' if 11 <= h < 17 else 'regular'
+
+
 def plan():
     d = q(); up = upcoming(d)
+    done = trials()['done']; cand = [x for x in d['queue'][:d['index']] if x not in done]
+    print(json.dumps({'mode': mode(), 'trial_candidate': cand[0] if cand else None}))
     last = [json.loads(l) for l in open(LOG) if l.strip()][-1:]
     print(json.dumps({'next': up[0] if up else None, 'next_after': up[1] if len(up) > 1 else None,
                       'left_in_queue': len(d['queue']) - d['index'], 'posted': d['queue'][:d['index']],
@@ -49,9 +62,9 @@ def build(argv):
     rest = [x for x in d['queue'][d['index']:] if x != i]
     if len(rest) >= 2:
         a, b = spec(rest[0])['short'], spec(rest[1])['short']
-        sp['end_text'] = [f'NEXT: {a}', f'OR {b}?']
-        sp['post']['vote'] = f'Next: {a.lower()} or {b.lower()}? Comment one.'
-        sp['end_say'] = f'Next. {a.lower()}, or {b.lower()}? Comment one.'
+        sp['end_text'] = [f'NEXT: {a}', f'OR {b}?', 'FOLLOW TO SEE IT']
+        sp['post']['vote'] = f'Next: {a.lower()} or {b.lower()}? Comment one, then follow @shipwithpip to see which wins.'
+        sp['end_say'] = f'Next. {a.lower()}, or {b.lower()}? Comment one, and follow to see it.'
     tmp = '/tmp/_spec.json'; json.dump(sp, open(tmp, 'w'))
     r = sh(f'cd {ENG} && python3 core.py {tmp} {out} --sheet /tmp/sheet.png')
     print(r.stdout.strip() or r.stderr[-1500:])
@@ -89,6 +102,15 @@ def log(argv):
     print('logged', i)
 
 
+def logtrial(argv):
+    i, link = argv[0], argv[1]; note = argv[2] if len(argv) > 2 else ''
+    tr = trials(); tr['done'].append(i); json.dump(tr, open(TR, 'w'), indent=1)
+    with open(LOG, 'a') as f:
+        f.write(json.dumps({'time': datetime.datetime.utcnow().isoformat() + 'Z', 'format': 'timeline', 'reel': i, 'status': 'posted_trial', 'permalink': link, 'note': note}) + '\n')
+    sh(f'cd {ROOT} && git add -A engine/pixeltl/specs')
+    commit(f'log: trial {i}'); print('logged trial', i)
+
+
 def fail(argv):
     with open(LOG, 'a') as f:
         f.write(json.dumps({'time': datetime.datetime.utcnow().isoformat() + 'Z', 'format': 'timeline', 'reel': argv[0], 'status': 'failed', 'note': argv[1]}) + '\n')
@@ -108,4 +130,4 @@ def add(argv):
 if __name__ == '__main__':
     a = sys.argv[1:]
     {'plan': lambda: plan(), 'build': lambda: build(a[1:]), 'prep': lambda: prep(a[1:]), 'log': lambda: log(a[1:]),
-     'fail': lambda: fail(a[1:]), 'swap': lambda: swap(), 'add': lambda: add(a[1:])}[a[0]]()
+     'logtrial': lambda: logtrial(a[1:]), 'fail': lambda: fail(a[1:]), 'swap': lambda: swap(), 'add': lambda: add(a[1:])}[a[0]]()

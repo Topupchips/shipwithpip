@@ -174,5 +174,10 @@
    "shipwithpip"
   ]
  },
- "hook_say": "A sunburn starts hours before it turns red."
+ "hook_say": "Sunburned skin cells self destruct on purpose.",
+ "hook_text": [
+  "SUNBURNED CELLS",
+  "SELF-DESTRUCT",
+  "ON PURPOSE"
+ ]
 }

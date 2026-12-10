@@ -19,6 +19,7 @@ F_LAB = ImageFont.truetype(FONT, 21)
 F_TAG = ImageFont.truetype(FONT, 20)
 F_TTL = ImageFont.truetype(FONT, 22)
 F_END = ImageFont.truetype(FONT, 24)
+F_HOOK = ImageFont.truetype(FONT, 44)
 LCX, LCY, LR = 120, 222, 116
 WS = 2 * LR + 2
 BG = (11, 14, 22)
@@ -135,7 +136,17 @@ class Reel:
             rd.ellipse([cx - r - 3, cy - r - 3, cx + r + 3, cy + r + 3], outline=(60, 30, 36), width=2)
         big = can.resize((LW * S, LH * S), Image.NEAREST).crop((0, 0, OW, OH))
         d = ImageDraw.Draw(big)
-        if not (c0 <= t < c1):
+        hook = sp.get('hook_text')
+        if hook and t < a0:
+            # big on-screen hook from frame 0 (also the cover frame); pops in line by line
+            lh = 60; top = 250
+            band = Image.new('RGBA', (OW, lh * len(hook) + 48), (0, 0, 0, 185))
+            big.paste(band, (0, top - 24), band); d = ImageDraw.Draw(big)
+            for i, ln in enumerate(hook):
+                w = d.textlength(ln, font=F_HOOK)
+                col = (255, 210, 63) if i == len(hook) - 1 else (255, 255, 255)
+                outlined(d, ((OW - w) / 2, top + i * lh), ln, F_HOOK, fill=col, w=3)
+        elif not (c0 <= t < c1):
             for i, ln in enumerate(sp['title']):
                 w = d.textlength(ln, font=F_TTL)
                 outlined(d, ((OW - w) / 2, 104 + i * 34), ln, F_TTL)
@@ -159,7 +170,7 @@ class Reel:
                 for i, ln in enumerate(end):
                     n = int(len(ln) * k)
                     w = d.textlength(ln, font=F_END)
-                    outlined(d, ((OW - w) / 2, 1080 + i * 40), ln[:n], F_END, fill=(255, 210, 63))
+                    outlined(d, ((OW - w) / 2, 1080 + i * 40), ln[:n], F_END, fill=(255, 255, 255) if ln.startswith('FOLLOW') else (255, 210, 63))
         return big
 
     # ------------------------------------------------------------ audio
@@ -349,6 +360,10 @@ def check(spec):
         for ln in b.get('text', []):
             if len(ln) > 16: issues.append(f'label line too long (16 max): {ln}')
         if len(b.get('text', [])) > 2: issues.append('label over 2 lines')
+    for ln in spec.get('hook_text', []):
+        if len(ln) > 15: issues.append(f'hook_text line too long (15 max): {ln}')
+    if len(spec.get('hook_text', [])) > 3: issues.append('hook_text over 3 lines')
+    if not spec.get('hook_text'): issues.append('missing hook_text (big on-screen hook)')
     for ln in spec['title']:
         if len(ln) > 26: issues.append(f'title line too long (26 max): {ln}')
     return issues

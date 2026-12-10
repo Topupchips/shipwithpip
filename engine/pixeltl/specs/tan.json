@@ -2,25 +2,139 @@
  "id": "tan",
  "kit": "skin",
  "short": "TAN",
- "title": ["WHAT A TAN REALLY", "IS INSIDE YOUR SKIN"],
- "params": {"bg": "beach", "actor": "sun", "object": "uv", "mark": "tan", "site": [112, 66]},
+ "title": [
+  "WHAT A TAN REALLY",
+  "IS INSIDE YOUR SKIN"
+ ],
+ "params": {
+  "bg": "beach",
+  "actor": "sun",
+  "object": "uv",
+  "mark": "tan",
+  "site": [
+   112,
+   66
+  ]
+ },
  "intro_tag": "REAL TIME",
  "hook_say": "A tan is your skin reacting to DNA damage.",
  "beats": [
-  {"tag": "0 SEC", "text": ["UV LIGHT", "HITS SKIN"], "anchor": "epi", "on": ["object"], "say": "UV light hits your skin."},
-  {"tag": "1 SEC", "text": ["UVB DAMAGES", "DNA"], "anchor": "dna", "on": ["dna"], "sfx": ["zap"], "say": "UVB damages the DNA in your skin cells."},
-  {"tag": "HOUR 12", "text": ["REPAIR FIRST,", "PIGMENT LATER"], "anchor": "dna", "ff": 2, "say": "Cells repair the DNA first. Pigment waits."},
-  {"tag": "DAY 1", "text": ["MELANIN", "PRODUCTION UP"], "anchor": "melanin", "on": ["melanin"], "off": ["dna"], "ff": 2, "say": "Then they ramp up melanin production."},
-  {"tag": "DAY 2", "text": ["PASSED INTO", "SKIN CELLS"], "anchor": "melanin", "ff": 2, "say": "The melanin is passed into nearby skin cells."},
-  {"tag": "DAY 3", "text": ["TAN SHOWS UP"], "anchor": "surf", "ff": 2, "sfx": ["pop"], "say": "Two or three days later, the tan shows."},
-  {"tag": "DAY 4", "text": ["ONLY ABOUT", "SPF 3"], "anchor": "epi", "ff": 2, "say": "It only protects like S P F three."},
-  {"tag": "WEEKS", "text": ["TAN FADES"], "anchor": "surf", "off": ["melanin"], "ff": 2, "say": "A few weeks later, it fades."}
+  {
+   "tag": "0 SEC",
+   "text": [
+    "UV LIGHT",
+    "HITS SKIN"
+   ],
+   "anchor": "epi",
+   "on": [
+    "object"
+   ],
+   "say": "UV light hits your skin."
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "UVB DAMAGES",
+    "DNA"
+   ],
+   "anchor": "dna",
+   "on": [
+    "dna"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "say": "UVB damages the DNA in your skin cells."
+  },
+  {
+   "tag": "HOUR 12",
+   "text": [
+    "REPAIR FIRST,",
+    "PIGMENT LATER"
+   ],
+   "anchor": "dna",
+   "ff": 2,
+   "say": "Cells repair the DNA first. Pigment waits."
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "MELANIN",
+    "PRODUCTION UP"
+   ],
+   "anchor": "melanin",
+   "on": [
+    "melanin"
+   ],
+   "off": [
+    "dna"
+   ],
+   "ff": 2,
+   "say": "Then they ramp up melanin production."
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "PASSED INTO",
+    "SKIN CELLS"
+   ],
+   "anchor": "melanin",
+   "ff": 2,
+   "say": "The melanin is passed into nearby skin cells."
+  },
+  {
+   "tag": "DAY 3",
+   "text": [
+    "TAN SHOWS UP"
+   ],
+   "anchor": "surf",
+   "ff": 2,
+   "sfx": [
+    "pop"
+   ],
+   "say": "Two or three days later, the tan shows."
+  },
+  {
+   "tag": "DAY 4",
+   "text": [
+    "ONLY ABOUT",
+    "SPF 3"
+   ],
+   "anchor": "epi",
+   "ff": 2,
+   "say": "It only protects like S P F three."
+  },
+  {
+   "tag": "WEEKS",
+   "text": [
+    "TAN FADES"
+   ],
+   "anchor": "surf",
+   "off": [
+    "melanin"
+   ],
+   "ff": 2,
+   "say": "A few weeks later, it fades."
+  }
  ],
  "end_tag": "WEEKS",
- "post": {"caption": "A tan is your skin reacting to DNA damage. Guess how much sun protection it actually gives you.", "tags": ["tanning", "skin", "biology", "shipwithpip"]},
+ "post": {
+  "caption": "A tan is your skin reacting to DNA damage. Guess how much sun protection it actually gives you.",
+  "tags": [
+   "tanning",
+   "skin",
+   "biology",
+   "shipwithpip"
+  ]
+ },
  "sources": [
   "https://en.wikipedia.org/wiki/Sun_tan (UVB triggers melanogenesis as a reaction to DNA photodamage; delayed tan visible two or three days after exposure; modest SPF of 3; lasts a few weeks or months)",
   "https://www.technologynetworks.com/proteomics/news/why-does-your-tan-appear-after-youve-left-the-beach-377170 (Tel Aviv University study: ATM holds back MITF pigment program until DNA repair peaks; pigmentation deepens 24 to 72 hours after exposure; melanin deposited into surrounding keratinocytes)",
   "https://www.skincancer.org/blog/why-do-we-still-tan/ (dermatologists see DNA damage in tanned skin)"
+ ],
+ "hook_text": [
+  "A TAN IS YOUR",
+  "SKIN REACTING",
+  "TO DNA DAMAGE"
  ]
 }
