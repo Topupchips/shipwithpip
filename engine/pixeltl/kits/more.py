@@ -84,8 +84,13 @@ class Gut(Base):
         sq = 1 + 0.2 * math.sin(t * 6)
         shrink = 1 - 0.2 * tl.rise('absorb', t, 2.0)
         r = 7 * shrink
-        d.ellipse([x - r * sq, y - r / sq, x + r * sq, y + r / sq], fill=(250, 140, 190), outline=(190, 80, 130))
-        d.point((x - 2, y - 2), fill=(255, 220, 240))
+        if self.P.get('item', 'gum') == 'seed':
+            r = 5
+            d.ellipse([x - r * 0.7, y - r, x + r * 0.7, y + r], fill=(40, 30, 28), outline=(20, 14, 12))
+            d.point((x - 1, y - 2), fill=(140, 120, 100))
+        else:
+            d.ellipse([x - r * sq, y - r / sq, x + r * sq, y + r / sq], fill=(250, 140, 190), outline=(190, 80, 130))
+            d.point((x - 2, y - 2), fill=(255, 220, 240))
         ab = tl.p('absorb', t, 1.0, 1.5)
         if ab > 0:
             rr = random.Random(5)
@@ -96,7 +101,7 @@ class Gut(Base):
         return im
 
     def outside(self, t, phase):
-        return SC.mouth_scene('gum', phase, t, self.tl.intro - 1.4)
+        return SC.mouth_scene(self.P.get('item', 'gum'), phase, t, self.tl.intro - 1.4)
 
 
 # ====================================================================== JOINT

@@ -180,6 +180,11 @@ def mouth_scene(item, phase, t, t_end_intro, healed=False):
         if t < 1.8:
             if item == 'gum':
                 d.ellipse([x - 7, y - 5, x + 7, y + 5], fill=(250, 140, 190), outline=(200, 90, 140))
+            elif item == 'seed':
+                d.polygon([(x + 4, y - 14), (x + 40, y - 14), (x + 22, y + 16)], fill=(230, 60, 80), outline=(60, 140, 60))
+                d.line([(x + 6, y - 13), (x + 38, y - 13)], fill=(90, 170, 80), width=3)
+                for sx, sy in ((14, -6), (24, -4), (30, -8), (21, 4)): d.ellipse([x + sx, y + sy, x + sx + 2, y + sy + 3], fill=(30, 20, 20))
+                d.ellipse([x - 2, y - 3, x + 2, y + 3], fill=(30, 20, 20))
             elif item == 'icecream':
                 d.polygon([(x + 6, y), (x + 40, y - 10), (x + 40, y + 10)], fill=(214, 160, 90), outline=(150, 100, 50))
                 d.ellipse([x - 8, y - 10, x + 12, y + 10], fill=(250, 220, 230), outline=(220, 170, 190))

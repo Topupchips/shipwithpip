@@ -1,0 +1,118 @@
+{
+ "id": "watermelonseed",
+ "kit": "gut",
+ "short": "WATERMELON SEED",
+ "title": [
+  "WHAT HAPPENS TO A",
+  "SWALLOWED SEED"
+ ],
+ "params": {
+  "item": "seed"
+ },
+ "intro_tag": "GULP",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "SEED SWALLOWED"
+   ],
+   "anchor": "gum",
+   "at": "esoph",
+   "sfx": [
+    "whoosh"
+   ],
+   "say": "You swallow a watermelon seed."
+  },
+  {
+   "tag": "MIN 1",
+   "text": [
+    "IN THE STOMACH"
+   ],
+   "anchor": "gum",
+   "at": "stomach",
+   "say": "It drops into your stomach."
+  },
+  {
+   "tag": "MIN 30",
+   "text": [
+    "DARK + FULL",
+    "OF ACID"
+   ],
+   "anchor": "stomach",
+   "on": [
+    "acid"
+   ],
+   "ff": 2,
+   "say": "It is dark in there, and full of acid."
+  },
+  {
+   "tag": "HOUR 1",
+   "text": [
+    "NO SOIL. IT",
+    "CAN'T SPROUT"
+   ],
+   "anchor": "gum",
+   "ff": 2,
+   "say": "No soil, no nutrients. It cannot grow."
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "INTO THE COLON"
+   ],
+   "anchor": "gum",
+   "off": [
+    "acid"
+   ],
+   "ff": 2,
+   "at": "cecum",
+   "say": "About six hours in, it reaches your colon."
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "MOVES WITH",
+    "EVERYTHING ELSE"
+   ],
+   "anchor": "gum",
+   "ff": 2,
+   "at": "colon_across",
+   "say": "It moves along with everything else."
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "OUT. NO",
+    "WATERMELON"
+   ],
+   "anchor": "colon",
+   "ff": 2,
+   "at": "exit",
+   "sfx": [
+    "pop"
+   ],
+   "say": "About two days later, it is out. No watermelon."
+  }
+ ],
+ "end_tag": "DAY 2",
+ "post": {
+  "caption": "Your stomach is the worst garden on Earth. Guess how long the seed stays inside.",
+  "tags": [
+   "myths",
+   "watermelon",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "hook_say": "Your stomach cannot grow a watermelon. Here's why.",
+ "hook_text": [
+  "YOUR STOMACH",
+  "CAN'T GROW A",
+  "WATERMELON"
+ ],
+ "sources": [
+  "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340 (about six hours through stomach and small intestine; colon 36 to 48 hours; average meal about two days)",
+  "https://wonderopolis.org/wonder/will-a-watermelon-grow-in-your-belly-if-you-swallow-a-seed (myth; acidic stomach not hospitable to plants; seeds need soil and nutrients; seed passes through and is eliminated)",
+  "https://www.tastingtable.com/898007/can-eating-watermelon-seeds-make-you-sick (stomach is dark and filled with acids and enzymes; seed passes through)"
+ ]
+}
