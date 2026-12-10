@@ -223,5 +223,10 @@
   ]
  },
  "short": "BEE STING",
- "hook_say": "This is what a bee sting actually does to you."
+ "hook_say": "The stinger keeps pumping venom after the bee is gone.",
+ "hook_text": [
+  "YOUR BEE STING",
+  "KEEPS PUMPING",
+  "WITHOUT THE BEE"
+ ]
 }
