@@ -1,0 +1,148 @@
+{
+ "title": "p6 - the bee who chose violence",
+ "cast": [
+  "pip",
+  "dex",
+  "flop"
+ ],
+ "scene": "city",
+ "hook": "The bee DIES to sting you",
+ "hook_color": "red",
+ "hook_dur": 2.6,
+ "seed": 21,
+ "beats": [
+  {
+   "who": "pip",
+   "say": "Just chilling at the picnic. Nothing can ruin today.",
+   "mood": "happy"
+  },
+  {
+   "who": "dex",
+   "say": "Hi. I'm a worker honeybee. And I have chosen violence.",
+   "mood": "smug",
+   "rehook": "DEX IS THE BEE"
+  },
+  {
+   "who": "pip",
+   "say": "OW! Why is half of you still in my arm?!",
+   "mood": "shocked"
+  },
+  {
+   "who": "dex",
+   "say": "My stinger has barbs. It can't come back out. So I rip off and leave my guts behind.",
+   "mood": "smug",
+   "panel": {
+    "type": "note",
+    "lines": [
+     "Barbed stinger",
+     [
+      "stays in.",
+      "red"
+     ]
+    ],
+    "sub": "The worker bee dies"
+   }
+  },
+  {
+   "who": "flop",
+   "say": "Bro left his whole back half and it's still working.",
+   "mood": "shocked",
+   "rehook": "IT KEEPS PUMPING"
+  },
+  {
+   "who": "dex",
+   "say": "My venom sac keeps pumping for up to a minute. Without me. Loyal.",
+   "mood": "smug"
+  },
+  {
+   "who": "pip",
+   "say": "Do I scrape it or pinch it? Help!",
+   "mood": "shocked"
+  },
+  {
+   "who": "flop",
+   "say": "Doesn't matter. Speed matters. Every second it stays in, the bump gets bigger.",
+   "mood": "annoyed",
+   "panel": {
+    "type": "chat",
+    "bubbles": [
+     [
+      "you",
+      "scrape or pinch??"
+     ],
+     [
+      "ai",
+      "Either. Just do it NOW."
+     ],
+     [
+      "you",
+      "ok done"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "pip",
+   "say": "Why is it red and puffy now?",
+   "mood": "annoyed"
+  },
+  {
+   "who": "flop",
+   "say": "Venom triggers redness, and the swelling can keep growing for two days.",
+   "mood": "smug",
+   "panel": {
+    "type": "list",
+    "title": "The aftermath",
+    "rows": [
+     [
+      "x",
+      "Burning pain",
+      "1 to 2 hours"
+     ],
+     [
+      "x",
+      "Redness",
+      "about 3 days"
+     ],
+     [
+      "x",
+      "Swelling",
+      "grows up to 2 days"
+     ]
+    ]
+   }
+  },
+  {
+   "who": "dex",
+   "say": "And me? I don't survive this. Worth it.",
+   "mood": "happy",
+   "rehook": "RIP DEX"
+  },
+  {
+   "who": "pip",
+   "say": "Be honest. Have you ever been stung?",
+   "mood": "shocked",
+   "sticker": {
+    "top": "Comment",
+    "word": "OUCH"
+   }
+  }
+ ],
+ "title_post": "The bee who chose violence",
+ "caption": "A worker honeybee dies when it stings you. Its barbed stinger stays in your skin, and the venom keeps pumping without the bee for up to a minute. Scrape or pinch? Doesn't matter. Speed does.\n\nHave you ever been stung? Comment OUCH.",
+ "hashtags": [
+  "bees",
+  "beesting",
+  "biology",
+  "didyouknow",
+  "shipwithpip"
+ ],
+ "pinned_comment": "Comment OUCH if a bee has ever got you",
+ "sources": [
+  "Worker bee dies, barbed stinger, pumps 45 to 60 s: https://ucanr.edu/blog/bug-squad/article/why-do-honey-bees-die-when-they-sting",
+  "Speed matters, method doesn't: https://bees.ucr.edu/stings.html",
+  "Delivery mostly done by 30 s: https://pmc.ncbi.nlm.nih.gov/articles/PMC7292703",
+  "Pain 1 to 2 h, redness 3 days, swelling increases for 48 h: https://www.seattlechildrens.org/conditions/a-z/bee-or-yellow-jacket-sting/"
+ ],
+ "end_hold": 2.4
+}
