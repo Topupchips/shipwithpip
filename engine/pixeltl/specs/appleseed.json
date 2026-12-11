@@ -1,0 +1,28 @@
+{
+ "id": "appleseed",
+ "kit": "gut",
+ "short": "APPLE SEED",
+ "title": ["WHAT HAPPENS TO A", "SWALLOWED APPLE SEED"],
+ "params": {"item": "appleseed"},
+ "intro_tag": "GULP",
+ "beats": [
+  {"tag": "0 SEC", "text": ["SEED SWALLOWED", "WHOLE"], "anchor": "gum", "at": "esoph", "sfx": ["whoosh"], "say": "You swallow an apple seed whole."},
+  {"tag": "MIN 1", "text": ["IN THE STOMACH"], "anchor": "gum", "at": "stomach", "say": "It drops into your stomach."},
+  {"tag": "MIN 30", "text": ["HARD SHELL", "KEEPS IT SEALED"], "anchor": "gum", "on": ["acid"], "ff": 2, "say": "Its hard outer shell keeps it sealed."},
+  {"tag": "HOUR 1", "text": ["CYANIDE MAKER", "STAYS LOCKED"], "anchor": "gum", "ff": 2, "say": "The chemical inside stays locked away."},
+  {"tag": "HOUR 2", "text": ["ONLY CHEWING", "RELEASES IT"], "anchor": "gum", "off": ["acid"], "ff": 2, "at": "small", "say": "Only crushing or chewing would release cyanide."},
+  {"tag": "HOUR 3", "text": ["ADULT: 150+", "CHEWED SEEDS"], "anchor": "gum", "ff": 2, "at": "small2", "say": "Harming an adult takes a hundred fifty chewed seeds."},
+  {"tag": "HOUR 6", "text": ["INTO THE COLON"], "anchor": "gum", "ff": 2, "at": "cecum", "say": "About six hours in, it reaches your colon."},
+  {"tag": "DAY 1", "text": ["STILL WHOLE"], "anchor": "gum", "ff": 2, "at": "colon_across", "say": "Still whole. Still sealed."},
+  {"tag": "DAY 2", "text": ["OUT IN", "ONE PIECE"], "anchor": "colon", "ff": 2, "at": "exit", "sfx": ["pop"], "say": "About two days later, it passes right through."}
+ ],
+ "end_tag": "DAY 2",
+ "post": {"caption": "Apple seeds only make cyanide when they get crushed or chewed. Guess how many chewed seeds it takes to harm an adult.", "tags": ["myths", "apple", "science", "shipwithpip"]},
+ "hook_say": "Apple seeds only make cyanide if you chew them.",
+ "hook_text": ["YOUR APPLE SEED", "MAKES CYANIDE", "ONLY IF CHEWED"],
+ "sources": [
+  "https://www.britannica.com/story/can-apple-seeds-kill-you (amygdalin accessible only if seeds are crushed or chewed; a whole unbroken seed will pass right through; average adult would need 150 to several thousand crushed seeds depending on variety)",
+  "https://www.poison.org/articles/an-apple-a-day-keeps-the-doctor-away-but-what-about-the-seeds (seeds protected by a hard outer shell; you would need to chew or grind hundreds of seeds to release enough hydrogen cyanide to cause toxicity)",
+  "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340 (about six hours through stomach and small intestine; colon 36 to 48 hours; average about two days)"
+ ]
+}

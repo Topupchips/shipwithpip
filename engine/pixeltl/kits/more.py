@@ -84,7 +84,7 @@ class Gut(Base):
         sq = 1 + 0.2 * math.sin(t * 6)
         shrink = 1 - 0.2 * tl.rise('absorb', t, 2.0)
         r = 7 * shrink
-        if self.P.get('item', 'gum') == 'seed':
+        if self.P.get('item', 'gum') in ('seed', 'appleseed'):
             r = 5
             d.ellipse([x - r * 0.7, y - r, x + r * 0.7, y + r], fill=(40, 30, 28), outline=(20, 14, 12))
             d.point((x - 1, y - 2), fill=(140, 120, 100))
