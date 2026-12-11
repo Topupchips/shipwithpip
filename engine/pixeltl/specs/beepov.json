@@ -1,0 +1,236 @@
+{
+ "id": "beepov",
+ "kit": "skin",
+ "title": [
+  "POV: YOU ARE A BEE",
+  "AND YOU JUST STUNG"
+ ],
+ "params": {
+  "bg": "garden",
+  "actor": "bee",
+  "object": "stinger",
+  "mark": "dot"
+ },
+ "start": [
+  "abdomen"
+ ],
+ "intro_sfx": [
+  "buzz@2.3",
+  "thud@2.25"
+ ],
+ "beats": [
+  {
+   "tag": "0.01 SEC",
+   "text": [
+    "STINGER GOES",
+    "IN. NO CAP"
+   ],
+   "anchor": "surf",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "thud"
+   ],
+   "say": "I go in. Full send. No hesitation."
+  },
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "BARBS SAID",
+    "STAY"
+   ],
+   "anchor": "barb",
+   "on": [
+    "barbs"
+   ],
+   "say": "My stinger has barbs. It is stuck. Bro."
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "I RIP FREE",
+    "AND I DIE"
+   ],
+   "anchor": "abdomen",
+   "off": [
+    "abdomen"
+   ],
+   "on": [
+    "sac"
+   ],
+   "say": "I rip free. And I die. Worth it."
+  },
+  {
+   "tag": "5 SEC",
+   "text": [
+    "MY BUTT KEEPS",
+    "PUMPING. SOLO"
+   ],
+   "anchor": "sac",
+   "on": [
+    "venom"
+   ],
+   "sfx": [
+    "pump"
+   ],
+   "say": "My venom sac keeps pumping. Without me. Loyal."
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "MELITTIN",
+    "POPS CELLS"
+   ],
+   "anchor": "site",
+   "on": [
+    "damage"
+   ],
+   "sfx": [
+    "pump"
+   ],
+   "say": "Melittin pops their cells like bubble wrap."
+  },
+  {
+   "tag": "15 SEC",
+   "text": [
+    "PAIN NERVE",
+    "SCREAMS"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve"
+   ],
+   "sfx": [
+    "zap",
+    "pump"
+   ],
+   "say": "Their pain nerve fires. Main character moment."
+  },
+  {
+   "tag": "30 SEC",
+   "ff": 2,
+   "text": [
+    "THEY SCRAPE",
+    "IT OUT"
+   ],
+   "anchor": "shaft",
+   "off": [
+    "object",
+    "sac",
+    "barbs"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "say": "They finally scrape it out. Took them long enough."
+  },
+  {
+   "tag": "1 MIN",
+   "ff": 2,
+   "text": [
+    "MAST CELLS",
+    "PANIC"
+   ],
+   "anchor": "mast",
+   "on": [
+    "mast"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "say": "Mast cells panic and dump histamine."
+  },
+  {
+   "tag": "5 MIN",
+   "ff": 2,
+   "text": [
+    "RED ERA"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "red"
+   ],
+   "say": "Blood vessels widen. Red era unlocked."
+  },
+  {
+   "tag": "20 MIN",
+   "ff": 2,
+   "text": [
+    "SWOLLEN",
+    "ARC"
+   ],
+   "anchor": "fluid",
+   "on": [
+    "swell"
+   ],
+   "off": [
+    "nerve"
+   ],
+   "say": "Fluid leaks out. Swollen arc."
+  },
+  {
+   "tag": "HOUR 4",
+   "ff": 2,
+   "text": [
+    "WHITE CELLS",
+    "CLEAN UP"
+   ],
+   "anchor": "wbc",
+   "on": [
+    "wbc"
+   ],
+   "off": [
+    "mast"
+   ],
+   "say": "White blood cells show up for cleanup duty."
+  },
+  {
+   "tag": "DAY 2",
+   "ff": 2,
+   "text": [
+    "SWELLING",
+    "FADES"
+   ],
+   "anchor": "surf_r",
+   "off": [
+    "red",
+    "swell",
+    "venom",
+    "damage"
+   ],
+   "say": "Day two. The swelling fades."
+  },
+  {
+   "tag": "DAY 5",
+   "ff": 2,
+   "text": [
+    "BACK TO",
+    "NORMAL. RIP ME"
+   ],
+   "anchor": "surf",
+   "off": [
+    "wbc"
+   ],
+   "say": "Day five. They are fine. I am not."
+  }
+ ],
+ "end_tag": "DAY 5",
+ "post": {
+  "caption": "POV: you're a honeybee and you just stung someone. Guess how long the venom sac keeps pumping after the bee is gone.",
+  "tags": [
+   "bees",
+   "povstory",
+   "biology",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "short": "BEE STING",
+ "hook_say": "P O V. You are a bee. You just stung someone.",
+ "hook_text": [
+  "POV: YOU'RE A",
+  "BEE AND YOU",
+  "JUST STUNG"
+ ]
+}
