@@ -1,0 +1,166 @@
+{
+ "id": "jellypee",
+ "kit": "skin",
+ "short": "JELLYFISH PEE",
+ "title": [
+  "PEE ON A",
+  "JELLYFISH STING?"
+ ],
+ "params": {
+  "bg": "sea",
+  "actor": "jelly",
+  "object": "tentacle",
+  "venom": [
+   230,
+   120,
+   255
+  ],
+  "mark": "welts"
+ },
+ "intro_sfx": [
+  "whoosh@1.0"
+ ],
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "TENTACLE",
+    "TOUCHES SKIN"
+   ],
+   "anchor": "tentacle",
+   "say": "A tentacle brushes your skin.",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "thud"
+   ]
+  },
+  {
+   "tag": "0.1 SEC",
+   "text": [
+    "STINGERS FIRE,",
+    "VENOM GOES IN"
+   ],
+   "anchor": "thread",
+   "say": "Stinger cells fire in a tenth of a second.",
+   "on": [
+    "fire",
+    "venom"
+   ]
+  },
+  {
+   "tag": "10 SEC",
+   "text": [
+    "BURNING PAIN"
+   ],
+   "anchor": "nerve",
+   "say": "Then the burning starts.",
+   "on": [
+    "nerve",
+    "damage"
+   ]
+  },
+  {
+   "tag": "60 SEC",
+   "text": [
+    "SOMEONE PEES",
+    "ON IT"
+   ],
+   "anchor": "tentacle",
+   "say": "A minute later, someone pees on it."
+  },
+  {
+   "tag": "61 SEC",
+   "text": [
+    "MORE STINGERS",
+    "FIRE"
+   ],
+   "anchor": "thread",
+   "say": "Pee is mostly water, so more stingers fire.",
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "MIN 2",
+   "text": [
+    "SEAWATER RINSE",
+    "WORKS BETTER"
+   ],
+   "anchor": "tentacle",
+   "say": "A seawater rinse is the better move.",
+   "off": [
+    "object",
+    "fire"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "MIN 5",
+   "text": [
+    "PAIN PEAKS"
+   ],
+   "anchor": "fluid",
+   "say": "Pain usually peaks around five minutes.",
+   "on": [
+    "mast",
+    "red",
+    "swell"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 3",
+   "text": [
+    "PAIN EASES"
+   ],
+   "anchor": "surf_r",
+   "say": "Over the next few hours, it eases.",
+   "off": [
+    "swell",
+    "damage"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "PAIN GONE"
+   ],
+   "anchor": "surf",
+   "say": "Within a day, the pain is gone.",
+   "off": [
+    "nerve",
+    "mast",
+    "venom"
+   ],
+   "ff": 2,
+   "sfx": [
+    "pop"
+   ]
+  }
+ ],
+ "end_tag": "DAY 1",
+ "post": {
+  "caption": "Peeing on a jellyfish sting can make more stingers fire. Guess when the pain peaks.",
+  "tags": [
+   "jellyfish",
+   "myths",
+   "beach",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "hook_say": "Peeing on a jellyfish sting can make it worse.",
+ "hook_text": [
+  "PEEING ON IT",
+  "CAN MAKE THE",
+  "STING WORSE"
+ ],
+ "sources": [
+  "https://www.scientificamerican.com/article/fact-or-fiction-urinating/ (urine can aggravate stingers into releasing more venom; too dilute urine acts like freshwater and makes stingers fire; rinse with saltwater; pain typically peaks five minutes after the sting, dissipates over the next few hours, not longer than 24 hours)",
+  "https://health.clevelandclinic.org/pee-jellyfish-sting (urine can increase pain and provoke stingers to release more venom; urine is mostly water; wash tentacles off with seawater, not fresh water; stings typically improve within a few hours)",
+  "https://www.healthline.com/health/does-peeing-on-a-jellyfish-sting-help (no; water dilutes ammonia and urea too much; cnidocyte fires in as little as 1/10 of a second; wash with sea water not fresh water)"
+ ]
+}
