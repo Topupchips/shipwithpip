@@ -1,0 +1,413 @@
+{
+ "name": [
+  "PUNGOLINA",
+  "KAMIKAZINA"
+ ],
+ "hook": [
+  "THIS BEE DIES",
+  "TO STING YOU"
+ ],
+ "voice": "im_nicola",
+ "speed": 0.95,
+ "bpm": 130,
+ "lead": 0.6,
+ "lex": {
+  "pungolina": "p ˌ u ŋ ɡ ə l ˈ i n ə",
+  "kamikazina": "k ˌ ɑ m ə k ɑ z ˈ i n ə"
+ },
+ "beats": [
+  {
+   "scene": 0,
+   "say": "This bee dies to sting you.",
+   "nocap": true,
+   "fx": [
+    {
+     "at": -0.45,
+     "k": "impact"
+    }
+   ],
+   "keys": [
+    {
+     "at": -0.6,
+     "pos": [
+      0,
+      -0.16
+     ],
+     "scale": 0.42,
+     "ease": 0.01
+    }
+   ]
+  },
+  {
+   "scene": 0,
+   "say": "Pungolina Kamikazina!",
+   "speed": 0.9,
+   "nocap": true,
+   "events": [
+    {
+     "at": 0.0,
+     "k": "name",
+     "y": 380,
+     "d": 1.75
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.0,
+     "k": "punch"
+    }
+   ],
+   "keys": [
+    {
+     "at": 0.3,
+     "pos": [
+      0,
+      -0.17
+     ],
+     "scale": 0.44,
+     "look": 0.6
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "say": "One stab. Straight into your arm.",
+   "cap": "One !stab.! Straight into your *arm.*",
+   "keys": [
+    {
+     "at": -0.1,
+     "pos": [
+      0,
+      0.3
+     ],
+     "scale": 0.45,
+     "rot": 0.0,
+     "skinY": -0.3,
+     "look": 0,
+     "ease": 0.01
+    },
+    {
+     "at": 0.3,
+     "pos": [
+      0,
+      -0.04
+     ],
+     "ease": 0.2
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.3,
+     "k": "impact"
+    }
+   ],
+   "events": [
+    {
+     "at": 0.4,
+     "k": "sticker",
+     "s": "STAB",
+     "x": 800,
+     "y": 330,
+     "col": "#ff3a6e",
+     "rot": 0.12,
+     "d": 2.2
+    }
+   ]
+  },
+  {
+   "scene": 2,
+   "say": "Her stinger has barbs, like a fishing hook. It cannot come back out.",
+   "cap": "Her stinger has *barbs,* like a fishing *hook.* It cannot come !back! !out.!",
+   "keys": [
+    {
+     "at": -0.1,
+     "pos": [
+      0,
+      1.24
+     ],
+     "scale": 2.4,
+     "skinY": -1,
+     "ease": 0.35
+    }
+   ],
+   "events": [
+    {
+     "at": 0.5,
+     "k": "sticker",
+     "s": "BARBED",
+     "x": 540,
+     "y": 330,
+     "col": "#ffd21a",
+     "d": 4.5
+    }
+   ]
+  },
+  {
+   "scene": 3,
+   "say": "So she rips away, and leaves her guts behind. Addio!",
+   "cap": "So she rips away, and leaves her !guts! behind. +ADDIO!+",
+   "keys": [
+    {
+     "at": -0.1,
+     "pos": [
+      0,
+      -0.04
+     ],
+     "scale": 0.45,
+     "skinY": -0.3,
+     "ease": 0.3
+    },
+    {
+     "at": 0.65,
+     "abd": 0,
+     "sting": 0,
+     "sac": [
+      0,
+      -0.04,
+      0.45
+     ],
+     "ease": 0.01
+    },
+    {
+     "at": 1.6,
+     "pos": [
+      0.04,
+      0.78
+     ],
+     "rot": 0.3,
+     "ease": 0.9
+    }
+   ],
+   "fx": [
+    {
+     "at": 0.6,
+     "k": "glitch"
+    }
+   ],
+   "events": [
+    {
+     "at": 2.2,
+     "k": "sticker",
+     "s": "ADDIO",
+     "x": 760,
+     "y": 340,
+     "col": "#b6ff3a",
+     "rot": 0.1,
+     "d": 2
+    }
+   ]
+  },
+  {
+   "scene": 4,
+   "say": "But her venom sac keeps pumping. Without her. For up to a minute.",
+   "cap": "But her venom sac keeps *pumping.* Without her. For up to a !minute.!",
+   "keys": [
+    {
+     "at": -0.1,
+     "show": 0,
+     "sac": [
+      0,
+      0.0,
+      0.85
+     ],
+     "skinY": -0.35,
+     "ease": 0.35
+    }
+   ],
+   "events": [
+    {
+     "at": 1.2,
+     "k": "ring",
+     "s": "UP TO A MINUTE",
+     "fill": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0,
+     "k": "heart",
+     "d": 5.5
+    }
+   ]
+  },
+  {
+   "scene": 5,
+   "say": "Scrape it or pinch it? It does not matter. Speed matters.",
+   "cap": "Scrape it or pinch it? It does !not! matter. *Speed* matters.",
+   "keys": [
+    {
+     "at": -0.1,
+     "sac": [
+      0,
+      0,
+      0
+     ],
+     "skinY": -1,
+     "ease": 0.01
+    }
+   ],
+   "events": [
+    {
+     "at": 0.0,
+     "k": "vs"
+    },
+    {
+     "at": 1.9,
+     "k": "stamp",
+     "s": "DOESN'T MATTER",
+     "size": 96,
+     "y": 1150,
+     "d": 1.05
+    },
+    {
+     "at": 3.0,
+     "k": "stamp",
+     "s": "SPEED DOES",
+     "col": "#b6ff3a",
+     "size": 120,
+     "y": 1150,
+     "rot": 0.08,
+     "d": 3
+    }
+   ],
+   "fx": [
+    {
+     "at": 1.9,
+     "k": "punch"
+    },
+    {
+     "at": 3.0,
+     "k": "impact"
+    }
+   ]
+  },
+  {
+   "scene": 6,
+   "say": "Then the pain, for one or two hours. Redness, about three days. And the swelling can keep growing for two days.",
+   "cap": "Then the !pain,! for one or two hours. !Redness,! about three days. And the *swelling* can keep growing for two days.",
+   "keys": [
+    {
+     "at": 4.0,
+     "swell": 1,
+     "ease": 4
+    }
+   ],
+   "events": [
+    {
+     "at": 0.0,
+     "k": "list",
+     "rows": [
+      [
+       "PAIN",
+       "1 to 2 hours",
+       0.2
+      ],
+      [
+       "REDNESS",
+       "about 3 days",
+       2.2
+      ],
+      [
+       "SWELLING",
+       "grows up to 2 days",
+       3.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "say": "And Pungolina? She is gone. A legend.",
+   "cap": "And Pungolina? She is *gone.* A !legend.!",
+   "mouth": false,
+   "keys": [
+    {
+     "at": -0.1,
+     "show": 1,
+     "abd": 0,
+     "sting": 0,
+     "dead": 1,
+     "halo": 1,
+     "flap": 0.35,
+     "pos": [
+      0,
+      -0.12
+     ],
+     "scale": 0.5,
+     "rot": 0,
+     "swell": 0,
+     "ease": 0.01
+    },
+    {
+     "at": 3.0,
+     "pos": [
+      0,
+      0.0
+     ],
+     "ease": 3
+    }
+   ],
+   "events": [
+    {
+     "at": 1.4,
+     "k": "sticker",
+     "s": "RIP",
+     "x": 800,
+     "y": 250,
+     "col": "#ffffff",
+     "d": 2.4,
+     "rot": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "at": -0.1,
+     "k": "choir",
+     "d": 3.6
+    }
+   ]
+  },
+  {
+   "scene": 0,
+   "say": "Which creature is next? Comment it.",
+   "nocap": true,
+   "keys": [
+    {
+     "at": -0.1,
+     "dead": 0,
+     "halo": 1,
+     "flap": 1,
+     "pos": [
+      0,
+      -0.05
+     ],
+     "scale": 0.4,
+     "look": -0.5,
+     "ease": 0.01
+    }
+   ],
+   "events": [
+    {
+     "at": 0.0,
+     "k": "end"
+    }
+   ]
+  }
+ ],
+ "tail": 1.8,
+ "caption": "Pungolina Kamikazina, the honeybee who dies to sting you. Guess how long her venom sac keeps pumping without her. Which creature should be next? Comment it.",
+ "hashtags": [
+  "brainrot",
+  "bees",
+  "beesting",
+  "biology",
+  "shipwithpip"
+ ],
+ "sources": [
+  "Worker bee dies, barbed stinger, guts torn out, venom pumps 45 to 60 s: https://ucanr.edu/blog/bug-squad/article/why-do-honey-bees-die-when-they-sting",
+  "Speed matters, method doesn't: https://bees.ucr.edu/stings.html",
+  "Delivery mostly complete by 30 s: https://pmc.ncbi.nlm.nih.gov/articles/PMC7292703",
+  "Pain 1 to 2 h, redness can last 3 days, swelling can increase for 48 h: https://www.seattlechildrens.org/conditions/a-z/bee-or-yellow-jacket-sting/"
+ ]
+}
