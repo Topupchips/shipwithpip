@@ -223,9 +223,10 @@
   ]
  },
  "short": "BEE STING",
- "hook_say": "This bee dies just to sting you.",
+ "hook_say": "The stinger keeps pumping venom after the bee is gone.",
  "hook_text": [
-  "THIS BEE DIES",
-  "TO STING YOU"
+  "THE STINGER",
+  "KEEPS PUMPING",
+  "WITHOUT THE BEE"
  ]
 }
