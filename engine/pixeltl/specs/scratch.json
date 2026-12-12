@@ -1,0 +1,32 @@
+{
+ "id": "scratch",
+ "kit": "skin",
+ "short": "SCRATCHING",
+ "title": ["WHY SCRATCHING A BITE", "MAKES IT ITCH MORE"],
+ "params": {"bg": "garden", "actor": "mosquito", "object": "proboscis", "venom": [140, 230, 200], "mark": "bump"},
+ "start": ["abdomen"],
+ "intro_sfx": ["buzz@2.4"],
+ "beats": [
+  {"tag": "0 SEC", "text": ["BITE. SALIVA", "GOES IN"], "anchor": "tip", "on": ["object", "saliva"], "sfx": ["thud"], "say": "A mosquito bites and leaves saliva in your skin."},
+  {"tag": "MIN 2", "text": ["MAST CELLS", "SPOT IT"], "anchor": "mast", "on": ["mast"], "off": ["object", "abdomen"], "ff": 2, "say": "Mast cells treat the saliva like an allergen."},
+  {"tag": "MIN 3", "text": ["HISTAMINE.", "RED BUMP"], "anchor": "fluid", "on": ["red", "swell"], "ff": 2, "say": "They release histamine. A red bump puffs up."},
+  {"tag": "MIN 4", "text": ["ITCH NERVE", "FIRES"], "anchor": "nerve", "on": ["nerve"], "sfx": ["zap"], "ff": 2, "say": "Histamine sets off your itch nerves."},
+  {"tag": "MIN 5", "text": ["YOU SCRATCH.", "MILD PAIN"], "anchor": "surf", "on": ["damage"], "ff": 2, "say": "You scratch. That makes a little pain."},
+  {"tag": "MIN 5", "text": ["PAIN BLOCKS", "THE ITCH"], "anchor": "nerve", "off": ["nerve"], "say": "Pain signals crowd out the itch, for a moment."},
+  {"tag": "MIN 6", "text": ["BRAIN SENDS", "SEROTONIN"], "anchor": "nerve", "ff": 2, "say": "In mouse studies, the brain answers with serotonin."},
+  {"tag": "MIN 7", "text": ["ITCH COMES", "BACK WORSE"], "anchor": "nerve", "on": ["nerve"], "ff": 2, "say": "Serotonin also boosts the itch signal."},
+  {"tag": "MIN 8", "text": ["MAST CELLS", "FIRE AGAIN"], "anchor": "mast", "ff": 2, "say": "Scratching stirs up the mast cells too. A vicious cycle."},
+  {"tag": "DAY 3", "text": ["LEFT ALONE:", "GONE IN DAYS"], "anchor": "surf_r", "off": ["nerve", "damage", "swell", "mast", "red", "saliva"], "sfx": ["pop"], "ff": 2, "say": "Leave it alone, and it fades in a few days."}
+ ],
+ "end_tag": "DAY 3",
+ "post": {"caption": "Scratching a bite feeds the itch instead of killing it. Guess how long a bite lasts if you never touch it.", "tags": ["mosquito", "itch", "science", "shipwithpip"]},
+ "hook_say": "Scratching a mosquito bite makes it itch more.",
+ "hook_text": ["SCRATCHING", "FEEDS THE", "ITCH"],
+ "sources": [
+  "https://source.washu.edu/2014/10/why-scratching-makes-you-itch-more/ (scratching creates mild pain that temporarily interferes with itch; brain responds with serotonin, which makes itch worse; findings in mice, Neuron 2014)",
+  "https://www.scientificamerican.com/article/why-does-scratching-an-itch-make-it-itchier/ (scratching blocks itch momentarily; serotonin release exacerbates the itch-scratch cycle)",
+  "https://www.immunology.pitt.edu/news/ask-immunologist-why-does-mosquito-bite-itch (saliva proteins trigger immune response and histamine; mast cells; scratching makes pain neurons release a molecule that stimulates mast cells, a vicious cycle)",
+  "https://www.cdc.gov/mosquitoes/about/about-mosquito-bites.html (body reacts to saliva; puffy reddish bump a few minutes after the bite; do not scratch, bites can become infected)",
+  "https://my.clevelandclinic.org/health/diseases/17695-mosquito-bites (histamine causes itch and swelling; saliva registered as allergen; bites only last a few days)"
+ ]
+}
