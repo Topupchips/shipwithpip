@@ -1,0 +1,157 @@
+{
+ "id": "vitamind",
+ "kit": "skin",
+ "short": "WINTER SUN",
+ "title": [
+  "HOW SUNLIGHT BECOMES",
+  "VITAMIN D IN YOUR SKIN"
+ ],
+ "params": {
+  "bg": "deck",
+  "actor": "sun",
+  "object": "uv",
+  "venom": [
+   255,
+   215,
+   70
+  ],
+  "mark": "none",
+  "site": [
+   112,
+   66
+  ]
+ },
+ "intro_tag": "REAL TIME",
+ "hook_text": [
+  "WINTER SUN IN",
+  "BOSTON MAKES",
+  "NO VITAMIN D"
+ ],
+ "hook_say": "Winter sun in Boston makes no vitamin D in your skin.",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "UVB LIGHT",
+    "HITS SKIN"
+   ],
+   "anchor": "epi",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "say": "Summer sunlight hits your skin."
+  },
+  {
+   "tag": "SECONDS",
+   "text": [
+    "PREVITAMIN D",
+    "FORMS FAST"
+   ],
+   "anchor": "site",
+   "on": [
+    "venom"
+   ],
+   "say": "A skin cholesterol becomes pre vitamin D, fast."
+  },
+  {
+   "tag": "HOURS",
+   "text": [
+    "BODY HEAT",
+    "CONVERTS IT"
+   ],
+   "anchor": "site",
+   "ff": 2,
+   "say": "Your body heat slowly turns it into vitamin D."
+  },
+  {
+   "tag": "HOURS",
+   "text": [
+    "SLOW DRIP",
+    "INTO BLOOD"
+   ],
+   "anchor": "vessel",
+   "ff": 2,
+   "say": "It drips slowly from skin into your blood."
+  },
+  {
+   "tag": "DAY 3",
+   "text": [
+    "CONVERSION",
+    "FINALLY DONE"
+   ],
+   "anchor": "site",
+   "off": [
+    "venom"
+   ],
+   "ff": 2,
+   "say": "The conversion takes at least three days to finish."
+  },
+  {
+   "tag": "LATER",
+   "text": [
+    "LIVER, THEN",
+    "KIDNEY ACTIVATE"
+   ],
+   "anchor": "vessel",
+   "ff": 2,
+   "say": "Liver and kidneys then make the active hormone."
+  },
+  {
+   "tag": "WINTER",
+   "text": [
+    "BOSTON: NOV",
+    "TO FEB"
+   ],
+   "anchor": "epi",
+   "ff": 2,
+   "say": "In Boston, November to February sun is too weak."
+  },
+  {
+   "tag": "WINTER",
+   "text": [
+    "NO PREVITAMIN D",
+    "FORMS"
+   ],
+   "anchor": "site",
+   "off": [
+    "object"
+   ],
+   "ff": 2,
+   "sfx": [
+    "pop"
+   ],
+   "say": "No pre vitamin D forms at all."
+  },
+  {
+   "tag": "WINTER",
+   "text": [
+    "EDMONTON: OCT",
+    "TO MARCH"
+   ],
+   "anchor": "epi",
+   "ff": 2,
+   "say": "In Edmonton, that gap runs from October to March."
+  }
+ ],
+ "end_tag": "WINTER",
+ "post": {
+  "caption": "Winter sun in Boston makes no vitamin D in your skin. Guess how many days your skin needs to finish making it in summer.",
+  "tags": [
+   "vitamind",
+   "winter",
+   "skin",
+   "biology",
+   "shipwithpip"
+  ]
+ },
+ "sources": [
+  "https://www.cmaj.ca/content/166/12/1517 (citing Webb, Kline, Holick 1988: in Boston, 42 N, sun inadequate to generate previtamin D from November through February; in Edmonton, 53.5 N, October through March)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC113796 (same Boston and Edmonton finding, verbatim)",
+  "https://pubmed.ncbi.nlm.nih.gov/7879731/ (Holick 1995: Boston sunlight November through February produces no significant vitamin D; UVB photolysis of 7-dehydrocholesterol to previtamin D, then thermal rearrangement)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC8558903 (UVB conversion of 7-dehydrocholesterol to previtamin D is a rapid reaction; slow heat isomerisation taking several hours to vitamin D; liver makes 25-hydroxyvitamin D; kidney makes 1,25-dihydroxyvitamin D)",
+  "https://pubmed.ncbi.nlm.nih.gov/6251551/ (previtamin D3 to vitamin D3 isomerization in skin takes at least 3 days to complete; slow, steady release of vitamin D3 from skin into circulation)"
+ ]
+}
