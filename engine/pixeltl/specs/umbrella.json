@@ -1,0 +1,164 @@
+{
+ "id": "umbrella",
+ "kit": "skin",
+ "short": "UMBRELLA BURN",
+ "title": [
+  "WHAT UMBRELLA SHADE",
+  "DOES TO YOUR SKIN"
+ ],
+ "params": {
+  "bg": "beach",
+  "actor": "sun",
+  "object": "uv",
+  "mark": "tan",
+  "site": [
+   112,
+   66
+  ]
+ },
+ "intro_tag": "REAL TIME",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "SAND BOUNCES",
+    "UV UNDER IT"
+   ],
+   "anchor": "epi",
+   "on": [
+    "object"
+   ],
+   "sfx": [
+    "zap"
+   ],
+   "say": "The umbrella blocks the sun, but UV bounces off the sand."
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "DRY SAND CAN",
+    "ADD 20% MORE"
+   ],
+   "anchor": "epi",
+   "say": "Dry sand can add twenty percent more."
+  },
+  {
+   "tag": "2 SEC",
+   "text": [
+    "UVB BREAKS DNA"
+   ],
+   "anchor": "dna",
+   "on": [
+    "dna"
+   ],
+   "say": "It breaks the DNA in your skin cells."
+  },
+  {
+   "tag": "HOUR 3.5",
+   "text": [
+    "3.5 HOURS",
+    "IN THE SHADE"
+   ],
+   "anchor": "epi",
+   "ff": 2,
+   "say": "In one study, people sat there three and a half hours."
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "REDNESS",
+    "SHOWS UP"
+   ],
+   "anchor": "vessel",
+   "on": [
+    "red"
+   ],
+   "off": [
+    "object"
+   ],
+   "ff": 2,
+   "say": "A few hours later, the redness shows up."
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "78% OF THEM",
+    "GOT BURNED"
+   ],
+   "anchor": "nerve",
+   "on": [
+    "nerve",
+    "swell"
+   ],
+   "ff": 2,
+   "sfx": [
+    "pop"
+   ],
+   "say": "A day later, seventy eight percent of them were burned."
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "SPF 100 GROUP:",
+    "25% BURNED"
+   ],
+   "anchor": "surf",
+   "ff": 2,
+   "say": "The sunscreen group? Twenty five percent."
+  },
+  {
+   "tag": "DAY 5",
+   "text": [
+    "SKIN MAY",
+    "PEEL"
+   ],
+   "anchor": "peel",
+   "on": [
+    "peel"
+   ],
+   "off": [
+    "nerve",
+    "swell"
+   ],
+   "ff": 2,
+   "say": "Around day five, the skin may start to peel."
+  },
+  {
+   "tag": "DAY 7",
+   "text": [
+    "REDNESS FADES"
+   ],
+   "anchor": "surf",
+   "off": [
+    "red",
+    "dna",
+    "peel"
+   ],
+   "ff": 2,
+   "say": "Within about a week, the redness fades."
+  }
+ ],
+ "end_tag": "DAY 7",
+ "post": {
+  "caption": "You can burn under a beach umbrella: in one study people sat in its shade for 3.5 hours. Guess what percent of them got sunburned.",
+  "tags": [
+   "sunburn",
+   "beach",
+   "myths",
+   "skin",
+   "shipwithpip"
+  ]
+ },
+ "hook_say": "You can still get sunburned under a beach umbrella.",
+ "hook_text": [
+  "YOU CAN BURN",
+  "UNDER A BEACH",
+  "UMBRELLA"
+ ],
+ "sources": [
+  "https://www.eurekalert.org/news-releases/737467 (JAMA Dermatology trial, 2017: 81 participants spent 3.5 hours on a sunny beach; 78 percent under a beach umbrella developed sunburn vs 25 percent with SPF 100 sunscreen; examined about a day after exposure)",
+  "https://www.snexplores.org/article/umbrellas-shade-doesnt-prevent-sunburn (lead author Hao Ouyang: UV rays reflect off the sand; umbrellas cannot block those reflections)",
+  "https://www.bom.gov.au/resources/learn-and-explore/uv-knowledge-centre/factors-affecting-uv-exposure (dry sand can reflect UV and increase your exposure by 20%; even in the shade you may be exposed to UV from the sand)",
+  "https://dermnetnz.org/topics/sunburn (UVB damages DNA; erythema apparent 2 to 6 hours after exposure; resolves over 3 to 7 days; skin may peel around 4 to 7 days post exposure)"
+ ]
+}
