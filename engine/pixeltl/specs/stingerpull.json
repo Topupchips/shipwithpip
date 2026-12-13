@@ -1,0 +1,25 @@
+{
+ "id": "stingerpull",
+ "kit": "skin",
+ "short": "BEE STINGER",
+ "title": ["PINCH OR SCRAPE", "A BEE STINGER?"],
+ "params": {"bg": "garden", "actor": "bee", "object": "stinger", "mark": "dot"},
+ "beats": [
+  {"tag": "0 SEC", "text": ["STINGER", "HOOKS IN"], "anchor": "surf", "on": ["object", "barbs"], "sfx": ["thud"], "say": "A bee stinger hooks into your skin."},
+  {"tag": "0.5 SEC", "text": ["BEE RIPS FREE"], "anchor": "abdomen", "on": ["sac"], "off": ["abdomen"], "say": "The bee rips free."},
+  {"tag": "1 SEC", "text": ["STILL PUMPING", "VENOM"], "anchor": "sac", "on": ["venom", "nerve"], "say": "Left behind, it keeps pumping venom. It burns."},
+  {"tag": "1.5 SEC", "text": ["EACH SECOND =", "BIGGER WELT"], "anchor": "site", "on": ["damage"], "say": "Every extra second makes a bigger welt."},
+  {"tag": "2 SEC", "text": ["PINCH OR SCRAPE:", "SAME WELT"], "anchor": "site", "off": ["object", "sac", "barbs"], "sfx": ["pop"], "say": "Pinch it or scrape it. The welt is the same."},
+  {"tag": "MIN 10", "text": ["WELT AT ITS", "BIGGEST"], "anchor": "fluid", "on": ["red", "swell"], "ff": 2, "say": "Ten minutes in, the welt is at its biggest."},
+  {"tag": "HOUR 3", "text": ["PAIN AND", "SWELLING GONE"], "anchor": "surf_r", "off": ["red", "swell", "nerve", "venom", "damage"], "ff": 2, "say": "For most people, it's gone within a few hours."}
+ ],
+ "end_tag": "HOUR 3",
+ "post": {"caption": "Scrape, don't pinch? In a sting study the welt was the same either way, only speed mattered. Guess when the welt is at its biggest.", "tags": ["beesting", "myths", "bees", "science", "shipwithpip"]},
+ "hook_say": "Scrape, don't pinch a bee stinger? That's a myth.",
+ "hook_text": ["SCRAPE, DON'T", "PINCH? THAT'S", "A MYTH"],
+ "sources": [
+  "https://bees.ucr.edu/stings.html (Visscher, Vetter, Camazine, The Lancet 1996 348:301-302: no difference between stings scraped or pinched off after two seconds; weal grew with delay even within a few seconds, delays 0.5 to 8 s; detached sting keeps pumping venom; weal at maximum about 10 minutes after stinging)",
+  "https://pubmed.ncbi.nlm.nih.gov/8709689/ (Removing bee stings, Lancet 1996)",
+  "https://www.mayoclinic.org/diseases-conditions/bee-stings/symptoms-causes/syc-20353869 (instant sharp burning pain; in most people the swelling and pain go away within a few hours)"
+ ]
+}
