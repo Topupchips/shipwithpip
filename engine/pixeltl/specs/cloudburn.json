@@ -1,0 +1,26 @@
+{
+ "id": "cloudburn",
+ "kit": "skin",
+ "short": "CLOUDY BURN",
+ "title": ["WHAT CLOUDY DAY UV", "DOES TO YOUR SKIN"],
+ "params": {"bg": "beach", "actor": "sun", "object": "uv", "mark": "tan", "site": [112, 66]},
+ "intro_tag": "REAL TIME",
+ "beats": [
+  {"tag": "0 SEC", "text": ["LIGHT CLOUDS", "DON'T STOP UV"], "anchor": "epi", "on": ["object"], "sfx": ["zap"], "say": "Light clouds don't filter out ultraviolet light."},
+  {"tag": "1 SEC", "text": ["UP TO 80%", "GETS THROUGH"], "anchor": "epi", "say": "Up to eighty percent of the UV still reaches you."},
+  {"tag": "2 SEC", "text": ["UVB BREAKS DNA"], "anchor": "dna", "on": ["dna"], "say": "It breaks the DNA in your skin cells."},
+  {"tag": "HOUR 4", "text": ["REDNESS", "SHOWS UP"], "anchor": "vessel", "on": ["red"], "off": ["object"], "ff": 2, "say": "Two to six hours later, the redness shows up."},
+  {"tag": "HOUR 12", "text": ["PEAK RED", "+ PAIN"], "anchor": "nerve", "on": ["nerve", "swell"], "ff": 2, "say": "Twelve to twenty four hours in, it peaks."},
+  {"tag": "DAY 5", "text": ["SKIN MAY", "PEEL"], "anchor": "peel", "on": ["peel"], "off": ["nerve", "swell"], "ff": 2, "say": "Around day five, the skin may start to peel."},
+  {"tag": "DAY 7", "text": ["REDNESS FADES"], "anchor": "surf", "off": ["red", "dna", "peel"], "ff": 2, "sfx": ["pop"], "say": "Within about a week, the redness fades."}
+ ],
+ "end_tag": "DAY 7",
+ "post": {"caption": "Clouds let up to 80% of UV through, and light clouds don't filter it at all. Guess how many hours until the redness peaks.", "tags": ["sunburn", "myths", "weather", "skin", "shipwithpip"]},
+ "hook_say": "Clouds let up to eighty percent of UV hit you.",
+ "hook_text": ["CLOUDS LET UP", "TO 80% OF UV", "HIT YOUR SKIN"],
+ "sources": [
+  "https://www.mcgill.ca/oss/article/medical-student-contributors/cloudy-chance-sunburn (up to 80% of the sun's ultraviolet (UV) rays can still reach your skin on a cloudy day; clouds only block a portion of UV rays)",
+  "https://www.msdmanuals.com/en-gb/home/skin-disorders/sunlight-and-skin-damage/sunburn (light clouds do not filter ultraviolet light; symptoms peak usually between 12 and 24 hours; peeling several days after)",
+  "https://dermnetnz.org/topics/sunburn (erythema apparent 2 to 6 hours after exposure, peaks at 12 to 24 hours, resolves over 3 to 7 days; skin may peel around 4 to 7 days post exposure)"
+ ]
+}
