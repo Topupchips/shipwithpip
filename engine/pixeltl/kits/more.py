@@ -87,6 +87,9 @@ class Gut(Base):
         if self.P.get('item', 'gum') == 'tomato':
             r = 4
             d.ellipse([x - r, y - r * 0.8, x + r, y + r * 0.8], fill=(225, 205, 140), outline=(150, 130, 80))
+        elif self.P.get('item', 'gum') == 'coffee':
+            d.ellipse([x - r * sq, y - r / sq, x + r * sq, y + r / sq], fill=(120, 72, 40), outline=(70, 40, 20))
+            d.point((x - 2, y - 2), fill=(200, 150, 110))
         elif self.P.get('item', 'gum') in ('seed', 'appleseed'):
             r = 5
             d.ellipse([x - r * 0.7, y - r, x + r * 0.7, y + r], fill=(40, 30, 28), outline=(20, 14, 12))

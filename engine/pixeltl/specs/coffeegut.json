@@ -1,0 +1,31 @@
+{
+ "id": "coffeegut",
+ "kit": "gut",
+ "short": "COFFEE GUT",
+ "title": ["WHAT COFFEE DOES", "TO YOUR GUT"],
+ "params": {"item": "coffee"},
+ "intro_tag": "SIP",
+ "beats": [
+  {"tag": "0 SEC", "text": ["COFFEE", "SWALLOWED"], "anchor": "gum", "at": "esoph", "sfx": ["whoosh"], "say": "You take a sip of coffee."},
+  {"tag": "MIN 1", "text": ["IN THE STOMACH"], "anchor": "gum", "at": "stomach", "say": "It lands in your stomach."},
+  {"tag": "MIN 4", "text": ["COLON STARTS", "SQUEEZING"], "anchor": "colon", "ff": 2, "sfx": ["pop"], "say": "In some people, the colon starts squeezing in four minutes."},
+  {"tag": "MIN 4", "text": ["29% FEEL", "THE URGE"], "anchor": "colon", "say": "In one survey, twenty nine percent felt the urge to go."},
+  {"tag": "MIN 4", "text": ["DECAF DID", "IT TOO"], "anchor": "colon", "say": "Decaf did it too. Hot water did not."},
+  {"tag": "MIN 30", "text": ["STILL GOING", "AT 30 MIN"], "anchor": "colon", "ff": 2, "say": "The squeezing lasted at least thirty minutes."},
+  {"tag": "MIN 45", "text": ["CAFFEINE", "ABSORBED"], "anchor": "gum", "at": "small", "on": ["absorb"], "ff": 2, "say": "By about forty five minutes, the caffeine is absorbed."},
+  {"tag": "HOUR 2", "text": ["PEAKS IN BLOOD", "BY HOUR 2"], "anchor": "gum", "off": ["absorb"], "ff": 2, "say": "It peaks in your blood within two hours."},
+  {"tag": "HOUR 9.5", "text": ["CAN LINGER", "9.5 HOURS"], "anchor": "gum", "ff": 2, "say": "And it can stay in your blood up to nine and a half hours."}
+ ],
+ "end_tag": "HOUR 9.5",
+ "post": {
+  "caption": "Coffee can get your colon squeezing within 4 minutes, and decaf did it too. Guess what percent of people actually feel the urge.",
+  "tags": ["coffee", "gut", "science", "shipwithpip"]
+ },
+ "hook_say": "Coffee can wake up your colon in four minutes.",
+ "hook_text": ["COFFEE CAN", "HIT YOUR COLON", "IN 4 MINUTES"],
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC1378422 (Brown, Cann, Read, Gut 1990: 99 volunteers, 29 per cent claimed coffee induced a desire to defecate; in 8 responders rectosigmoid motility rose within four minutes of both regular and decaffeinated coffee, lasted at least 30 minutes; no increase after hot water)",
+  "https://health.clevelandclinic.org/why-does-coffee-make-you-poop/ (29% of coffee drinkers report a desire to poop; can come in as little as four minutes; decaf also has a laxative effect)",
+  "https://nutritionsource.hsph.harvard.edu/caffeine/ (caffeine absorbed within about 45 minutes, peaks in blood 15 minutes to 2 hours, can remain in blood 1.5 to 9.5 hours)"
+ ]
+}
