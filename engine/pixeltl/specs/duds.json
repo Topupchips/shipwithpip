@@ -1,0 +1,29 @@
+{
+ "id": "duds",
+ "kit": "kernel",
+ "short": "DUD KERNELS",
+ "title": ["WHY SOME POPCORN", "NEVER POPS"],
+ "intro_tag": "REAL TIME",
+ "beats": [
+  {"tag": "HEAT ON", "text": ["14% WATER", "INSIDE"], "anchor": "water", "on": ["heat"], "sfx": ["sizzle"], "say": "Every kernel holds about fourteen percent water."},
+  {"tag": "HEATING", "text": ["BUT THIS HULL", "IS CRACKED"], "anchor": "hull", "ff": 2, "say": "But this one has a cracked hull."},
+  {"tag": "HOTTER", "text": ["WATER TURNS", "TO STEAM"], "anchor": "water", "on": ["steam"], "ff": 2, "say": "The water inside turns to steam."},
+  {"tag": "HOTTER", "text": ["STEAM LEAKS", "OUT THE CRACK"], "anchor": "crack", "ff": 2, "say": "The steam escapes through the crack."},
+  {"tag": "HOTTER", "text": ["NO PRESSURE", "BUILDS UP"], "anchor": "starch", "ff": 2, "say": "So no pressure builds up."},
+  {"tag": "180°C", "text": ["GOOD KERNELS", "BURST HERE"], "anchor": "foam", "sfx": ["pop"], "ff": 2, "say": "Good kernels burst at about a hundred and eighty degrees."},
+  {"tag": "2 MIN", "text": ["THIS ONE", "NEVER POPS"], "anchor": "hull", "ff": 2, "say": "Two minutes in, this one still has not popped."},
+  {"tag": "DONE", "text": ["4% TO 47%", "NEVER POP"], "anchor": "hull", "off": ["heat", "steam"], "sfx": ["thud"], "say": "Depending on the variety, four to forty seven percent never pop."}
+ ],
+ "end_tag": "DONE",
+ "post": {
+  "caption": "In one study, some popcorn left 47% of its kernels unpopped, and a cracked hull is one reason. Guess the temperature good kernels burst at.",
+  "tags": ["popcorn", "food", "science", "shipwithpip"]
+ },
+ "hook_say": "With some popcorn, almost half the kernels never pop.",
+ "hook_text": ["SOME POPCORN", "LEAVES 47%", "UNPOPPED"],
+ "sources": [
+  "https://www.sciencedaily.com/releases/2005/04/050415112829.htm (Purdue study, ACS 2005: pericarp acts like a pressure cooker locking moisture in; unpopped kernels ranged from 4 percent (best) to 47 percent (worst) across 14 yellow varieties)",
+  "https://www.livescience.com/6979-scientists-discover-secret-popcorn-popability.html (hull locks moisture inside, pressure builds until the kernel ruptures; unpopped kernels ranged from 4 percent to 47 percent)",
+  "https://www.scientificamerican.com/article/explore-the-pop-in-popcorn (ideal kernel about 14 percent moisture; hull bursts at about 180 degrees Celsius; if the hull is damaged, water vapor escapes through the crack and the kernel may not pop at all; too little water means not enough pressure buildup; wait a maximum of two minutes until popping stops)"
+ ]
+}

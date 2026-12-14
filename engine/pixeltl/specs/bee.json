@@ -214,7 +214,7 @@
  ],
  "end_tag": "DAY 5",
  "post": {
-  "caption": "Guess how long the venom sac keeps pumping after the bee is gone.",
+  "caption": "That sting kills the bee, but not the venom sac. Guess how long the sac keeps pumping after the bee is gone.",
   "tags": [
    "bees",
    "biology",
@@ -223,10 +223,10 @@
   ]
  },
  "short": "BEE STING",
- "hook_say": "The stinger keeps pumping venom after the bee is gone.",
+ "hook_say": "That sting you just got killed the bee.",
  "hook_text": [
-  "THE STINGER",
-  "KEEPS PUMPING",
-  "WITHOUT THE BEE"
+  "THAT BEE STING",
+  "JUST KILLED",
+  "THE BEE"
  ]
 }
