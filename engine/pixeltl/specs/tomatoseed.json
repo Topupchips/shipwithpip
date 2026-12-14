@@ -1,0 +1,30 @@
+{
+ "id": "tomatoseed",
+ "kit": "gut",
+ "short": "TOMATO SEED",
+ "title": ["WHAT HAPPENS TO A", "SWALLOWED TOMATO SEED"],
+ "params": {"item": "tomato"},
+ "intro_tag": "GULP",
+ "beats": [
+  {"tag": "0 SEC", "text": ["SEED SWALLOWED"], "anchor": "gum", "at": "esoph", "sfx": ["whoosh"], "say": "You swallow a tomato seed."},
+  {"tag": "MIN 1", "text": ["IN THE STOMACH"], "anchor": "gum", "at": "stomach", "say": "It drops into your stomach."},
+  {"tag": "MIN 30", "text": ["ACID AND", "ENZYMES"], "anchor": "stomach", "on": ["acid"], "ff": 2, "say": "Acid and enzymes go to work."},
+  {"tag": "HOUR 1", "text": ["HARD TO DIGEST"], "anchor": "gum", "ff": 2, "say": "But tomato seeds are hard to digest."},
+  {"tag": "HOUR 6", "text": ["INTO THE COLON"], "anchor": "gum", "off": ["acid"], "ff": 2, "at": "cecum", "say": "About six hours in, it reaches your colon."},
+  {"tag": "DAY 1", "text": ["STILL IN", "ONE PIECE"], "anchor": "gum", "ff": 2, "at": "colon_across", "say": "A day in, it is still in one piece."},
+  {"tag": "DAY 2", "text": ["OUT AND", "FLUSHED AWAY"], "anchor": "colon", "ff": 2, "at": "exit", "say": "About two days later, it gets flushed away."},
+  {"tag": "MONTH 2", "text": ["TOMATOES AT", "SEWAGE PLANTS"], "anchor": "colon", "ff": 2, "sfx": ["pop"], "say": "Months later, tomato plants fruit at sewage plants."}
+ ],
+ "end_tag": "MONTH 2",
+ "post": {
+  "caption": "Tomato seeds can survive your whole gut and sprout at sewage plants. Guess how many hours until the seed reaches your colon.",
+  "tags": ["tomato", "gut", "science", "shipwithpip"]
+ },
+ "hook_say": "Tomato seeds survive your gut. Then they sprout.",
+ "hook_text": ["TOMATO SEEDS", "SURVIVE YOUR", "GUT"],
+ "sources": [
+  "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340 (about six hours through stomach and small intestine; colon 36 to 48 hours; average meal about two days)",
+  "https://www.discovermagazine.com/planet-earth/poop-derived-fruits-are-known-to-grow-in-sewage-plants (tomato seeds are difficult for us to digest; ride in feces to sewage facilities; tomato plants sprout at the Lima, Ohio wastewater plant; heat treatment kills un-digested tomato seeds)",
+  "https://www.kentonline.co.uk/thanet/news/hundreds-of-poop-tomatoes-found-on-kent-coast-257358 (Southern Water: resilient seeds survive passage through digestive systems and wastewater treatment; hundreds of plants near sewage outfalls in Pegwell Bay, 2021; fruiting plants a couple of months old)"
+ ]
+}
