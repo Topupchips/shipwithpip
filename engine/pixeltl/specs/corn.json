@@ -1,0 +1,32 @@
+{
+ "id": "corn",
+ "kit": "gut",
+ "short": "CORN",
+ "title": ["WHAT HAPPENS TO A", "SWALLOWED CORN KERNEL"],
+ "params": {"item": "corn"},
+ "intro_tag": "GULP",
+ "beats": [
+  {"tag": "0 SEC", "text": ["KERNEL SWALLOWED"], "anchor": "gum", "at": "esoph", "sfx": ["whoosh"], "say": "You swallow a corn kernel without chewing it."},
+  {"tag": "MIN 1", "text": ["IN THE STOMACH"], "anchor": "gum", "at": "stomach", "say": "It drops into your stomach."},
+  {"tag": "MIN 30", "text": ["ACID + ENZYMES", "SOAK IT"], "anchor": "stomach", "on": ["acid"], "ff": 2, "say": "Acid and enzymes soak it."},
+  {"tag": "HOUR 1", "text": ["THE SHELL IS", "CELLULOSE"], "anchor": "gum", "ff": 2, "say": "But its tough outer shell is cellulose."},
+  {"tag": "HOUR 1", "text": ["YOU HAVE NO", "ENZYME FOR IT"], "anchor": "gum", "ff": 2, "say": "You have no enzyme that can break it down."},
+  {"tag": "HOUR 3", "text": ["THE INSIDE", "GETS DIGESTED"], "anchor": "gum", "at": "small", "on": ["absorb"], "off": ["acid"], "ff": 2, "say": "In your intestines, the inside gets digested."},
+  {"tag": "HOUR 6", "text": ["SHELL REACHES", "THE COLON"], "anchor": "gum", "off": ["absorb"], "at": "cecum", "ff": 2, "say": "About six hours in, the shell reaches your colon."},
+  {"tag": "DAY 1", "text": ["STILL LOOKS", "WHOLE"], "anchor": "gum", "at": "colon_across", "ff": 2, "say": "It still looks like a whole kernel."},
+  {"tag": "DAY 2", "text": ["OUT. JUST", "THE SHELL"], "anchor": "colon", "at": "exit", "ff": 2, "sfx": ["pop"], "say": "About two days later, out it comes. Just the shell."}
+ ],
+ "end_tag": "DAY 2",
+ "post": {
+  "caption": "The corn you spot in your poop is mostly just the shell: the inside got digested. Guess how many days it takes to come out.",
+  "tags": ["corn", "digestion", "myths", "body", "shipwithpip"]
+ },
+ "hook_say": "That corn in your poop? It's just the shell.",
+ "hook_text": ["THE CORN IN", "YOUR POOP IS", "JUST THE SHELL"],
+ "sources": [
+  "https://www.livescience.com/why-humans-cannot-digest-corn.html (outer coating is cellulose, which humans don't have the enzymes to digest; the yellow kernels in poo are really just the kernel's outer coating)",
+  "https://health.clevelandclinic.org/why-can-you-see-corn-in-poop/ (hull has a waxy coating of cellulose; inside of the kernel breaks down in stomach and intestines; casing passes through looking fully intact)",
+  "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340 (about six hours through stomach and small intestine; colon 36 to 48 hours; about two days overall)",
+  "https://www.tastingtable.com/898007/can-eating-watermelon-seeds-make-you-sick (stomach filled with acids and enzymes)"
+ ]
+}
