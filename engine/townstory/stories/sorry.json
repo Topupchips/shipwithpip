@@ -1,4 +1,4 @@
-{"id":"sorry","title":"In this town, every sorry makes you shrink","voice":"af_heart","speed":1.08,"song":false,
+{"id":"sorry","title":"In this town, every sorry makes you shrink","voice":"af_heart","speed":1.08,"song":true,
  "note":"One narrator voice for every line. Each take is recorded in one pass so tone stays even. pop = seconds after the words end; tail = extra hold after the words. use = reuse that line's reading (its Sorry? rises like a question).",
  "takes":[
  [{"s":"rule","t":"In this town, every time you say sorry, you shrink.","pop":-0.12,"tail":0.7},
