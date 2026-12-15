@@ -51,6 +51,11 @@ def plan():
 
 
 def recent(l):
+    h = os.path.join(ROOT, 'state', 'hold.json')  # another reel is scheduled in this window: treat as already posted
+    if os.path.exists(h):
+        w = json.load(open(h))
+        if w['from'] <= datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ') < w['until']:
+            print(json.dumps({'hold': w['why']})); return True
     ts = (l.get('time') or l.get('date') or '').rstrip('Z')
     if not ts or not str(l.get('status', '')).startswith('posted'): return False
     return (datetime.datetime.utcnow() - datetime.datetime.fromisoformat(ts)).total_seconds() < 5400
