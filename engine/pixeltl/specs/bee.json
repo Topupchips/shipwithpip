@@ -223,10 +223,10 @@
   ]
  },
  "short": "BEE STING",
- "hook_say": "That sting you just got killed the bee.",
+ "hook_say": "Bee venom bursts your cells open.",
  "hook_text": [
-  "THAT BEE STING",
-  "JUST KILLED",
-  "THE BEE"
+  "BEE VENOM",
+  "POPS YOUR",
+  "CELLS OPEN"
  ]
 }
