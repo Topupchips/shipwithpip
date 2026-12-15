@@ -1,0 +1,137 @@
+{
+ "id": "chili",
+ "kit": "gut",
+ "short": "SPICY FOOD",
+ "title": [
+  "WHY SPICY FOOD",
+  "BURNS TWICE"
+ ],
+ "params": {
+  "item": "chili"
+ },
+ "intro_tag": "BITE",
+ "beats": [
+  {
+   "tag": "0 SEC",
+   "text": [
+    "CHILI",
+    "SWALLOWED"
+   ],
+   "anchor": "gum",
+   "say": "You swallow a bite of hot chili.",
+   "at": "esoph",
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "tag": "1 SEC",
+   "text": [
+    "HEAT SENSORS",
+    "TRIGGERED"
+   ],
+   "anchor": "gum",
+   "say": "Its spicy chemical sets off your heat sensors."
+  },
+  {
+   "tag": "2 SEC",
+   "text": [
+    "SENSORS MADE",
+    "FOR 43 C HEAT"
+   ],
+   "anchor": "gum",
+   "say": "Those sensors normally react to real heat."
+  },
+  {
+   "tag": "MIN 1",
+   "text": [
+    "IN THE STOMACH"
+   ],
+   "anchor": "gum",
+   "say": "It drops into your stomach.",
+   "at": "stomach"
+  },
+  {
+   "tag": "HOUR 3",
+   "text": [
+    "SOME SPICE",
+    "ABSORBED"
+   ],
+   "anchor": "gum",
+   "say": "In your intestines, some of the spice gets absorbed.",
+   "at": "small",
+   "on": [
+    "absorb"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "HOUR 6",
+   "text": [
+    "THE REST HITS",
+    "THE COLON"
+   ],
+   "anchor": "gum",
+   "say": "About six hours in, the rest reaches your colon.",
+   "at": "cecum",
+   "off": [
+    "absorb"
+   ],
+   "ff": 2
+  },
+  {
+   "tag": "DAY 1",
+   "text": [
+    "STILL SPICY"
+   ],
+   "anchor": "gum",
+   "say": "A day in, some of it is still spicy.",
+   "at": "colon_across",
+   "ff": 2
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "SAME SENSORS",
+    "AT THE EXIT"
+   ],
+   "anchor": "colon",
+   "say": "And the exit has the very same heat sensors.",
+   "at": "exit",
+   "ff": 2,
+   "sfx": [
+    "zap"
+   ]
+  },
+  {
+   "tag": "DAY 2",
+   "text": [
+    "BURN NUMBER 2"
+   ],
+   "anchor": "colon",
+   "say": "So you can feel the burn all over again.",
+   "ff": 2
+  }
+ ],
+ "end_tag": "DAY 2",
+ "post": {
+  "caption": "Spicy food can burn twice because your exit has the same heat sensors as your mouth. Guess what temperature those sensors normally react to.",
+  "tags": [
+   "spicyfood",
+   "gut",
+   "science",
+   "shipwithpip"
+  ]
+ },
+ "hook_say": "Your butt has the same heat sensors as your mouth.",
+ "hook_text": [
+  "YOUR BUTT CAN",
+  "FEEL SPICY",
+  "FOOD TOO"
+ ],
+ "sources": [
+  "https://www.techno-science.net/en/news/why-spicy-foods-make-themselves-felt-in-the-bathroom-N28393.html (capsaicin activates TRPV1 in the mouth, sensors that normally react to intense heat around 43 C; some is absorbed, another part passes through the intestine without being entirely broken down; rectum and anus also have TRPV1; active capsaicin in the stool)",
+  "https://www.galaxus.ch/en/page/why-does-spicy-food-burn-on-its-way-in-and-out-42963 (capsaicin passing through undigested is felt again on exit; the same receptors are present at the other end)",
+  "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058340 (typical timings, as used in the other gut specs: about six hours through stomach and small intestine; about two days overall)"
+ ]
+}

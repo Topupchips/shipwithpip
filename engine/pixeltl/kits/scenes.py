@@ -202,6 +202,11 @@ def mouth_scene(item, phase, t, t_end_intro, healed=False):
                     for ky in (-4, 1): d.rectangle([kx + x, y + ky, kx + x + 3, y + ky + 3], fill=(255, 225, 90), outline=(200, 150, 30))
                 d.polygon([(x + 40, y - 8), (x + 54, y - 14), (x + 50, y), (x + 54, y + 14), (x + 40, y + 8)], fill=(120, 170, 70))
                 d.rectangle([x - 3, y - 3, x + 3, y + 3], fill=(250, 210, 60), outline=(190, 140, 20))
+            elif item == 'chili':
+                d.polygon([(x - 4, y + 6), (x + 8, y - 4), (x + 24, y - 9), (x + 38, y - 8), (x + 38, y + 3), (x + 22, y + 6)], fill=(225, 40, 30), outline=(130, 20, 15))
+                d.line([(x + 12, y - 3), (x + 30, y - 6)], fill=(255, 150, 120), width=2)
+                d.polygon([(x + 36, y - 10), (x + 43, y - 8), (x + 43, y + 2), (x + 36, y + 5)], fill=(70, 150, 60))
+                d.line([(x + 42, y - 4), (x + 52, y - 10)], fill=(70, 150, 60), width=2)
             elif item == 'icecream':
                 d.polygon([(x + 6, y), (x + 40, y - 10), (x + 40, y + 10)], fill=(214, 160, 90), outline=(150, 100, 50))
                 d.ellipse([x - 8, y - 10, x + 12, y + 10], fill=(250, 220, 230), outline=(220, 170, 190))

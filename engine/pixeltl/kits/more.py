@@ -94,6 +94,9 @@ class Gut(Base):
             r = 5 * shrink + 1
             d.polygon([(x - r, y - r), (x + r, y - r), (x + r * 0.7, y + r), (x - r * 0.7, y + r)], fill=(250, 210, 60), outline=(190, 140, 20))
             d.point((x - 1, y - r + 2), fill=(255, 245, 170))
+        elif self.P.get('item', 'gum') == 'chili':
+            d.ellipse([x - r * sq, y - r * 0.7 / sq, x + r * sq, y + r * 0.7 / sq], fill=(235, 50, 30), outline=(130, 20, 15))
+            d.point((x - 2, y - 2), fill=(255, 190, 120))
         elif self.P.get('item', 'gum') in ('seed', 'appleseed'):
             r = 5
             d.ellipse([x - r * 0.7, y - r, x + r * 0.7, y + r], fill=(40, 30, 28), outline=(20, 14, 12))
