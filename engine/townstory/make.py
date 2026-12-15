@@ -1,6 +1,6 @@
 """Blocky 3D "In this town..." story reels (three.js in headless Chromium, offline Kokoro voice). Original art, no Roblox assets.
 usage: python3 make.py stories/ID.json out.mp4 [--sheet sheet.png | --only-sheet]
-A story = lines; each line names a shot function in town.html. New stories need their own shot functions."""
+A story = lines; each line names a shot function in town.html. New stories put their sets and shots in stories/ID.js (see tower.js)."""
 import sys, os, json, re, subprocess, threading, http.server, functools, base64, io, hashlib
 import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, HERE]
@@ -15,6 +15,7 @@ def serve():
     class H(http.server.SimpleHTTPRequestHandler):
         def translate_path(self, p):
             p = p.split('?')[0]
+            if p.startswith('/stories/'): return HERE + p
             return f'{WORK}/package/examples{p}' if p.startswith('/jsm/') else files.get(p, '/nonexistent')
         def log_message(self, *a): pass
     s = http.server.ThreadingHTTPServer(('127.0.0.1', 0), H); threading.Thread(target=s.serve_forever, daemon=True).start()
@@ -33,7 +34,7 @@ def timeline(st):
             if w['p']: ch.append(cur); cur = []
         if cur: ch.append(cur)
         ch = [{'w': q, 't0': q[0]['t0'], 't1': q[-1]['t1']} for q in ch]; ch[0]['t0'] = t; ch[-1]['t1'] = t + lead + vd + .3
-        tl.append({'s': l['s'], 't0': t, 't1': t + d, 'vd': vd, 'lead': lead, 'q': lead + vd + l['pop'] if 'pop' in l else None, 'chunks': ch, '_x': l['x']}); t += d
+        tl.append({'s': l['s'], 't0': t, 't1': t + d, 'vd': vd, 'lead': lead, 'q': lead + vd + l['pop'] if 'pop' in l else None, 'chunks': ch, '_x': l['x'], **{k: l[k] for k in ('sfx', 'fl', 'door') if k in l}}); t += d
     return tl, t
 
 def page(p, url):
@@ -45,7 +46,7 @@ grab = lambda pg, t: base64.b64decode(pg.evaluate('t=>shot(TL,t)', t).split(',')
 
 def main():
     from playwright.sync_api import sync_playwright
-    a = sys.argv[1:]; st = json.load(open(a[0])); out = a[1]; url = serve()
+    a = sys.argv[1:]; st = json.load(open(a[0])); out = a[1]; url = serve() + '?story=' + st['id']
     tl, T = timeline(st); pub = [{k: v for k, v in l.items() if k != '_x'} for l in tl]
     if '--part' in a:
         i0, i1, f = int(a[-3]), int(a[-2]), a[-1]
@@ -62,6 +63,14 @@ def main():
             pg = page(p, url); pg.evaluate('x=>{window.TL=x}', pub)
             for i in range(24): im.paste(Image.open(io.BytesIO(grab(pg, l['t0'] + (l['t1'] - l['t0']) * i / 24))).resize((180, 320)), (i % 12 * 180, i // 12 * 320))
         im.save(f"{WORK}/strip_{l['s']}.png"); return
+    if '--motion' in a:  # 4 frames of every shot
+        from PIL import Image
+        n = len(pub); im = Image.new('RGB', (12 * 170, -(-n // 3) * 302))
+        with sync_playwright() as p:
+            pg = page(p, url); pg.evaluate('x=>{window.TL=x}', pub)
+            for i, l in enumerate(pub):
+                for j in range(4): im.paste(Image.open(io.BytesIO(grab(pg, l['t0'] + (l['t1'] - l['t0']) * (.1, .4, .7, .93)[j]))).resize((170, 302)), ((i % 3 * 4 + j) * 170, i // 3 * 302))
+        im.save(f'{WORK}/motion.png'); return
     if '--sheet' in a or '--only-sheet' in a:
         from PIL import Image
         n = len(tl); cols = 8; th = (270, 480); im = Image.new('RGB', (cols * th[0], -(-n // cols) * th[1]))
@@ -72,7 +81,7 @@ def main():
                 im.paste(Image.open(io.BytesIO(grab(pg, t))).resize(th), (i % cols * th[0], i // cols * th[1]))
         im.save(f'{WORK}/sheet.png'); print('sheet', f'{WORK}/sheet.png')
         if '--only-sheet' in a: return
-    sound.mix(tl, T, f'{WORK}/a.wav', st.get('song', True)); N = int(T * FPS); k = 3; cut = [N * i // k for i in range(k + 1)]
+    sound.mix(tl, T, f'{WORK}/a.wav', st.get('song', True), st.get('score')); N = int(T * FPS); k = 3; cut = [N * i // k for i in range(k + 1)]
     ps = [subprocess.Popen([sys.executable, __file__, a[0], out, '--part', str(cut[i]), str(cut[i + 1]), f'{WORK}/p{i}.mp4']) for i in range(k)]
     assert all(p.wait() == 0 for p in ps), 'render failed'
     open(f'{WORK}/l.txt', 'w').write(''.join(f"file '{WORK}/p{i}.mp4'\n" for i in range(k)))

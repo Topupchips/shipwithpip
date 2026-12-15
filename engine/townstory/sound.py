@@ -31,6 +31,10 @@ def speak(text, sid, speed, style=110):
         if w in '.,?!': ph += w; continue
         lw = w.lower(); q = WEAK.get(lw) or _m['l'].get(lw)
         if lw == 'the' and i + 1 < len(ws) and ws[i + 1][0].lower() in 'aeiou': q = 'ði'
+        if not q and lw.endswith('s') and lw[:-1] in _m['l']:  # plural or is-contraction missing from the dictionary
+            b = _m['l'][lw[:-1].rstrip("'")]; q = b + ('ᵻz' if b[-1] in 'szʃʒʧʤ' else 's' if b[-1] in 'ptkfθ' else 'z')
+        if not q and lw.endswith('ed') and (lw[:-2] in _m['l'] or lw[:-1] in _m['l']):
+            b = _m['l'].get(lw[:-2]) or _m['l'][lw[:-1]]; q = b + ('ᵻd' if b[-1] in 'td' else 't' if b[-1] in 'pkfθsʃʧ' else 'd')
         if not q: raise SystemExit(f'voice cannot say "{w}", rephrase it')
         ph += (' ' if ph else '') + q
     ids = [0] + [_m['t'][c] for c in ph if c in _m['t']] + [0]
@@ -89,7 +93,7 @@ def voice_lines(st):
     return res
 
 # ---------- beat ----------
-def music(sec, T, marks):
+def music(sec, T, marks, score=None):
     """Low modern beat (808, clap, swung hats, soft kalimba riff), fully synthesized, no samples. Drops out for the punchlines."""
     n = int((T + .5) * SR); dr = np.zeros(n); bs = np.zeros(n); kl = np.zeros((n, 2)); rng = np.random.default_rng(7); B = 60 / 98
     tt = lambda d: np.arange(int(d * SR)) / SR
@@ -121,12 +125,15 @@ def music(sec, T, marks):
             if riffing:
                 for i, (o, k) in enumerate(riff[bar % 2]): ok(o) and kal(t + o * B, k, 1 if i % 2 == 0 else .8, (-1) ** i * .35)
             t += 4 * B; bar += 1
+    if score:
+        for kind, a, b in score: groove(sec[a], sec[b] - .04, riffing=kind == 'groove', dense=kind == 'tense')
+        return (dr + bs)[:, None] * .8 + kl
     groove(sec['rule'], sec['mayor1'] - .03); groove(sec['mayor1'], sec['me'], riffing=False); groove(sec['me'], sec['stomp'] - .03)
     groove(sec['stomp'], sec['lean'], riffing=False, dense=True); groove(sec['peanut'], sec['lean2'] - .05)
     e = marks['end'] + .62; kick(e); sub(e, 33, .9); [kal(e + i * .09, k) for i, k in enumerate((69, 72, 76))]
     return (dr + bs)[:, None] * .8 + kl
 
-def mix(tl, T, out, song=True):
+def mix(tl, T, out, song=True, score=None):
     import pedalboard as P
     n = int((T + .05) * SR); vo = np.zeros(n); fx = np.zeros((n, 2)); rng = np.random.default_rng(4)
     tt = lambda d: np.arange(int(d * SR)) / SR
@@ -151,10 +158,27 @@ def mix(tl, T, out, song=True):
     def quack(t):
         for i in range(2): a = tt(.15); ph = np.cumsum(230 - 45 * a / .15) / SR; s = (ph % 1 < .22) - .22; add(fx, np.convolve(s, np.sin(2 * np.pi * 1150 * tt(.004)), 'same') / 25 * np.sin(np.pi * a / .15) ** .6, t + i * .21, .28, .3)
     def cheer(t, d): a = tt(d); x = sum(noise(d, c, c * 2.2) * (1 + .5 * np.sin(2 * np.pi * r * a + r)) for c, r in ((500, 5), (900, 7), (1500, 9))); add(fx, x * np.minimum(1, a / .12) * np.minimum(1, (d - a) / .35), t, .055)
+    def ding(t): [add(fx, np.sin(2 * np.pi * f * tt(.9)) * np.exp(-tt(.9) * 5.5), t, g) for f, g in ((1318, .16), (2637, .05), (1661, .06))]
+    def click(t): add(fx, noise(.03, 1500, 7000) * np.exp(-tt(.03) * 140), t, .45); a = tt(.08); add(fx, np.sin(2 * np.pi * 210 * a) * np.exp(-a * 50), t, .5)
+    def splash(t): add(fx, noise(.5, 400, 3500) * np.exp(-tt(.5) * 8), t, .2); [add(fx, np.sin(2 * np.pi * np.cumsum(np.geomspace(260 + 70 * i, 760 + 90 * i, int(.07 * SR))) / SR) * np.sin(np.pi * tt(.07) / .07), t + .12 + i * .09, .2) for i in range(4)]
+    def voice_(t, f0, f1, d, form, g, v=0.):  # buzzy animal voice: pulse wave through two formants
+        a = tt(d); f = np.geomspace(f0, f1, len(a)) * (1 + v * np.sin(2 * np.pi * 9 * a)); ph = np.cumsum(f) / SR; z = np.fft.rfft((ph % 1 < .18) - .18); q = np.fft.rfftfreq(len(a), 1 / SR)
+        z *= sum(np.exp(-((q - c) / w) ** 2) for c, w in form); x = np.fft.irfft(z, len(a)); add(fx, x / np.abs(x).max() * np.minimum(1, a / .012) * np.minimum(1, (d - a) / .05), t, g)
+    def cluck(t): [voice_(t + i * .13, 420, 360, .075, ((1100, 350), (2600, 500)), .16) for i in range(3)]; voice_(t + .42, 430, 820, .26, ((1300, 400), (2900, 600)), .24, .03)
+    def bigcluck(t): [voice_(t + i * .2, 130, 105, .13, ((420, 200), (1200, 350)), .4) for i in range(2)]; voice_(t + .42, 125, 260, .55, ((520, 220), (1400, 400)), .5, .04)
+    def bark(t): [voice_(t + i * .2, 330, 210, .11, ((650, 250), (1500, 400)), .36) for i in range(2)]
+    def wah(t): [voice_(t + i * .42, 430, 520, .36, ((950, 300), (2700, 500)), .2, .05) for i in range(2)]
+    def boing(t): a = tt(.45); add(fx, np.sin(2 * np.pi * np.cumsum(230 + 160 * np.exp(-a * 5) * np.sin(2 * np.pi * 13 * a)) / SR) * np.exp(-a * 7), t, .45)
+    def slideup(t): a = tt(.7); add(fx, np.sin(2 * np.pi * np.cumsum(np.geomspace(330, 1250, len(a)) * (1 + .012 * np.sin(2 * np.pi * 7 * a))) / SR) * np.sin(np.pi * a / .7) ** .5, t, .13)
+    def holy(t): a = tt(1.6); [add(fx, sum(np.sin(2 * np.pi * f * h * (1 + .003 * np.sin(2 * np.pi * 5 * a + f)) * a) / h ** 1.6 for h in (1, 2, 3, 4)) * np.sin(np.pi * a / 1.6) ** .7, t, .05, p) for f, p in ((262, -.4), (330, .3), (392, 0), (523, .4))]
+    def rumble(t): add(fx, noise(1.3, 40, 260) * np.sin(np.pi * tt(1.3) / 1.3), t, .4)
+    FX = dict(ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step)
     at = {}; mk = {}; big = {'rule': 1.1, 'teacher1': 1.1, 'mail1': 1.1, 'door': .8, 'duck': .5, 'sorry1': 3.4, 'sorry2': 2, 'sorry3': 1.3, 'sorry4': .8, 'end': .6}
     for l in tl:
         s, t, d = l['s'], l['t0'], l['t1'] - l['t0']; at[s] = t; add(vo, l['_x'], t + l['lead'])
-        if l.get('q') is not None: mk[s] = t + l['q']; slide(mk[s], big[s])
+        if l.get('q') is not None: mk[s] = t + l['q']; slide(mk[s], big.get(s, 1))
+        if l.get('door'): ding(t + .02); whoosh(t, .3, .7)
+        for nm, o in l.get('sfx', ()): FX[nm](t + o)
         if s == 'teacher1': [step(t + i * .13) for i in range(4)]; bump(t + .55)
         if s == 'mail2': whoosh(t, 1.1, 1.3)
         if s == 'nobody': [step(t + i * .14, 1, (-1) ** i * .4) for i in range(4)]; bump(t + .6)
@@ -167,9 +191,9 @@ def mix(tl, T, out, song=True):
         if s == 'lean': whoosh(t, .8, 1.2)
         if s == 'newmayor': cheer(t, d)
         if s == 'squeak': squeak(t + .25, 9)
-        if s == 'end': squeak(l['t0'] + l['q'] + .75, 4)
+        if s == 'end' and l.get('q'): squeak(l['t0'] + l['q'] + .75, 4)
     vo = P.Pedalboard([P.HighpassFilter(85), P.PeakFilter(260, -1.5, 1), P.PeakFilter(3500, 2, .8), P.Compressor(-22, 3, 4, 90), P.Gain(5), P.Reverb(room_size=.08, wet_level=.03, dry_level=.97)])(vo.astype(np.float32), SR)
-    m = music(at, T, mk)[:n]; m = np.pad(m, ((0, n - len(m)), (0, 0)))
+    m = music(at, T, mk, score)[:n]; m = np.pad(m, ((0, n - len(m)), (0, 0)))
     m = P.Pedalboard([P.HighpassFilter(38), P.PeakFilter(2500, -3, .8), P.LowpassFilter(9000), P.Reverb(room_size=.15, wet_level=.06, dry_level=.95)])(m.T.astype(np.float32), SR).T
     e = np.sqrt(np.convolve(vo ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .5 * np.clip(e / .05, 0, 1); duck = np.convolve(duck, np.ones(6615) / 6615, 'same')
     rms = lambda x: np.sqrt((x[np.abs(x) > 1e-3] ** 2).mean()); m *= rms(vo) * .3 / rms(m); fx *= .8
