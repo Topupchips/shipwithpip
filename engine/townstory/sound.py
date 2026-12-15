@@ -1,5 +1,5 @@
 """Voice, music and sound effects for town stories. Voice: Kokoro, whole takes in one pass, words aligned by speech recognition.
-Music: original score written here, played by sampled instruments (GeneralUser GS soundfont, free for any music use)."""
+Music: optional low beat, synthesized here. Set "song": false in the story for voice and effects only."""
 import os, re, subprocess, difflib, hashlib, json
 import numpy as np, soundfile as sf
 SR = 44100; W = '/tmp/townstory'; K = os.path.expanduser('~/kokoro-multi-lang-v1_0/')
@@ -10,10 +10,8 @@ norm = lambda w: re.sub(r"[^a-z']", '', w.lower())
 def setup():
     if not os.path.exists(f'{W}/{ASR}'):
         subprocess.run(f'curl -sfL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/{ASR}.tar.bz2 | tar xj', shell=True, cwd=W, check=True)
-    if not os.path.exists(f'{W}/gu.sf2'):
-        subprocess.run('curl -sfL -o gu.sf2 https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/main/GeneralUser-GS.sf2', shell=True, cwd=W, check=True)
-    try: import tinysoundfont, pedalboard  # noqa
-    except ImportError: subprocess.run('pip install -q --break-system-packages --no-deps tinysoundfont; pip install -q --break-system-packages pedalboard', shell=True)
+    try: import pedalboard  # noqa
+    except ImportError: subprocess.run('pip install -q --break-system-packages pedalboard', shell=True)
 
 WEAK = {'a': 'ɐ', 'the': 'ðə', 'to': 'tə', 'of': 'əv', 'for': 'fɔɹ', 'and': 'ænd', 'my': 'mˌI', 'was': 'wʌz', 'so': 'sˌO'}
 _m = {}
@@ -90,72 +88,45 @@ def voice_lines(st):
         if r.get('use'): r['x'] = by[r['use']]['x'].copy(); r['words'] = [(w[0], *v[1:]) for w, v in zip(r['words'], by[r['use']]['words'])]
     return res
 
-# ---------- score ----------
+# ---------- beat ----------
 def music(sec, T, marks):
-    """sec: section start times; returns stereo float array. Notes are placed on a grid that restarts at each section."""
-    import tinysoundfont as T2
-    ev = []
-    B = 60 / 116
-    def n(ch, t, key, d, v): ev.append((t, 1, ch, key, v)); ev.append((t + d, 0, ch, key, 0))
-    PZ, MR, BS, CL, ST, BR, GL, DR, TP, TU = 0, 1, 2, 3, 4, 5, 6, 9, 7, 8
-    prog = {PZ: 45, MR: 12, BS: 32, CL: 71, ST: 44, BR: 61, GL: 9, TP: 47, TU: 58}
-    def jaunty(t0, t1, lead=True, low=False):
-        prg = [(48, (60, 64, 67)), (45, (60, 64, 69)), (41, (60, 65, 69)), (43, (59, 62, 67))]
-        mel = [[(0, 76), (.5, 79), (1, 76), (2, 72), (3, 74), (3.5, 76)], [(0, 72), (1, 69), (1.5, 72), (2, 76), (3, 72)], [(0, 77), (.5, 76), (1, 74), (2, 72), (3, 69)], [(0, 71), (.5, 74), (1, 79), (2, 78), (2.5, 79), (3, 74)]]
-        bar = 0; t = t0
+    """Low modern beat (808, clap, swung hats, soft kalimba riff), fully synthesized, no samples. Drops out for the punchlines."""
+    n = int((T + .5) * SR); dr = np.zeros(n); bs = np.zeros(n); kl = np.zeros((n, 2)); rng = np.random.default_rng(7); B = 60 / 98
+    tt = lambda d: np.arange(int(d * SR)) / SR
+    def add(b, x, t, g=1., pan=0.):
+        i = int(t * SR); x = x[:max(0, n - i)]
+        if b.ndim == 1: b[i:i + len(x)] += x * g
+        else: b[i:i + len(x), 0] += x * g * (1 - max(0, pan)); b[i:i + len(x), 1] += x * g * (1 + min(0, pan))
+    def band(d, lo, hi):
+        z = np.fft.rfft(rng.normal(0, 1, int(d * SR))); f = np.fft.rfftfreq(int(d * SR), 1 / SR); z[(f < lo) | (f > hi)] = 0; x = np.fft.irfft(z, int(d * SR)); return x / np.abs(x).max()
+    hz = lambda k: 440 * 2 ** ((k - 69) / 12)
+    def kick(t): a = tt(.3); add(dr, np.sin(2 * np.pi * np.cumsum(50 + 120 * np.exp(-a * 38)) / SR) * np.exp(-a * 13), t, .9)
+    def sub(t, k, d): a = tt(d); x = np.tanh(1.8 * np.sin(2 * np.pi * np.cumsum(hz(k) * (1 + .35 * np.exp(-a * 45))) / SR)); add(bs, x * np.exp(-a * 2.2) * np.minimum(1, (d - a) / .04), t, .5)
+    def clap(t): a = tt(.2); e = np.exp(-a * 24) + .6 * sum(np.exp(-np.abs(a - o) * 420) for o in (.0, .011, .022)); add(dr, band(.2, 900, 5200) * e, t, .34)
+    def hat(t, v): add(dr, band(.05, 7000, 14000) * np.exp(-tt(.05) * 85), t, .12 * v)
+    def kal(t, k, v=1., pan=0.):
+        a = tt(.9); f = hz(k); x = np.sin(2 * np.pi * f * a + .7 * np.exp(-a * 18) * np.sin(2 * np.pi * 5.4 * f * a)) * np.exp(-a * 5.5) + .22 * np.sin(4 * np.pi * f * a) * np.exp(-a * 11); x *= np.minimum(1, a / .003)
+        add(kl, x, t, .3 * v, pan); add(kl, x, t + B * .75, .07 * v, -pan or .5)
+    riff = [[(0, 69), (.5, 72), (1, 74), (1.5, 75), (2, 74), (2.5, 72), (3.5, 67)], [(0, 69), (1, 72), (1.5, 69), (2.5, 64), (3, 67)]]
+    def groove(t0, t1, riffing=True, drums=True, dense=False):
+        t, bar = t0, 0
         while t < t1 - .05:
-            r, c = prg[bar % 4]
-            for b in range(4):
-                tb = t + b * B
-                if tb > t1 - .12: break
-                rt = r if b % 2 == 0 else r + (7 if r < 45 else -5)
-                n(BS, tb, rt, B * .7, 96 if b == 0 else 84)
-                if low and b % 2 == 0: n(TU, tb, r - 12 if r > 45 else r, B * .6, 92)
-                if tb + B / 2 < t1 - .08:
-                    for k in c: n(PZ, tb + B / 2, k, .25, 74)
-                    n(DR, tb + B / 2, 42, .1, 44)
-                n(DR, tb, 37 if b % 2 else 36, .1, 46 if b % 2 else 66)
-            if lead:
-                for o, k in mel[bar % 4]:
-                    tm = t + o * B
-                    if tm < t1 - .1: n(MR, tm, k, .3, 82); (bar % 8 > 3) and n(CL, tm, k - 12, .28, 62)
+            ok = lambda o: t + o * B < t1 - .12
+            for o, k, d in ((0, 33, 1.2), (1.5, 33, .5), (2.5, 36 if bar % 2 else 31, .9)):
+                if ok(o): sub(t + o * B, k, min(d * B, t1 - t - o * B)); drums and kick(t + o * B)
+            if drums:
+                for o in (1, 3): ok(o) and clap(t + o * B)
+                for i in range(16 if dense else 8):
+                    o = i / (4 if dense else 2) + (.09 if i % 2 else 0); ok(o) and hat(t + o * B, 1 if i % 2 == 0 else .6)
+            if riffing:
+                for i, (o, k) in enumerate(riff[bar % 2]): ok(o) and kal(t + o * B, k, 1 if i % 2 == 0 else .8, (-1) ** i * .35)
             t += 4 * B; bar += 1
-    def tense(t0, t1):
-        t = t0; b = 0; ch = [(57, 60, 64), (57, 60, 65), (56, 59, 64), (57, 60, 64)]
-        while t < t1 - .05:
-            if b % 4 == 0:
-                for k in ch[(b // 4) % 4]: n(ST, t, k, min(4 * B, t1 - t) - .03, 70 + min(30, b * 2)); n(ST, t, k + 12, min(4 * B, t1 - t) - .03, 52 + min(30, b * 2))
-            n(BS, t, 33 if (b // 4) % 4 != 2 else 28, .3, 100); n(PZ, t + B / 2, 69 + [0, 3, 2, -1][b % 4], .2, 86)
-            if b % 2 == 0: n(TP, t, 45, .5, 88)
-            n(DR, t, 36, .1, 74); n(DR, t + B / 2, 37, .1, 50); t += B; b += 1
-    def fanfare(t0, t1):
-        for o, c, d in [(0, (60, 64, 67), .45), (.5, (60, 64, 67), .2), (.75, (62, 65, 69), .2), (1, (64, 67, 72), 1.9)]:
-            for k in c: n(BR, t0 + o * B, k, d * B, 98); n(ST, t0 + o * B, k + 12, d * B, 66)
-        n(TP, t0, 48, .5, 110); n(TP, t0 + B, 48, 1, 112); n(DR, t0 + B, 49, 1, 76)
-        for i, k in enumerate((72, 76, 79, 84)): n(GL, t0 + B * (1.5 + i * .25), k, .4, 88)
-    jaunty(sec['rule'], sec['mayor1'] - .02); n(TU, sec['mayor1'], 31, .5, 112); n(TU, sec['mayor1'] + B, 30, .9, 112); n(TP, sec['mayor1'], 43, .6, 110)
-    jaunty(sec['mayor2'], sec['me'], lead=False, low=True); jaunty(sec['me'], sec['stomp'])
-    tense(sec['stomp'], sec['lean'])
-    for k in (57, 63, 66): n(ST, sec['lean'], k, sec['sorry1'] - sec['lean'], 84)
-    for nm, ks in (('sorry1', (64, 63, 62, 61)), ):  # sad little trumpet after the first shrink
-        for i, k in enumerate(ks): n(CL, marks[nm] + .42 + i * .17, k - 5, .15 if i < 3 else .4, 92)
-    for j, nm in enumerate(('sorry2', 'sorry3', 'sorry4')): n(TP, sec[nm], 45 + j * 3, .4, 80)
-    jaunty(sec['peanut'], sec['newmayor']); fanfare(sec['newmayor'], sec['squeak']); jaunty(sec['squeak'], sec['lean2'], lead=False)
-    for i, k in enumerate((60, 63, 66)): n(PZ, sec['lean2'] + i * B * .8, k, .2, 84)
-    e = marks['end'] + .62; n(TU, e, 43, .2, 104); n(PZ, e, 67, .2, 100); n(TU, e + B * .6, 36, .4, 112); n(PZ, e + B * .6, 60, .3, 110); n(GL, e + B * .6, 84, .5, 70)
-    syn = T2.Synth(samplerate=SR, gain=-3); sid = syn.sfload(f'{W}/gu.sf2')
-    for ch, p in prog.items(): syn.program_select(ch, sid, 0, p)
-    syn.program_select(9, sid, 128, 0, True) if True else None
-    ev.sort(key=lambda e: (e[0], e[1])); out = []; pos = 0
-    for t, on, ch, key, v in ev:
-        i = int(t * SR)
-        if i > pos: out.append(np.frombuffer(syn.generate(i - pos), np.float32).reshape(-1, 2).copy()); pos = i
-        syn.noteon(ch, key, v) if on else syn.noteoff(ch, key)
-    N = int((T + .5) * SR)
-    if pos < N: out.append(np.frombuffer(syn.generate(N - pos), np.float32).reshape(-1, 2).copy())
-    return np.concatenate(out)[:N]
+    groove(sec['rule'], sec['mayor1'] - .03); groove(sec['mayor1'], sec['me'], riffing=False); groove(sec['me'], sec['stomp'] - .03)
+    groove(sec['stomp'], sec['lean'], riffing=False, dense=True); groove(sec['peanut'], sec['lean2'] - .05)
+    e = marks['end'] + .62; kick(e); sub(e, 33, .9); [kal(e + i * .09, k) for i, k in enumerate((69, 72, 76))]
+    return (dr + bs)[:, None] * .8 + kl
 
-def mix(tl, T, out):
+def mix(tl, T, out, song=True):
     import pedalboard as P
     n = int((T + .05) * SR); vo = np.zeros(n); fx = np.zeros((n, 2)); rng = np.random.default_rng(4)
     tt = lambda d: np.arange(int(d * SR)) / SR
@@ -199,9 +170,9 @@ def mix(tl, T, out):
         if s == 'end': squeak(l['t0'] + l['q'] + .75, 4)
     vo = P.Pedalboard([P.HighpassFilter(85), P.PeakFilter(260, -1.5, 1), P.PeakFilter(3500, 2, .8), P.Compressor(-22, 3, 4, 90), P.Gain(5), P.Reverb(room_size=.08, wet_level=.03, dry_level=.97)])(vo.astype(np.float32), SR)
     m = music(at, T, mk)[:n]; m = np.pad(m, ((0, n - len(m)), (0, 0)))
-    m = P.Pedalboard([P.HighpassFilter(45), P.PeakFilter(2500, -2.5, .8), P.Reverb(room_size=.25, wet_level=.12, dry_level=.9)])(m.T.astype(np.float32), SR).T
+    m = P.Pedalboard([P.HighpassFilter(38), P.PeakFilter(2500, -3, .8), P.LowpassFilter(9000), P.Reverb(room_size=.15, wet_level=.06, dry_level=.95)])(m.T.astype(np.float32), SR).T
     e = np.sqrt(np.convolve(vo ** 2, np.ones(4410) / 4410, 'same')); duck = 1 - .5 * np.clip(e / .05, 0, 1); duck = np.convolve(duck, np.ones(6615) / 6615, 'same')
-    rms = lambda x: np.sqrt((x[np.abs(x) > 1e-3] ** 2).mean()); m *= rms(vo) * .42 / rms(m); fx *= .8
-    y = vo[:, None] + m * duck[:, None] + fx; y = P.Pedalboard([P.Compressor(-12, 1.6, 8, 150), P.Limiter(-1.5, 80)])((y / np.abs(y).max() * .95).T.astype(np.float32), SR).T
+    rms = lambda x: np.sqrt((x[np.abs(x) > 1e-3] ** 2).mean()); m *= rms(vo) * .3 / rms(m); fx *= .8
+    m *= song; y = vo[:, None] + m * duck[:, None] + fx; y = P.Pedalboard([P.Compressor(-12, 1.6, 8, 150), P.Limiter(-1.5, 80)])((y / np.abs(y).max() * .95).T.astype(np.float32), SR).T
     sf.write(out, y, SR); sf.write(f'{W}/vo.wav', vo, SR); sf.write(f'{W}/music.wav', (m * duck[:, None]).astype(np.float32), SR)
-    print(f'mix: voice over music {20 * np.log10(rms(vo) / rms(m * duck[:, None])):.1f} dB')
+    if song: print(f'mix: voice over music {20 * np.log10(rms(vo) / rms(m * duck[:, None])):.1f} dB')

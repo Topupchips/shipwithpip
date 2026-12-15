@@ -72,7 +72,7 @@ def main():
                 im.paste(Image.open(io.BytesIO(grab(pg, t))).resize(th), (i % cols * th[0], i // cols * th[1]))
         im.save(f'{WORK}/sheet.png'); print('sheet', f'{WORK}/sheet.png')
         if '--only-sheet' in a: return
-    sound.mix(tl, T, f'{WORK}/a.wav'); N = int(T * FPS); k = 3; cut = [N * i // k for i in range(k + 1)]
+    sound.mix(tl, T, f'{WORK}/a.wav', st.get('song', True)); N = int(T * FPS); k = 3; cut = [N * i // k for i in range(k + 1)]
     ps = [subprocess.Popen([sys.executable, __file__, a[0], out, '--part', str(cut[i]), str(cut[i + 1]), f'{WORK}/p{i}.mp4']) for i in range(k)]
     assert all(p.wait() == 0 for p in ps), 'render failed'
     open(f'{WORK}/l.txt', 'w').write(''.join(f"file '{WORK}/p{i}.mp4'\n" for i in range(k)))
