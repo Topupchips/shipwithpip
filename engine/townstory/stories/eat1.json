@@ -1,0 +1,18 @@
+{"id":"eat1","title":"In this town, you turn into the last thing you ate","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, you turn into the last thing you ate. What would you be right now?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","g_rule","g_corn2"],["groove","g_mayor","g_new1"],["groove","g_new1","g_ans"]],
+ "takes":[
+ [{"s":"g_rule","t":"In this town, you turn into the last thing you ate.","at":-0.1,"tail":0.7,"sfx":[["pop","q"]]},
+  {"s":"g_egg1","t":"My teacher had an egg for breakfast.","tail":0.2},
+  {"s":"g_egg2","t":"Now she is not allowed to sit down.","tail":0.5,"sfx":[["creak",0.9]]},
+  {"s":"g_hot1","t":"My uncle ate one hot pepper.","tail":0.4,"sfx":[["slideup",0.95]]},
+  {"s":"g_hot2","t":"Now he lives in the pool.","tail":0.4,"sfx":[["splash",0.05]]}],
+ [{"s":"g_corn1","t":"The mailman ate corn, on a very hot day.","tail":0.3},
+  {"s":"g_corn2","t":"Bad idea.","tail":1.1,"sfx":[["pop",0.3],["pop",0.4],["pop",0.48],["pop",0.6],["pop",0.75],["pop",0.95]]},
+  {"s":"g_mayor","t":"The mayor only eats cake. Everybody loves the mayor.","tail":0.3,"sfx":[["cheer",1.4]]}],
+ [{"s":"g_new1","t":"Then, a new kid came to our school.","tail":0.25},
+  {"s":"g_new2","t":"He looked totally normal.","tail":0.45},
+  {"s":"g_ask","t":"So I asked him, what did you eat today?","tail":0.3},
+  {"s":"g_ans","t":"He said, nothing yet.","tail":0.9,"sfx":[["ding",0.95]]},
+  {"s":"g_end","t":"And I had a hot dog for breakfast.","at":0.35,"tail":1.8,"sfx":[["boing","q"]]}]
+ ]}
