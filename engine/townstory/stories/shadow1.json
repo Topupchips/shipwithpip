@@ -1,0 +1,15 @@
+{"id":"shadow1","title":"In this town, your shadow does your chores","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, your shadow does your chores. Mine quit on Friday. What would yours do first?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","s_rule","s_quit"],["groove","s_dish","s_job"]],
+ "takes":[
+ [{"s":"s_rule","t":"In this town, your shadow does your chores.","tail":0.4,"sfx":[["splash",0.5]]},
+  {"s":"s_mayor","t":"The shadow of the mayor gives all his speeches.","tail":0.35},
+  {"s":"s_two","t":"My teacher has two shadows. We do not ask.","tail":0.45}],
+ [{"s":"s_grade","t":"Mine does my homework. It gets better grades than me.","tail":0.35},
+  {"s":"s_quit","t":"Then, on Friday, it quit.","tail":0.6,"sfx":[["step",0.7],["step",1.1],["step",1.5]]},
+  {"s":"s_note","t":"It left me a note. Do it yourself.","tail":0.6}],
+ [{"s":"s_dish","t":"So now I do my own dishes.","tail":0.5,"sfx":[["splash",0.6]]},
+  {"s":"s_beach","t":"Yesterday, I found it at the beach. On vacation.","tail":0.5,"sfx":[["whoosh",0.1]]}],
+ [{"s":"s_job","t":"It said, I need a shadow. Do you need a job?","tail":0.6},
+  {"s":"s_end","t":"I start on Monday.","tail":1.8,"sfx":[["boing",1.3]]}]
+ ]}
