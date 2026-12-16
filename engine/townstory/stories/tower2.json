@@ -1,0 +1,16 @@
+{"id":"tower2","title":"One hundred floors: the button 101","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"Remember the tower with 100 floors? I pressed 101. Which floor would you get off at?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","t_sock","t_me"],["groove","t_in","t_old"],["groove","t_mom","t_end"]],
+ "takes":[
+ [{"s":"t_btn","t":"My tower has one hundred floors. So I pressed, one hundred and one.","tail":0.2,"sfx":[["click",0.75],["ding",0.9]]},
+  {"s":"t_down","t":"The elevator went down.","tail":0.8,"sfx":[["rumble",0.6]]}],
+ [{"s":"t_sock","t":"This floor is where your lost socks go. They have a king.","tail":0.35,"fl":-1,"door":1,"sfx":[["pop",0.6],["pop",1.1]]},
+  {"s":"t_dog","t":"On this floor, the dogs have jobs.","tail":0.25,"fl":-4,"door":1},
+  {"s":"t_fire","t":"One fired me. I do not work there.","tail":0.45,"sfx":[["bark",0.15]]}],
+ [{"s":"t_mon","t":"On this floor, the monsters are scared of us.","tail":0.5,"fl":-9,"door":1,"sfx":[["squeak",0.9]]},
+  {"s":"t_me","t":"On this floor, everybody is me.","tail":0.6,"fl":-12,"door":1,"sfx":[["pop",0.6],["pop",0.8]]},
+  {"s":"t_in","t":"And one of me got in the elevator.","tail":0.8,"sfx":[["boing",0.95]]}],
+ [{"s":"t_old","t":"The last floor had one old man, and one sign.","tail":0.9,"fl":-99,"door":1,"sfx":[["thud",0.2]]}],
+ [{"s":"t_mom","t":"Then I was home. My mom looked at both of us.","tail":0.3,"door":1},
+  {"s":"t_end","t":"She said, which one of you wants soup?","tail":1.6,"sfx":[["boing",2.1]]}]
+ ]}
