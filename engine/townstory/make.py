@@ -48,7 +48,7 @@ grab = lambda pg, t: base64.b64decode(pg.evaluate('t=>shot(TL,t)', t).split(',')
 
 def main():
     from playwright.sync_api import sync_playwright
-    a = sys.argv[1:]; st = json.load(open(a[0])); out = a[1]; url = serve() + '?story=' + st['id']
+    a = sys.argv[1:]; st = json.load(open(a[0])); sid = st['id']; out = a[1]; url = serve() + '?story=' + st['id']
     tl, T = timeline(st); pub = [{k: v for k, v in l.items() if k != '_x'} for l in tl]
     if '--part' in a:
         i0, i1, f = int(a[-3]), int(a[-2]), a[-1]
@@ -83,10 +83,10 @@ def main():
                 im.paste(Image.open(io.BytesIO(grab(pg, t))).resize(th), (i % cols * th[0], i // cols * th[1]))
         im.save(f'{WORK}/sheet.png'); print('sheet', f'{WORK}/sheet.png')
         if '--only-sheet' in a: return
-    sound.mix(tl, T, f'{WORK}/a.wav', st.get('song', True), st.get('score')); N = int(T * FPS); k = 3; cut = [N * i // k for i in range(k + 1)]
-    ps = [subprocess.Popen([sys.executable, __file__, a[0], out, '--part', str(cut[i]), str(cut[i + 1]), f'{WORK}/p{i}.mp4']) for i in range(k)]
+    sound.mix(tl, T, f'{WORK}/{sid}_a.wav', st.get('song', True), st.get('score')); N = int(T * FPS); k = 3; cut = [N * i // k for i in range(k + 1)]
+    ps = [subprocess.Popen([sys.executable, __file__, a[0], out, '--part', str(cut[i]), str(cut[i + 1]), f'{WORK}/{sid}_p{i}.mp4']) for i in range(k)]
     assert all(p.wait() == 0 for p in ps), 'render failed'
-    open(f'{WORK}/l.txt', 'w').write(''.join(f"file '{WORK}/p{i}.mp4'\n" for i in range(k)))
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{WORK}/l.txt', '-i', f'{WORK}/a.wav', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
+    open(f'{WORK}/{sid}_l.txt', 'w').write(''.join(f"file '{WORK}/{sid}_p{i}.mp4'\n" for i in range(k)))
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{WORK}/{sid}_l.txt', '-i', f'{WORK}/{sid}_a.wav', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
     print('ok', out)
 main()

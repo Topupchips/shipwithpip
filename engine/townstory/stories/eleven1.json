@@ -1,0 +1,17 @@
+{"id":"eleven1","series":"eleven","part":1,"title":"There are ten houses on my street. Last night I counted eleven (part 1)","voice":"af_heart","speed":1.02,"song":true,
+ "caption":"There are ten houses on my street. Last night I counted eleven. Who is at the door? Part 2 is next, follow so you see it.","tags":["scarystories","mystery","animation","part1","shipwithpip"],
+ "score":[["drone","e_ten","e_knock"],["drone","e_open","e_wrong"]],
+ "takes":[
+ [{"s":"e_ten","t":"There are ten houses on my street.","tail":0.25},
+  {"s":"e_eleven","t":"Last night, I counted eleven.","tail":0.6,"sfx":[["sting",0.05]]},
+  {"s":"e_same","t":"The new one looks just like mine.","tail":0.35},
+  {"s":"e_light","t":"At night, one light turns on.","tail":0.6,"sfx":[["click",1.15]]},
+  {"s":"e_boy","t":"And a boy stands in the window.","tail":0.6,"sfx":[["creak",0.2]]}],
+ [{"s":"e_wave","t":"I went to wave at him.","tail":0.35},
+  {"s":"e_first","t":"He was already waving.","tail":0.9,"sfx":[["rumble",0.9]]}],
+ [{"s":"e_mom","t":"I told my mom. She said, what house?","tail":0.35},
+  {"s":"e_smile","t":"And she did not stop smiling.","tail":0.6,"sfx":[["heart",0.1]]}],
+ [{"s":"e_knock","t":"Then, somebody knocked.","tail":1.5,"sfx":[["knock",1.75]]},
+  {"s":"e_open","t":"I opened the door. It was my mom.","tail":0.6,"sfx":[["creak",0.25]]},
+  {"s":"e_wrong","t":"She said, why are you in the wrong house?","at":0.45,"tail":2.4,"sfx":[["sting","q-.1"]]}]
+ ]}

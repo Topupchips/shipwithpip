@@ -126,6 +126,12 @@ def music(sec, T, marks, score=None):
                 for i, (o, k) in enumerate(riff[bar % 2]): ok(o) and kal(t + o * B, k, 1 if i % 2 == 0 else .8, (-1) ** i * .35)
             t += 4 * B; bar += 1
     if score:
+        for kind, a, b in score:
+            if kind != 'drone': continue
+            t0, d = sec[a], sec[b] - sec[a]; x = tt(d); env = np.minimum(1, x / .8) * np.minimum(1, (d - x) / .25)
+            add(bs, env * (.8 + .2 * np.sin(2 * np.pi * .4 * x)) * sum(np.sin(2 * np.pi * f * x + i) * g for i, (f, g) in enumerate(((55, .5), (55.7, .5), (82.2, .22), (116.5, .2), (117.4, .16)))), t0, .5)
+            for i in range(int(d / 1.6) + 1): kal(t0 + .3 + i * 1.6, (81, 80, 76, 75)[i % 4], .75, (-1) ** i * .5)  # music box
+        score = [z for z in score if z[0] != 'drone']
         for kind, a, b in score: groove(sec[a], sec[b] - .04, riffing=kind == 'groove', dense=kind == 'tense')
         return (dr + bs)[:, None] * .8 + kl
     groove(sec['rule'], sec['mayor1'] - .03); groove(sec['mayor1'], sec['me'], riffing=False); groove(sec['me'], sec['stomp'] - .03)
@@ -174,7 +180,12 @@ def mix(tl, T, out, song=True, score=None):
     def rumble(t): add(fx, noise(1.3, 40, 260) * np.sin(np.pi * tt(1.3) / 1.3), t, .4)
     def pop(t): a = tt(.13); add(fx, np.sin(2 * np.pi * np.cumsum(np.geomspace(300, 1050, len(a))) / SR) * np.sin(np.pi * a / .13) ** .5 * np.exp(-a * 9), t, .42); add(fx, noise(.02, 1500, 7000), t, .12)
     def crickets(t): [add(fx, np.sin(2 * np.pi * 4300 * tt(.03)) * np.sin(np.pi * tt(.03) / .03), t + i * .38 + j * .05, .09, .3) for i in range(3) for j in range(4)]
-    FX = dict(ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step, pop=pop, quack=quack, squeak=squeak, bump=bump, cheer=lambda t: cheer(t, 1.6), crickets=crickets)
+    def knock(t):
+        for i in range(3): a = tt(.16); add(fx, (np.sin(2 * np.pi * 165 * a) + .5 * np.sin(2 * np.pi * 310 * a)) * np.exp(-a * 42), t + i * .34, .8); add(fx, noise(.03, 400, 3000) * np.exp(-tt(.03) * 120), t + i * .34, .3)
+    def creak(t): a = tt(1.0); f = 190 + 60 * np.sin(2 * np.pi * .9 * a) + 25 * np.sin(2 * np.pi * 5 * a); ph = np.cumsum(f) / SR; add(fx, np.convolve((ph % 1 < .08) - .08, np.sin(2 * np.pi * 900 * tt(.006)), 'same') / 30 * np.sin(np.pi * a) ** .7, t, .35)
+    def sting(t): a = tt(1.5); add(fx, sum(np.sin(2 * np.pi * f * a * (1 + .002 * np.sin(2 * np.pi * 6 * a))) for f in (466, 494, 699, 740)) * np.exp(-a * 2.6) * np.minimum(1, a / .01), t, .1); thud(t, 1.1)
+    def heart(t): [thud(t + i * .8 + j, .5) for i in range(3) for j in (0, .22)]
+    FX = dict(ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step, pop=pop, quack=quack, squeak=squeak, bump=bump, cheer=lambda t: cheer(t, 1.6), crickets=crickets, knock=knock, creak=creak, sting=sting, heart=heart)
     at = {}; mk = {}; big = {'rule': 1.1, 'teacher1': 1.1, 'mail1': 1.1, 'door': .8, 'duck': .5, 'sorry1': 3.4, 'sorry2': 2, 'sorry3': 1.3, 'sorry4': .8, 'end': .6}
     for l in tl:
         s, t, d = l['s'], l['t0'], l['t1'] - l['t0']; at[s] = t; add(vo, l['_x'], t + l['lead'])

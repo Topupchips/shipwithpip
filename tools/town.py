@@ -3,8 +3,8 @@
 
   town.py plan                     next story, queue left, stories already made, guard
   town.py sheet ID                 one frame per shot -> /tmp/townstory/sheet.png (about 1 min), prints issues
-  town.py build ID                 full render -> /tmp/reel.mp4 + checks (4 to 8 min, run in background)
-  town.py prep ID                  host /tmp/reel.mp4, print URL and exact caption
+  town.py build ID                 full render -> /tmp/reel_ID.mp4 + checks (4 to 8 min, run in background)
+  town.py prep ID                  host /tmp/reel_ID.mp4, print URL and exact caption
   town.py log ID PERMALINK "note"  log, advance queue, commit and push
   town.py fail ID "reason"         log a failure (queue not advanced)
   town.py add ID [ID2]             check story files and append to the queue, commit and push
@@ -48,23 +48,24 @@ def plan():
         'open_series': d.get('ideas', []), 'last_posted': last, 'posted_within_90_min': age < 90, 'hold': hold}, indent=1))
 
 def make(i, flag):
-    bad = check(i); r = sh(f'cd {ENG} && python3 make.py stories/{i}.json /tmp/reel.mp4 {flag}'); o = r.stdout + r.stderr
+    bad = check(i); r = sh(f'cd {ENG} && python3 make.py stories/{i}.json /tmp/reel_{i}.mp4 {flag}'); o = r.stdout + r.stderr
     print('\n'.join(l for l in o.splitlines() if re.search(r'JS |Error|heard|not matched|voice cannot| s, |^sheet|^ok|at Object', l)))
     if r.returncode: bad.append('render failed')
     if 'JS ' in o: bad.append('page errors')
     return bad
 def sheet(i): print('issues:', make(i, '--only-sheet') or 'none')
 def build(i):
-    if os.path.exists('/tmp/reel.mp4'): os.remove('/tmp/reel.mp4')
+    f = f'/tmp/reel_{i}.mp4'
+    if os.path.exists(f): os.remove(f)
     bad = make(i, '')
     if not bad:
-        p = json.loads(sh('ffprobe -v error -show_entries stream=codec_type,width,height,duration -of json /tmp/reel.mp4').stdout)['streams']; v = [x for x in p if x['codec_type'] == 'video'][0]
+        p = json.loads(sh(f'ffprobe -v error -show_entries stream=codec_type,width,height,duration -of json {f}').stdout)['streams']; v = [x for x in p if x['codec_type'] == 'video'][0]
         if (v['width'], v['height']) != (1080, 1920) or len(p) < 2: bad.append('wrong size or no sound')
         if not 18 <= float(v['duration']) <= 75: bad.append(f"duration {v['duration']}")
-        print('duration', v['duration'], 'MB', round(os.path.getsize('/tmp/reel.mp4') / 1e6, 1))
+        print('duration', v['duration'], 'MB', round(os.path.getsize(f) / 1e6, 1))
     print('issues:', bad or 'none')
 def prep(i):
-    r = sh(f'bash {ROOT}/tools/host_video.sh /tmp/reel.mp4'); print(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-800:]); print('CAPTION:\n' + caption(i))
+    r = sh(f'bash {ROOT}/tools/host_video.sh /tmp/reel_{i}.mp4'); print(r.stdout.strip().splitlines()[-1] if r.stdout.strip() else r.stderr[-800:]); print('CAPTION:\n' + caption(i))
 def log(i, link, note=''):
     d = q(); k = d['index']
     if i in d['queue'][k:]: d['queue'].remove(i); d['queue'].insert(k, i); d['index'] += 1
