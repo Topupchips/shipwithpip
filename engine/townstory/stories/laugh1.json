@@ -1,0 +1,19 @@
+{"id":"laugh1","title":"In this town, you must laugh at every joke","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, you must laugh at every joke. The mayor only has one. Did you get it before the new girl did?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","l_rule","l_mail"],["groove","l_girl","l_girl"],["tense","l_quiet","l_nine"],["groove","l_give","l_end"]],
+ "takes":[
+ [{"s":"l_rule","t":"In this town, you must laugh at every joke.","tail":0.3,"sfx":[["cheer",0.1]]},
+  {"s":"l_law","t":"It is the law.","tail":0.5,"sfx":[["thud",0.05]]},
+  {"s":"l_soup","t":"Our mayor only has one joke. It goes, soup.","tail":0.5,"sfx":[["ding","e+0.1"]]},
+  {"s":"l_laugh","t":"We have to laugh at it every single day.","tail":0.4,"sfx":[["cheer",0.0]]},
+  {"s":"l_mail","t":"The mailman laughed so hard, he mailed himself.","tail":0.7,"sfx":[["whoosh",1.3],["bump","e"]]}],
+ [{"s":"l_girl","t":"Then a new girl moved here.","tail":0.3},
+  {"s":"l_quiet","t":"The mayor said, soup. And she did not laugh.","tail":1.1,"sfx":[["crickets","e+0.1"]]},
+  {"s":"l_says","t":"She said, maybe he is just hungry.","tail":0.5}],
+ [{"s":"l_nine","t":"He had been asking for lunch for nine years.","tail":0.8,"sfx":[["rumble","e+0.0"]]},
+  {"s":"l_give","t":"So we finally gave him some soup.","tail":0.4,"sfx":[["ding",1.2]]},
+  {"s":"l_happy","t":"And for the first time, the mayor laughed.","tail":0.6,"sfx":[["boing","e-0.3"]]}],
+ [{"s":"l_pie","t":"This morning, he stood up and said, pie.","tail":0.6,"sfx":[["ding","e+0.05"]]},
+  {"s":"l_run","t":"Nobody laughed. We ran.","tail":0.35,"sfx":[["whoosh",1.0],["whoosh",1.5]]},
+  {"s":"l_end","t":"We are not making that mistake again.","tail":1.8,"sfx":[["thud","e+0.1"],["cheer","e+0.3"]]}]
+ ]}
