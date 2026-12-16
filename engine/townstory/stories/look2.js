@@ -1,0 +1,21 @@
+/* Nobody is allowed to look up, part 2 */
+import cast from './lookcast.js';
+export default X=>{const L=cast(X),{S,P,K,put,cam,light,say,sm,lp,out,sn,box,conf}=X,PI=Math.PI,ab=Math.abs,H=L.H;
+L.part('PART 2',{shot:'u_fell',txt:'FOLLOW FOR MORE',hold:1.2});
+const hang=(p,x,z,o={})=>{put(p,x,z,o);L.hang(p)};
+const kid=(o={},x=0,z=0)=>put(K,x,z,{s:.95,nod:-.4,...o});
+const pic=L.G();box(pic,2.9,3.5,.1,0x8a5432,0,0,0,.05);box(pic,2.6,3.2,.12,0xfff3d0,0,0,0,.02);
+const par=L.G();{const cs=[0xff7fb5,0xffffff];for(let i=0;i<7;i++){const a=(i-3)*.36;const b=box(par,.75,.09,1.7,cs[i%2],Math.sin(a)*1.9,Math.cos(a)*1.9-1.0,0,.04);b.rotation.z=-a}for(const s of[-1,1]){const l=box(par,.03,1.9,.03,0xffffff,s*.75,-.25,0);l.rotation.z=-s*.62}}
+return{
+u_rule(q,U,D){L.sky();const k=sm(U/D);kid({f:'shock',p:'gasp',ry:PI},0,-1);[['a',-1.4,-4],['d',1.2,-6],['mail',-.6,-9]].forEach(([n,x,z],i)=>hang(P[n],x,z+U*.8,{walk:6,nod:.3,f:'flat'}));cam(lp(.8,0,k),lp(1.2,3.6,k),lp(6.5,8.6,k),0,lp(3.5,6.4,k),-4,66);light(0,-2,9)},
+u_down(q,U,D){L.sky();hang(P.b,-1.1,-1+U*.9,{walk:6,nod:.35,f:'flat'});hang(P.c,.95,.6-U*.9,{walk:6,ry:PI,nod:.35});hang(P.e,.1,-3.4,{p:'wave',f:'happy'});cam(lp(-.6,.4,U/D),H-2.2,lp(6.4,5.6,U/D),0,H-1.9,-.5,52);light(0,0,8);const s=L.lights()[0];s.target.position.y=H-2;s.position.y=H-7;s.position.z=9},
+u_boy(q,U,D){L.sky();hang(P.skyk,-.2,0,{s:.95,f:U>1?'shock':'ask',p:'idle',nod:-.25,react:1});P.skyk.u.RA.rotation.set(-1.5,0,.5);L.flykite(.95,H-2.0,.5,.62);cam(0,H-1.9,lp(5.0,4.0,sm(U/D)),.1,H-1.75,0,50);light(0,0,6);const s=L.lights()[0];s.target.position.y=H-2;s.position.y=H-6;s.position.z=9},
+u_yell(q,U,D){L.sky();hang(P.skyk,0,0,{s:.95,f:'shout',talk:U>.5,p:'point',nod:-.2});say('NO LOOKING DOWN!',0,H-2.9,.4,.55,.78);cam(0,H-1.95,lp(4.5,3.9,sm(U/D)),0,H-1.8,0,50);light(0,0,6);const s=L.lights()[0];s.target.position.y=H-2;s.position.y=H-6;s.position.z=9},
+u_me(q,U,D){kid({f:'shout',talk:U>.4&&U<q,p:'fists',nod:-.3});say('NO LOOKING UP!',0,2.9,.4,.5,.82);cam(0,lp(2.9,3.1,U/D),lp(4.6,4.0,sm(U/D)),0,1.9,0);light(0,0,5)},
+u_laugh(q,U,D){L.sky(7.7);const b=ab(sn(U*11));put(K,0,0,{f:'joy',talk:1,p:'hips',nod:-.3+b*.15,jump:b*.12});put(P.skyk,0,0,{f:'joy',talk:1,p:'hips',nod:-.3+b*.15,jump:-ab(sn(U*11+1))*.0});L.hang(P.skyk,7.7);for(let i=0;i<4;i++)if(Math.floor(U*5)%4==i)say('HA!',[-.9,.95,-.8,.9][i],[2.9,3.2,5.0,4.7][i],.4,0,1.05);cam(0,3.55,lp(9.2,8.6,sm(U/D)),0,3.55,0,58);light(0,0,8)},
+u_ask(q,U,D){put(P.pa,.65,0,{ry:-.45,f:U>1.6?'shock':'smug',p:U>1.6?'idle':'cross',react:1.65});put(K,-.75,.35,{s:.82,ry:.6,f:'ask',p:'point',talk:U<1.5,nod:-.1});say('WHO DID YOU SEE?',-.8,2.75,.4,.55,.66);cam(0,2.0,lp(5.3,4.7,sm(U/D)),0,1.8,0);light(0,0,5)},
+u_girl(q,U,D){L.sky(7.7);put(P.ypa,0,0,{f:'joy',nod:-.35,p:'wave'});put(P.girl,0,0,{f:'joy',nod:-.35,p:'wave'});L.hang(P.girl,7.7);for(let i=0;i<9;i++){const m=conf[i];m.visible=true;const r=(U*.45+i/9)%1;m.material=X.mat(0xff5f8f);m.position.set(sn(i*2.4+U)*.9,2.7+r*2.3,.3);m.scale.setScalar(3.2*sn(r*PI)+.01);m.rotation.set(0,0,PI/4)}cam(0,3.55,lp(9.2,8.4,sm(U/D)),0,3.55,0,58);light(0,0,8)},
+u_gma(q,U,D){const k=sm((U-.2)/.6);put(P.pa,-.5,0,{f:'joy',p:'idle',ry:.25});put(P.ma,lp(2.8,.55,k),.05,{f:'happy',p:k<1?'idle':'wave',ry:k<1?-1.1:-.2,walk:k<1?7:0});cam(0,2.0,lp(5.2,4.5,sm(U/D)),0,1.85,0);light(0,0,5)},
+u_how(q,U,D){put(P.pa,.2,-.5,{ry:-.2,f:'smug',p:'hips'});put(P.ma,1.15,-.6,{ry:-.4,f:'smug',p:'cross'});put(K,-.85,.5,{s:.82,ry:.75,f:'ask',talk:U<1.5,p:'shrug'});cam(0,2.0,lp(5.1,4.7,sm(U/D)),.1,1.8,0);light(0,0,5)},
+u_fell(q,U,D){const t=q,a=U>t;if(!a||U<t+1.25){const r=a?U-t:0,y=a?Math.max(0,8.2-5.2*r-3*r*r):9;const hit=y<=0;put(P.ypa,0,.1,{f:a?(hit?'shock':'joy'):'smug',nod:a?-.35:0,p:a?'up':'idle',sq:hit?.12:0});P.girl.visible=false;if(a){put(P.girl,0,-.05,{y:Math.max(y,0)+1.55,f:'joy',p:'fly'});P.girl.rotation.z=0;par.visible=true;par.position.set(0,Math.max(y,0)+4.6,-.1);par.rotation.z=sn(U*4)*.08;if(hit){P.girl.position.set(.55,.0,-.1);P.girl.rotation.z=0;P.ypa.position.x=-.45}}cam(0,lp(2.2,3.2,a?sm(r*3):0),lp(5.0,6.8,a?sm(r*3):0),0,lp(1.9,3.1,a?sm(r*3):0),0);light(0,0,8)}else{const u=U-t-1.25;put(P.pa,-.55,-.2,{f:'joy',ry:.2,talk:0});put(P.ma,.5,-.25,{f:'joy',ry:-.2});put(K,0,1.3,{s:.72,f:'flat',p:'idle',p2:'shrug',k2:(u-.2)*5});cam(0,2.0,lp(5.6,5.1,sm(u)),0,1.8,0);light(0,0,5)}},
+}}

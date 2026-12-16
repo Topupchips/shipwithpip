@@ -1,0 +1,16 @@
+{"id":"look2","series":"look","part":2,"title":"In this town, nobody is allowed to look up (part 2)","voice":"af_heart","speed":1.07,"song":true,
+ "caption":"Part 2. I looked up, and now I know why grandpa laughed for nine days. Would you have looked?","tags":["storytime","mystery","animation","part2","shipwithpip"],
+ "score":[["drone","u_rule","u_down"],["groove","u_down","u_laugh"],["groove","u_ask","u_fell"]],
+ "takes":[
+ [{"s":"u_rule","t":"Nobody in my town looks up. I just did. There was another town.","tail":0.5,"sfx":[["holy",0.2]]},
+  {"s":"u_down","t":"Upside down. Full of people.","tail":0.4},
+  {"s":"u_boy","t":"And a boy was holding my kite.","tail":0.45,"sfx":[["boing",1.0]]}],
+ [{"s":"u_yell","t":"He yelled, we are not allowed to look down!","tail":0.35},
+  {"s":"u_me","t":"I yelled, we are not allowed to look up!","at":0.0,"tail":0.35},
+  {"s":"u_laugh","t":"We laughed for nine days.","tail":0.6}],
+ [{"s":"u_ask","t":"So I asked my grandpa, who did you see?","tail":0.4},
+  {"s":"u_girl","t":"He said, a girl.","tail":0.7,"sfx":[["ding",0.2]]},
+  {"s":"u_gma","t":"That girl is now my grandma.","tail":0.5}],
+ [{"s":"u_how","t":"I said, but how did she get down here?","tail":0.4},
+  {"s":"u_fell","t":"He said, she fell for me.","at":0.1,"tail":3.0,"sfx":[["slideup","q"],["thud","q+1.0"],["boing","q+1.5"]]}]
+ ]}

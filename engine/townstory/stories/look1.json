@@ -1,0 +1,15 @@
+{"id":"look1","series":"look","part":1,"title":"In this town, nobody is allowed to look up (part 1)","voice":"af_heart","speed":1.07,"song":true,
+ "caption":"In this town, nobody is allowed to look up. Then something pulled on my kite. What do you think is up there? Part 2 is next.","tags":["storytime","mystery","animation","part1","shipwithpip"],
+ "score":[["groove","l_rule","l_pa1"],["groove","l_pa3","l_kite2"],["drone","l_slow","l_up"]],
+ "takes":[
+ [{"s":"l_rule","t":"In this town, nobody is allowed to look up.","tail":0.3},
+  {"s":"l_cop","t":"We have signs. We have police.","tail":0.6,"sfx":[["boing",0.9]]},
+  {"s":"l_bird","t":"I have never seen a bird. Only the shadows.","tail":0.4,"sfx":[["whoosh",0.3]]}],
+ [{"s":"l_pa1","t":"My grandpa looked up one time.","tail":0.6},
+  {"s":"l_pa2","t":"He laughed for nine days.","tail":0.7},
+  {"s":"l_pa3","t":"He never told us why.","tail":0.35}],
+ [{"s":"l_kite1","t":"Yesterday, I was flying my kite.","tail":0.3,"sfx":[["whoosh",0.2]]},
+  {"s":"l_kite2","t":"And something pulled back.","tail":1.1,"sfx":[["boing",1.55]]}],
+ [{"s":"l_slow","t":"So very slowly, I looked up.","tail":0.5},
+  {"s":"l_up","t":"And I started to laugh.","tail":1.9,"sfx":[["holy",0.0]]}]
+ ]}
