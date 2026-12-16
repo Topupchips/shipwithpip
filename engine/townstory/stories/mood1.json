@@ -1,0 +1,18 @@
+{"id":"mood1","series":"mood","part":1,"title":"In this town, the weather is how the mayor feels (part 1)","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, the weather is how the mayor feels. So whose snow is this? Tell me your guess. Part 2 is next.","tags":["storytime","animation","funny","part1","shipwithpip"],
+ "score":[["groove","p_rule","p_law"],["groove","p_alone","p_flake"],["tense","p_flake","p_smile"]],
+ "takes":[
+ [{"s":"p_rule","t":"In this town, the weather is how the mayor feels.","at":-0.5,"tail":0.75,"sfx":[["ding","q"]]},
+  {"s":"p_sneeze","t":"When he sneezes, we all hold on to something.","tail":0.5,"sfx":[["whoosh",0.75],["whoosh",1.1],["whoosh",1.6],["whoosh",2.1]]},
+  {"s":"p_laugh","t":"When he laughs too hard, we get two suns.","at":-0.45,"tail":0.8,"sfx":[["boing","q"]]}],
+ [{"s":"p_pie","t":"Once, he fell in love with a pie.","tail":0.35,"sfx":[["holy",0.5]]},
+  {"s":"p_hearts","t":"It rained hearts for a week.","tail":0.6,"sfx":[["pop",0.2],["pop",0.6],["pop",1.0]]},
+  {"s":"p_law","t":"So we have one law. Never make him sad.","tail":0.45,"sfx":[["thud",0.15]]}],
+ [{"s":"p_alone","t":"On Friday, I had nobody to play with.","tail":0.35},
+  {"s":"p_game","t":"So I played checkers with the mayor. And I won.","at":-0.3,"tail":0.8,"sfx":[["click",0.7],["click",1.2],["wah","q+.15"]]}],
+ [{"s":"p_flake","t":"That night, it started to snow.","tail":0.5},
+  {"s":"p_roof","t":"By morning, it was up to the roofs.","tail":0.7,"sfx":[["whoosh",0.1]]}],
+ [{"s":"p_go","t":"So I went to say sorry.","tail":0.35,"sfx":[["step",0.2],["step",0.6],["step",1.0],["step",1.4]]},
+  {"s":"p_smile","t":"But the mayor was not sad. He was dancing.","tail":0.6}],
+ [{"s":"p_not","t":"He said, this is not my snow.","tail":2.3,"sfx":[["rumble","e+.2"]]}]
+ ]}

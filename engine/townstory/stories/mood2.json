@@ -1,0 +1,19 @@
+{"id":"mood2","series":"mood","part":2,"title":"In this town, the weather is how the mayor feels (part 2)","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"Part 2. The mayor was not sad. Somebody else was. What would your weather be today?","tags":["storytime","animation","wholesome","part2","shipwithpip"],
+ "score":[["tense","r_rule","r_man"],["groove","r_cloud","r_fine"],["groove","r_play","r_end"]],
+ "takes":[
+ [{"s":"r_rule","t":"Our weather is how the mayor feels. But this snow is not his.","tail":0.35},
+  {"s":"r_ask","t":"So we asked everybody. Are you sad?","at":0.05,"tail":0.85,"sfx":[["pop","q"]]},
+  {"s":"r_man","t":"I even asked the snowman.","at":0.3,"tail":1.1,"sfx":[["pop","q"]]}],
+ [{"s":"r_cloud","t":"Then the mayor said, look up.","tail":0.8,"sfx":[["rumble","e"]]},
+  {"s":"r_walk","t":"One small cloud was following me.","tail":0.3},
+  {"s":"r_run","t":"I ran. It ran.","tail":0.6,"sfx":[["step",0.1],["step",0.25],["step",0.4],["step",0.55],["step",0.7],["step",0.85],["step",1.0],["step",1.15]]}],
+ [{"s":"r_fine","t":"I said, but I am fine.","at":0.2,"tail":1.2,"sfx":[["thud","q"]]}],
+ [{"s":"r_pal","t":"My best friend moved away on Friday.","tail":0.6},
+  {"s":"r_tell","t":"I did not tell anybody. So I told the mayor.","tail":0.5},
+  {"s":"r_stop","t":"And the snow stopped.","at":-0.45,"tail":1.0,"sfx":[["ding","q"]]}],
+ [{"s":"r_hat","t":"He said, I am getting old. The sky picked you.","at":0.1,"tail":1.0,"sfx":[["holy","q"]]},
+  {"s":"r_play","t":"Then he said, do you want to play again?","at":0.1,"tail":1.2,"sfx":[["cheer","q"]]}],
+ [{"s":"r_me","t":"So now, the weather is how I feel.","tail":0.35},
+  {"s":"r_end","t":"If it rains on Monday, sorry. I have math.","tail":1.9,"sfx":[["splash",0.1],["splash",1.5],["boing","e+.2"]]}]
+ ]}
