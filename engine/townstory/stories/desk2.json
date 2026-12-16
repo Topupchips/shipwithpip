@@ -1,0 +1,16 @@
+{"id":"desk2","series":"desk","part":2,"title":"The empty desk in my class (part 2)","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"Part 2. Milo was never gone. He was just too good at one game. How long could you hide?","tags":["scarystories","mystery","animation","part2","shipwithpip"],
+ "score":[["drone","m_rule","m_hide"],["groove","m_hide","m_stood"],["groove","m_out","m_end"]],
+ "takes":[
+ [{"s":"m_rule","t":"Nobody remembers Milo. But his empty desk just said, here.","tail":0.35,"sfx":[["heart",0.2]]},
+  {"s":"m_chair","t":"Then, the chair moved.","tail":0.8,"sfx":[["creak",1.1]]},
+  {"s":"m_ask","t":"I said, are you Milo? And the pencil got up.","tail":0.6,"sfx":[["pop",1.9]]}],
+ [{"s":"m_w1","t":"It wrote one word. Finally.","tail":0.5},
+  {"s":"m_w2","t":"Then it wrote, I am too good at hiding.","tail":0.9,"sfx":[["boing","e+.1"]]}],
+ [{"s":"m_hide","t":"Last year, we played hide and seek.","tail":0.5,"sfx":[["step",0.2],["step",0.4],["step",0.6],["step",0.8],["step",1.0]]},
+  {"s":"m_never","t":"I never found him. Then I forgot I was looking.","tail":0.5}],
+ [{"s":"m_stood","t":"So I stood up, and I said, okay, you win!","tail":0.5},
+  {"s":"m_out","t":"And there he was.","tail":1.7,"sfx":[["holy",0.2],["cheer",1.1]]}],
+ [{"s":"m_turn","t":"He said, great game. Your turn.","tail":0.4},
+  {"s":"m_end","t":"My class has twenty desks, and nineteen kids.","tail":1.9,"sfx":[["whoosh",0.3],["squeak","e+.2"]]}]
+ ]}

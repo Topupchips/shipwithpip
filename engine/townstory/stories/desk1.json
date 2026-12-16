@@ -1,0 +1,15 @@
+{"id":"desk1","series":"desk","part":1,"title":"The empty desk in my class (part 1)","voice":"af_heart","speed":1.02,"song":true,
+ "caption":"There is an empty desk in my class. Every morning our teacher calls his name. Who is Milo? Part 2 is next.","tags":["scarystories","mystery","animation","part1","shipwithpip"],
+ "score":[["drone","d_rule","d_call"],["drone","d_photo","d_today"]],
+ "takes":[
+ [{"s":"d_rule","t":"My class has twenty desks, and nineteen kids.","tail":0.35},
+  {"s":"d_why","t":"Nobody sits in the last one. Nobody knows why.","tail":0.45,"sfx":[["creak",0.6]]}],
+ [{"s":"d_call","t":"Every morning, our teacher calls a name. Milo.","at":-0.5,"tail":0.7},
+  {"s":"d_none","t":"And nobody answers.","tail":0.8,"sfx":[["crickets","e-.1"]]},
+  {"s":"d_who","t":"I asked her, who is Milo? She said, who?","tail":0.6}],
+ [{"s":"d_photo","t":"So I looked at our class photo. There were twenty kids.","tail":0.35,"sfx":[["whoosh",0.1]]},
+  {"s":"d_boy","t":"A boy I do not know had his arm next to mine.","tail":0.5,"sfx":[["heart",0.6]]},
+  {"s":"d_back","t":"On the back it said, best friends forever.","tail":0.7,"sfx":[["sting",0.3]]}],
+ [{"s":"d_today","t":"This morning, she called the name again. Milo.","at":-0.5,"tail":0.7},
+  {"s":"d_here","t":"And somebody said, here.","at":-0.35,"tail":2.4,"sfx":[["creak","q+.1"],["sting","q+.1"]]}]
+ ]}
