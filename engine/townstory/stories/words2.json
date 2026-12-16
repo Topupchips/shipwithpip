@@ -1,0 +1,15 @@
+{"id":"words2","series":"words","part":2,"title":"In this town, you get one hundred words a day (part 2)","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"Part 2. She saved her words for ten years. The mayor should have stayed quiet. Who do you know that would run out by noon?","tags":["storytime","animation","funny","part2","shipwithpip"],
+ "score":[["tense","v_rule","v_two"],["groove","v_days","v_left"],["groove","v_gave","v_day"]],
+ "takes":[
+ [{"s":"v_rule","t":"The mayor took all our words. But one girl had saved hers for ten years.","tail":0.35},
+  {"s":"v_two","t":"Her first two words were, sit down.","at":-0.45,"tail":0.5,"sfx":[["thud","q"]]},
+  {"s":"v_sat","t":"He sat down.","tail":0.7,"sfx":[["bump",0.1]]}],
+ [{"s":"v_days","t":"Then she talked, for almost two days.","tail":1.0,"sfx":[["whoosh",0.8]]},
+  {"s":"v_may","t":"He tried to argue. He used every word he had.","tail":0.8,"sfx":[["boing","e+.05"]]}],
+ [{"s":"v_left","t":"She had one thousand words left.","tail":0.4},
+  {"s":"v_gave","t":"And she gave them all to us.","tail":0.9,"sfx":[["pop",0.5],["pop",0.6],["pop",0.7],["pop",0.8],["cheer",1.2]]},
+  {"s":"v_loud","t":"Now everybody talks, all day long.","tail":0.6}],
+ [{"s":"v_day","t":"It is so loud.","tail":0.6},
+  {"s":"v_end","t":"Yesterday, she made a new sign.","tail":2.1,"sfx":[["pop",1.0],["crickets",2.4]]}]
+ ]}
