@@ -8,7 +8,7 @@
   {"s":"d_none","t":"And nobody answers.","tail":0.8,"sfx":[["crickets","e-.1"]]},
   {"s":"d_who","t":"I asked her, who is Milo? She said, who?","tail":0.6}],
  [{"s":"d_photo","t":"So I looked at our class photo. There were twenty kids.","tail":0.35,"sfx":[["whoosh",0.1]]},
-  {"s":"d_boy","t":"A boy I do not know had his arm next to mine.","tail":0.5,"sfx":[["heart",0.6]]},
+  {"s":"d_boy","t":"The boy next to me was a boy I do not know.","tail":0.5,"sfx":[["heart",0.6]]},
   {"s":"d_back","t":"On the back it said, best friends forever.","tail":0.7,"sfx":[["sting",0.3]]}],
  [{"s":"d_today","t":"This morning, she called the name again. Milo.","at":-0.5,"tail":0.7},
   {"s":"d_here","t":"And somebody said, here.","at":-0.35,"tail":2.4,"sfx":[["creak","q+.1"],["sting","q+.1"]]}]

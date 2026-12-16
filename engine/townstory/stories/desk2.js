@@ -4,7 +4,7 @@ export default X=>{const L=cast(X),{S,P,K,put,cam,light,say,sm,lp,out,sn,spring,
 L.part('PART 2',{shot:'m_end',txt:'FOLLOW FOR MORE',hold:1.2});
 const p1=L.page('FINALLY.',170),p2=L.page('I AM TOO|GOOD AT|HIDING',140);
 const mine=(x,z,c=0)=>{L.desk.visible=L.chair.visible=true;L.desk.position.set(x,0,z);L.chair.position.set(x,0,z-.75+c)};
-const write=(U,pg)=>{L.cls(.6);L.row.visible=false;pg.visible=true;pg.position.set(0,2.1,0);pg.rotation.set(-.08,0,.02);L.pencil.visible=true;L.pencil.position.set(lp(-.8,.85,(U*.7)%1),1.55+sn(U*22)*.07,.25);L.pencil.rotation.set(.35,0,-.5+sn(U*22)*.08);L.pencil.scale.setScalar(1.5);L.lamp.position.set(0,2.8,2.6);L.lamp.intensity=7;cam(0,2.1,lp(4.6,3.9,sm(U/4)),0,1.95,0)};
+const write=(U,pg)=>{L.cls(.6);L.row.visible=false;pg.visible=true;pg.scale.setScalar(.82);pg.position.set(0,2.1,0);pg.rotation.set(-.08,0,.02);L.pencil.visible=true;L.pencil.position.set(lp(-.8,.85,(U*.7)%1),1.55+sn(U*22)*.07,.25);L.pencil.rotation.set(.35,0,-.5+sn(U*22)*.08);L.pencil.scale.setScalar(1.5);L.lamp.position.set(0,2.8,2.6);L.lamp.intensity=7;cam(0,2.1,lp(4.6,3.9,sm(U/4)),0,1.95,0)};
 const game=()=>{L.onreset;X.town.visible=true};
 return{
 m_rule(q,U,D){L.cls(.55);L.row.visible=false;mine(.55,.2,U>.5?-.12:0);put(K,-.75,-.35,{s:.85,f:'shock',ry:.5,p:'gasp'});say('HERE.',.55,1.85,-.2,.1,1.0,2.2);L.lamp.position.set(.6,2.8,1.0);L.lamp.intensity=10;cam(lp(.4,.05,sm(U/D)),1.95,lp(5.3,4.6,sm(U/D)),0,1.45,-.2)},

@@ -3,7 +3,7 @@ import lib from './lib.js';
 export default X=>{const L=lib(X),{T,S,P,K,defs,box,grp,shape,plane,textTex,put,light,sn,spring}=X,PI=Math.PI,{cyl,sph,rm}=L;
 L.add('milo',{skin:0xd9a27a,shirt:0xffd34d,hood:0xe8b923,pants:0x2f6f5e,hair:0x3a2620,cap:0x7a4bd0,shoe:0xffffff,sf:'fr'});
 const room=L.room=rm(0xc3d9c8,0xc99a62,0xffffff);const bd=L.bd=(t,fs)=>{const g=L.G();box(g,4.6,2.0,.12,0xb9774a,0,3.6,-3.2);plane(g,4.3,1.7,textTex(t,'#2d6a4f','#e9fff2',900,356,fs),0,3.6,-3.12);return g};
-L.b1=bd('GOOD MORNING',104);
+L.b1=bd('GOOD MORNING',84);
 const desk=p=>{const g=p?grp(p):L.G();box(g,1.15,.1,.75,0xd9974f,0,1.0,0);for(const a of[-1,1])for(const b of[-1,1])box(g,.07,1.0,.07,0x9aa4bb,a*.5,.5,b*.3);return g};
 const chair=p=>{const g=p?grp(p):L.G();box(g,.8,.1,.7,0x3487ea,0,.62,0,.03);box(g,.8,.75,.1,0x3487ea,0,1.05,-.33,.03);for(const a of[-1,1])for(const b of[-1,1])box(g,.06,.62,.06,0x9aa4bb,a*.34,.31,b*.28);return g};
 const row=L.row=L.G();[[-2.3,-1.9],[-.85,-1.9],[.85,-1.9],[2.3,-1.9],[-2.3,-.1],[2.3,-.1]].forEach(([x,z])=>{desk(row).position.set(x,0,z);});
