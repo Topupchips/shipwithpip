@@ -6,7 +6,7 @@ Ansh, Dec 15 2026: the town stories (sorry, One Hundred Floors) are doing extrem
 
 ## Hard rules
 1. Post only to platformAccountId `29510734025188123`. One reel per run. Stop if `plan` shows `posted_within_90_min` true or a `hold`.
-2. Original fiction only: no known characters, brands, real people, or copied stories. Fine for all ages: no gore, politics, sex, drugs, self-harm, or dangerous stunts a kid could copy. No em or en dashes.
+2. Original fiction only: no known characters, brands, real people, or copied stories. Fine for all ages: no gore, politics, sex, drugs, self-harm, or dangerous stunts a kid could copy. Nothing that could be mistaken for a real threat or warning if one frame is screenshotted (a school, a place, a date), and no all-black human figures as servants or villains. No em or en dashes.
 3. A Part 1 goes out only when its Part 2 is already in the queue right behind it. Captions never promise something that is not made.
 4. Never retry a failed publish with a new container. If something cannot be fixed, post nothing and run `python3 tools/town.py fail ID "reason"`.
 5. No vidIQ generation tools. Credits only for analytics: check free `vidiq_balance` first, at most 10 a run, skip under 5. No subagents.

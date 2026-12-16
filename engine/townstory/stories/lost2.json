@@ -1,9 +1,9 @@
 {"id":"lost2","series":"lost","part":2,"title":"The lost and found box at my school (part 2)","voice":"af_heart","speed":1.04,"song":true,
- "caption":"Part 2. The note said do not come to school tomorrow. So I went to school. Who wrote the first note?","tags":["scarystories","mystery","animation","part2","shipwithpip"],
+ "caption":"Part 2. The note said do not look in the box tomorrow. So I looked. Who wrote the first note?","tags":["scarystories","mystery","animation","part2","shipwithpip"],
  "score":[["drone","r_note","r_there"],["groove","r_lost","r_end"]],
  "takes":[
- [{"s":"r_note","t":"I found a note from me. It said, do not come to school tomorrow.","tail":0.25},
-  {"s":"r_went","t":"So of course, I went to school.","tail":0.3}],
+ [{"s":"r_note","t":"I found a note from me. It said, do not look in the box tomorrow.","tail":0.25},
+  {"s":"r_went","t":"So of course, I came in early to look.","tail":0.3}],
  [{"s":"r_empty","t":"Nobody was there. No kids. No teachers.","tail":0.35},
   {"s":"r_clock","t":"Every clock had stopped.","tail":0.5,"sfx":[["click",0.2],["click",1.0]]},
   {"s":"r_knock","t":"Then I heard it, from the box.","tail":1.5,"sfx":[["knock",1.9]]}],
@@ -11,7 +11,7 @@
   {"s":"r_class","t":"My whole class was looking down at me.","tail":1.0,"sfx":[["sting",0.1]]},
   {"s":"r_there","t":"My teacher said, there you are!","tail":0.4,"sfx":[["pop",0.2]]},
   {"s":"r_lost","t":"You have been lost since yesterday.","tail":0.8}],
- [{"s":"r_write","t":"So I wrote a note. Do not come to school tomorrow.","tail":0.3},
+ [{"s":"r_write","t":"So I wrote a note. Do not look in the box tomorrow.","tail":0.3},
   {"s":"r_drop","t":"And I put it in the box.","tail":0.6,"sfx":[["whoosh",0.4]]},
-  {"s":"r_end","t":"But I know me. I will come anyway.","at":-0.4,"tail":1.9,"sfx":[["boing","q"]]}]
+  {"s":"r_end","t":"But I know me. I will look anyway.","at":-0.4,"tail":1.9,"sfx":[["boing","q"]]}]
  ]}

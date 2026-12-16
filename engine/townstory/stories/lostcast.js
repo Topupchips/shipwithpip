@@ -12,7 +12,7 @@ L.glowin=new T.PointLight(0xfff0b0,0,6,1.4);bx.add(L.glowin);L.glowin.position.s
 /* things */
 const cap=L.cap=L.G();box(cap,.9,.28,.82,0xff7a1f,0,.14,0,.12);box(cap,.68,.07,.4,0xff7a1f,0,.05,.5,.035);L.sph(cap,.05,0xff7a1f,0,.3,0);
 const gl=L.gl=L.G();for(const s of[-1,1]){const t=new T.Mesh(new T.TorusGeometry(.24,.045,12,28),X.mat(0xd1336b));t.position.x=s*.3;gl.add(t)}box(gl,.16,.05,.05,0xd1336b,0,.05,0,.02);
-const note=L.note=L.G();box(note,1.7,1.5,.02,0xfff9e0,0,0,0,.004);plane(note,1.6,1.4,textTex('DO NOT|COME TO|SCHOOL|TOMORROW','#fff9e0','#2a4fa8',560,490,82),0,0,.015);
+const note=L.note=L.G();box(note,1.7,1.5,.02,0xfff9e0,0,0,0,.004);plane(note,1.6,1.4,textTex('DO NOT|LOOK IN|THE BOX|TOMORROW','#fff9e0','#2a4fa8',560,490,82),0,0,.015);
 const flat=L.slip=L.G();box(flat,.8,.02,.7,0xfff9e0,0,0,0,.004);
 /* look up out of the box */
 const pit=L.pit=L.G();for(const s of[-1,1]){box(pit,.2,4,4.4,0xb57d48,s*2.0,2,0,.02);box(pit,4.2,4,.2,0xa87040,0,2,s*2.0,.02)}plane(pit,30,30,L.glow(0xfff6da),0,14,0).rotation.x=PI/2;
