@@ -31,7 +31,7 @@ def speak(text, sid, speed, style=110):
         if w in '.,?!': ph += w; continue
         lw = w.lower(); q = WEAK.get(lw) or _m['l'].get(lw)
         if lw == 'the' and i + 1 < len(ws) and ws[i + 1][0].lower() in 'aeiou': q = 'ði'
-        if not q and lw.endswith('s') and lw[:-1] in _m['l']:  # plural or is-contraction missing from the dictionary
+        if not q and lw.endswith('s') and lw[:-1].rstrip("'") in _m['l']:  # plural or is-contraction missing from the dictionary
             b = _m['l'][lw[:-1].rstrip("'")]; q = b + ('ᵻz' if b[-1] in 'szʃʒʧʤ' else 's' if b[-1] in 'ptkfθ' else 'z')
         if not q and lw.endswith('ed') and (lw[:-2] in _m['l'] or lw[:-1] in _m['l']):
             b = _m['l'].get(lw[:-2]) or _m['l'][lw[:-1]]; q = b + ('ᵻd' if b[-1] in 'td' else 't' if b[-1] in 'pkfθsʃʧ' else 'd')
@@ -172,13 +172,15 @@ def mix(tl, T, out, song=True, score=None):
     def slideup(t): a = tt(.7); add(fx, np.sin(2 * np.pi * np.cumsum(np.geomspace(330, 1250, len(a)) * (1 + .012 * np.sin(2 * np.pi * 7 * a))) / SR) * np.sin(np.pi * a / .7) ** .5, t, .13)
     def holy(t): a = tt(1.6); [add(fx, sum(np.sin(2 * np.pi * f * h * (1 + .003 * np.sin(2 * np.pi * 5 * a + f)) * a) / h ** 1.6 for h in (1, 2, 3, 4)) * np.sin(np.pi * a / 1.6) ** .7, t, .05, p) for f, p in ((262, -.4), (330, .3), (392, 0), (523, .4))]
     def rumble(t): add(fx, noise(1.3, 40, 260) * np.sin(np.pi * tt(1.3) / 1.3), t, .4)
-    FX = dict(ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step)
+    def pop(t): a = tt(.13); add(fx, np.sin(2 * np.pi * np.cumsum(np.geomspace(300, 1050, len(a))) / SR) * np.sin(np.pi * a / .13) ** .5 * np.exp(-a * 9), t, .42); add(fx, noise(.02, 1500, 7000), t, .12)
+    def crickets(t): [add(fx, np.sin(2 * np.pi * 4300 * tt(.03)) * np.sin(np.pi * tt(.03) / .03), t + i * .38 + j * .05, .09, .3) for i in range(3) for j in range(4)]
+    FX = dict(ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step, pop=pop, quack=quack, squeak=squeak, bump=bump, cheer=lambda t: cheer(t, 1.6), crickets=crickets)
     at = {}; mk = {}; big = {'rule': 1.1, 'teacher1': 1.1, 'mail1': 1.1, 'door': .8, 'duck': .5, 'sorry1': 3.4, 'sorry2': 2, 'sorry3': 1.3, 'sorry4': .8, 'end': .6}
     for l in tl:
         s, t, d = l['s'], l['t0'], l['t1'] - l['t0']; at[s] = t; add(vo, l['_x'], t + l['lead'])
-        if l.get('q') is not None: mk[s] = t + l['q']; slide(mk[s], big.get(s, 1))
+        if l.get('q') is not None and 'at' not in l: mk[s] = t + l['q']; slide(mk[s], big.get(s, 1))
         if l.get('door'): ding(t + .02); whoosh(t, .3, .7)
-        for nm, o in l.get('sfx', ()): FX[nm](t + o)
+        for nm, o in l.get('sfx', ()): FX[nm](t + (o if not isinstance(o, str) else l[o[0]] + float(o[1:] or 0)))
         if s == 'teacher1': [step(t + i * .13) for i in range(4)]; bump(t + .55)
         if s == 'mail2': whoosh(t, 1.1, 1.3)
         if s == 'nobody': [step(t + i * .14, 1, (-1) ** i * .4) for i in range(4)]; bump(t + .6)

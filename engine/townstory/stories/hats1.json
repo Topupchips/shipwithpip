@@ -1,0 +1,20 @@
+{"id":"hats1","series":"hats","part":1,"title":"In this town, every lie grows you a hat (part 1)","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, every lie grows you a hat. So why does the mayor have none? Part 2 is next, follow so you see it.","tags":["storytime","animation","funny","part1","shipwithpip"],
+ "score":[["groove","h_rule","h_dent2"],["groove","h_mom1","h_may1"],["groove","h_may1","h_night1"],["tense","h_night1","h_night3"]],
+ "takes":[
+ [{"s":"h_rule","t":"In this town, every time you lie, you grow a new hat.","at":-0.15,"tail":0.55,"sfx":[["pop","q"]]},
+  {"s":"h_teach1","t":"My teacher said, this test will be fun.","at":0.1,"tail":0.65,"sfx":[["pop","q"]]},
+  {"s":"h_teach2","t":"Now our school has a hole in the roof.","tail":0.4,"sfx":[["thud",0.02]]},
+  {"s":"h_dent1","t":"The dentist said, this will not hurt.","at":0.1,"tail":0.65,"sfx":[["pop","q"]]},
+  {"s":"h_dent2","t":"Now planes have to go around him.","tail":0.5,"sfx":[["whoosh",0.1],["whoosh",1.4]]}],
+ [{"s":"h_mom1","t":"I told my mom I brushed my teeth.","at":0.05,"tail":0.55,"sfx":[["pop","q"]]},
+  {"s":"h_mom2","t":"She said, are you sure? I said, yes.","at":0.1,"tail":0.85,"sfx":[["pop","q"]]}],
+ [{"s":"h_may1","t":"But our mayor has no hats. Not one.","tail":0.25},
+  {"s":"h_may2","t":"He says he has never told a lie.","tail":0.2},
+  {"s":"h_may3","t":"So everybody trusts him.","tail":0.5,"sfx":[["cheer",0.0]]}],
+ [{"s":"h_night1","t":"Then one night, I walked past his house.","tail":0.25},
+  {"s":"h_night2","t":"It had no windows. It had no door.","tail":0.35},
+  {"s":"h_night3","t":"Because it was not a house.","tail":0.3},
+  {"s":"h_hat","t":"It was a hat.","tail":1.2,"sfx":[["thud",0.0],["holy",0.5]]},
+  {"s":"h_behind","t":"And the mayor was right behind me.","tail":1.7,"sfx":[["step",0.4],["step",0.75],["rumble","e+0.1"]]}]
+ ]}

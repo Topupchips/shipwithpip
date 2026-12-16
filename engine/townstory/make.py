@@ -1,6 +1,8 @@
 """Blocky 3D "In this town..." story reels (three.js in headless Chromium, offline Kokoro voice). Original art, no Roblox assets.
 usage: python3 make.py stories/ID.json out.mp4 [--sheet sheet.png | --only-sheet]
-A story = lines; each line names a shot function in town.html. New stories put their sets and shots in stories/ID.js (see tower.js)."""
+A story = lines; each line names a shot function in town.html. New stories put their sets and shots in stories/ID.js (copy hats1.js, uses stories/lib.js).
+Line fields: s shot, t words, tail hold after words, at = beat q seconds after the words end (no sound), pop = same but with the shrink whistle,
+sfx [[name, seconds]] where seconds may be "q" or "q+0.2" (beat) or "e+0.1" (end of words)."""
 import sys, os, json, re, subprocess, threading, http.server, functools, base64, io, hashlib
 import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, HERE]
@@ -34,7 +36,7 @@ def timeline(st):
             if w['p']: ch.append(cur); cur = []
         if cur: ch.append(cur)
         ch = [{'w': q, 't0': q[0]['t0'], 't1': q[-1]['t1']} for q in ch]; ch[0]['t0'] = t; ch[-1]['t1'] = t + lead + vd + .3
-        tl.append({'s': l['s'], 't0': t, 't1': t + d, 'vd': vd, 'lead': lead, 'q': lead + vd + l['pop'] if 'pop' in l else None, 'chunks': ch, '_x': l['x'], **{k: l[k] for k in ('sfx', 'fl', 'door') if k in l}}); t += d
+        tl.append({'s': l['s'], 't0': t, 't1': t + d, 'vd': vd, 'lead': lead, 'q': lead + vd + l.get('pop', l.get('at')) if 'pop' in l or 'at' in l else None, 'e': lead + vd, 'chunks': ch, '_x': l['x'], **{k: l[k] for k in ('sfx', 'fl', 'door', 'at') if k in l}}); t += d
     return tl, t
 
 def page(p, url):

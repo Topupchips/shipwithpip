@@ -1,0 +1,19 @@
+{"id":"hats2","series":"hats","part":2,"title":"In this town, every lie grows you a hat (part 2)","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"Part 2. The mayor said he never told a lie. Then the sky went dark. How many hats would you have by now?","tags":["storytime","animation","funny","part2","shipwithpip"],
+ "score":[["groove","j_rule","j_town"],["groove","j_town","j_think"],["tense","j_sky","j_live"],["groove","j_live","j_end"]],
+ "takes":[
+ [{"s":"j_rule","t":"Every lie grows you a hat. And I just found out, the mayor's house is a hat.","at":-1.5,"tail":0.35,"sfx":[["whoosh",0.1]]}],
+ [{"s":"j_l1","t":"He said, what hat?","at":0.1,"tail":0.7,"sfx":[["pop","q"]]},
+  {"s":"j_l2","t":"He said, that one is not mine.","at":0.1,"tail":0.6,"sfx":[["pop","q"]]},
+  {"s":"j_l3","t":"He said, I have never seen a hat in my life.","at":0.1,"tail":1.35,"sfx":[["pop","q"],["pop","q+.14"],["pop","q+.28"],["pop","q+.42"],["pop","q+.56"],["pop","q+.7"],["pop","q+.84"]]}],
+ [{"s":"j_town","t":"By morning, the whole town was there.","tail":0.2},
+  {"s":"j_ask","t":"So I asked him, how many lies have you told?","tail":0.3},
+  {"s":"j_think","t":"He thought about it.","tail":1.2,"sfx":[["crickets","e+.1"]]},
+  {"s":"j_none","t":"He said, none.","at":0.1,"tail":1.3,"sfx":[["rumble","q+.4"]]}],
+ [{"s":"j_sky","t":"And then the sky went dark.","tail":0.5,"sfx":[["rumble",0.0]]},
+  {"s":"j_big","t":"It was the biggest hat in the world.","tail":1.0,"sfx":[["whoosh",0.4],["thud",1.0],["rumble",1.0]]}],
+ [{"s":"j_live","t":"So now, we all live inside the hat.","tail":0.45},
+  {"s":"j_duck","t":"The new mayor is a duck. A duck cannot lie.","tail":0.45,"sfx":[["quack",0.5],["cheer",0.9]]},
+  {"s":"j_mom","t":"Last night my mom asked me, do you miss the sun?","tail":0.2},
+  {"s":"j_end","t":"And I said, nope.","at":0.1,"tail":1.9,"sfx":[["pop","q"]]}]
+ ]}
