@@ -1,0 +1,15 @@
+{"id":"lost1","series":"lost","part":1,"title":"The lost and found box at my school (part 1)","voice":"af_heart","speed":1.02,"song":true,
+ "caption":"I found my hat in the lost and found. I was still wearing my hat. Would you listen to the note? Part 2 is next.","tags":["scarystories","mystery","animation","part1","shipwithpip"],
+ "score":[["drone","p_hat","p_class"],["drone","p_today","p_note"]],
+ "takes":[
+ [{"s":"p_hat","t":"I found my hat in the lost and found box.","tail":0.35,"sfx":[["pop",0.6]]},
+  {"s":"p_wear","t":"But I was still wearing my hat.","tail":0.7,"sfx":[["sting",0.95]]}],
+ [{"s":"p_pal","t":"Then I found the glasses my friend had on.","tail":0.4},
+  {"s":"p_next","t":"The next day, he lost his glasses.","tail":0.6}],
+ [{"s":"p_knew","t":"That box is full of things we have not lost yet.","tail":0.9,"sfx":[["rumble",0.6],["heart",1.6]]},
+  {"s":"p_class","t":"Every day, it was right.","tail":0.6}],
+ [{"s":"p_today","t":"This morning, I looked in the box again.","tail":0.4,"sfx":[["step",0.3],["step",0.9],["step",1.5]]},
+  {"s":"p_look","t":"There was only one thing in it. A note.","tail":0.6,"sfx":[["creak",0.1]]},
+  {"s":"p_hand","t":"And I know my own writing.","tail":0.5},
+  {"s":"p_note","t":"It said, do not come to school tomorrow.","tail":2.0,"sfx":[["sting",0.2],["heart",2.2]]}]
+ ]}
