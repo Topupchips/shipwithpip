@@ -1,0 +1,19 @@
+{"id":"snow1","title":"Our snowman is one step closer every morning","voice":"af_heart","speed":1.02,"song":true,
+ "caption":"Our snowman is one step closer every morning. Would you open the door?","tags":["scarystories","mystery","animation","snowman","shipwithpip"],
+ "score":[["drone","s_rule","s_dad"],["groove","s_dad","s_window"],["drone","s_window","s_mitten"],["groove","s_lost","s_end"]],
+ "takes":[
+ [{"s":"s_rule","t":"Our snowman is one step closer every morning.","at":-0.2,"tail":0.5,"sfx":[["thud",0.5],["thud",1.3],["thud",2.1]]},
+  {"s":"s_fence","t":"Monday, he was by the fence.","tail":0.3},
+  {"s":"s_arms","t":"Tuesday, he was waving. We never gave him arms.","tail":0.5,"sfx":[["creak",0.5]]}],
+ [{"s":"s_dad","t":"So my dad carried him back.","tail":0.45,"sfx":[["step",0.3],["step",0.8],["step",1.3],["step",1.8]]},
+  {"s":"s_hat","t":"Wednesday, he was wearing my dad's hat.","tail":0.7,"sfx":[["boing","e+.05"]]}],
+ [{"s":"s_window","t":"Thursday, he was at my window.","tail":0.8,"sfx":[["sting",0.9]]},
+  {"s":"s_mom","t":"My mom said, snowmen do not walk.","tail":1.0,"sfx":[["thud",1.2],["thud",1.7],["thud",2.2],["thud",2.7]]}],
+ [{"s":"s_knock","t":"That night, somebody knocked.","tail":1.3,"sfx":[["knock",1.75]]},
+  {"s":"s_open","t":"I opened the door.","tail":1.2,"sfx":[["creak",0.2],["sting",1.0]]}],
+ [{"s":"s_mitten","t":"He was holding my red mitten.","tail":0.6},
+  {"s":"s_lost","t":"I lost it the day I built him.","tail":0.5},
+  {"s":"s_walk","t":"He walked all week to bring it back.","tail":0.9,"sfx":[["holy",1.3]]}],
+ [{"s":"s_freezer","t":"Now he lives in our freezer.","tail":0.6,"sfx":[["pop",0.15]]},
+  {"s":"s_end","t":"This morning, nine more were outside. I lose a lot of things.","tail":1.6,"sfx":[["thud",0.9],["thud",1.2],["squeak","e+.3"]]}]
+ ]}
