@@ -1,0 +1,21 @@
+{"id":"yawn1","title":"In this town, every yawn makes you float","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, every time you yawn, you float. Did you yawn while watching this?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","y_rule","y_movie"],["groove","y_guard1","y_guard2"],["tense","y_walk","y_point"],["groove","y_give","y_end"]],
+ "takes":[
+ [{"s":"y_rule","t":"In this town, every time you yawn, you float.","at":-0.1,"tail":0.9,"sfx":[["slideup","q"]]},
+  {"s":"y_teach1","t":"My teacher yawned in math class.","at":-0.2,"tail":0.65,"sfx":[["slideup","q"],["thud","q+0.6"]]},
+  {"s":"y_teach2","t":"Now we have to learn it upside down.","tail":0.5},
+  {"s":"y_mail1","t":"The mailman yawned three times.","at":-0.75,"tail":0.5,"sfx":[["pop","q"],["pop","q+0.4"],["pop","q+0.8"]]},
+  {"s":"y_mail2","t":"Now only the ducks get mail.","tail":0.6,"sfx":[["quack","e+0.05"]]},
+  {"s":"y_movie","t":"And yawns spread, so every movie ends early.","at":-1.5,"tail":0.9,"sfx":[["pop","q"],["pop","q+0.35"],["pop","q+0.7"],["pop","q+1.05"],["pop","q+1.4"]]}],
+ [{"s":"y_guard1","t":"But the night guard never floats.","tail":0.3},
+  {"s":"y_guard2","t":"He has not yawned in thirty years.","tail":0.5}],
+ [{"s":"y_walk","t":"So one night, I went to ask him why.","tail":0.3,"sfx":[["step",0.3],["step",0.75],["step",1.2],["step",1.65]]},
+  {"s":"y_point","t":"He just pointed up.","tail":0.5},
+  {"s":"y_sky","t":"The whole town was asleep in the sky.","tail":1.1,"sfx":[["holy",0.1]]},
+  {"s":"y_hold","t":"Somebody has to hold the strings.","tail":0.5}],
+ [{"s":"y_tired","t":"Then I saw how tired he was.","tail":0.5},
+  {"s":"y_give","t":"So I took the strings, and he finally yawned.","at":-0.3,"tail":1.0,"sfx":[["slideup","q"]]},
+  {"s":"y_turn","t":"It is my turn now.","tail":0.3},
+  {"s":"y_end","t":"And I am not tired at all.","at":0.25,"tail":2.3,"sfx":[["slideup","q"],["boing","q+0.9"]]}]
+ ]}
