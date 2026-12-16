@@ -1,0 +1,16 @@
+{"id":"words1","series":"words","part":1,"title":"In this town, you get one hundred words a day (part 1)","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"You get 100 words a day. She has not used one in ten years. What would you say first? Part 2 is next.","tags":["storytime","animation","funny","part1","shipwithpip"],
+ "score":[["groove","w_rule","w_girl"],["groove","w_why","w_law"],["tense","w_law","w_quiet"]],
+ "takes":[
+ [{"s":"w_rule","t":"In this town, you only get one hundred words a day.","tail":0.2},
+  {"s":"w_out","t":"When they are gone, they are gone.","tail":0.45,"sfx":[["boing",0.75]]},
+  {"s":"w_teach","t":"My teacher runs out by lunch. So after lunch, math is just pointing.","tail":0.35}],
+ [{"s":"w_rich","t":"Rich people buy more. Our mayor has one million words.","tail":0.25,"sfx":[["ding",0.4]]},
+  {"s":"w_soup","t":"He uses most of them to talk about soup.","tail":0.4}],
+ [{"s":"w_girl","t":"But the girl next door never talks. Not one word, in ten years.","tail":0.35},
+  {"s":"w_why","t":"I asked her why. She held up a sign.","tail":1.0,"sfx":[["pop",1.45]]},
+  {"s":"w_math","t":"She has three hundred and sixty five thousand words.","tail":0.7,"sfx":[["rumble",0.6]]}],
+ [{"s":"w_law","t":"Then one day, the mayor took all our words.","tail":0.7,"sfx":[["thud",1.6]]},
+  {"s":"w_quiet","t":"Nobody could say a thing.","tail":0.7,"sfx":[["crickets","e-.1"]]},
+  {"s":"w_open","t":"And then, she opened her mouth.","tail":1.7,"sfx":[["step",0.3],["step",0.6],["step",0.9],["holy",1.4]]}]
+ ]}
