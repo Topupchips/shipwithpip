@@ -42,9 +42,12 @@ def check(i):
 
 def taken(d, i):
     t = d.get('claims', {}).get(i); return bool(t) and (now() - datetime.datetime.fromisoformat(t)).total_seconds() < 5400
+def waits(i, rest):  # a part 2 waits until its part 1 is posted
+    s = story(i); return s.get('part', 1) > 1 and any(story(j).get('series') == s['series'] and story(j)['part'] < s['part'] for j in rest if j != i)
 def claim(i):
     sh(f'cd {ROOT} && git pull -q --rebase'); d = q()
-    if i not in d['queue'][d['index']:] or taken(d, i): sys.exit('TAKEN: run plan again and use its next')
+    rest = d['queue'][d['index']:]
+    if i not in rest or taken(d, i) or waits(i, rest): sys.exit('TAKEN: run plan again and use its next')
     d['claims'] = {k: v for k, v in d.get('claims', {}).items() if taken(d, k)}; d['claims'][i] = now().isoformat(); save(d)
     print('claimed ' + i if commit(f'claim {i}') else 'TAKEN: stop this run')
 def claimidea(t):
@@ -53,12 +56,12 @@ def claimidea(t):
     d['ideas'] = n; save(d); print('idea is yours' if commit('take an idea') else 'TAKEN: pick another idea')
 
 def plan():
-    d = q(); up = [i for i in d['queue'][d['index']:] if not taken(d, i)]; L = logs(); posted = [l for l in L if str(l.get('status', '')).startswith('posted')]
+    d = q(); rest = d['queue'][d['index']:]; up = [i for i in rest if not taken(d, i) and not waits(i, rest)]; L = logs(); posted = [l for l in L if str(l.get('status', '')).startswith('posted')]
     last = posted[-1]; age = (now() - datetime.datetime.fromisoformat(last['time'].rstrip('Z'))).total_seconds() / 60
     hold = None; h = f'{ROOT}/state/hold.json'
     if os.path.exists(h):
         w = json.load(open(h)); hold = w['why'] if w['from'] <= now().isoformat() + 'Z' < w['until'] else None
-    print(json.dumps({'next': up[0] if up else None, 'queue': up, 'left_in_queue': len(up), 'made_titles': [story(f[:-5])['title'] for f in sorted(os.listdir(f'{ENG}/stories')) if f.endswith('.json')],
+    print(json.dumps({'next': up[0] if up else None, 'queue': rest, 'left_in_queue': len(rest), 'made_titles': [story(f[:-5])['title'] for f in sorted(os.listdir(f'{ENG}/stories')) if f.endswith('.json')],
         'open_series': d.get('ideas', []), 'last_posted': last, 'posted_within_40_min': age < 40, 'posted_last_24h': sum((now() - datetime.datetime.fromisoformat(l['time'].rstrip('Z'))).total_seconds() < 86400 for l in posted if 'time' in l), 'hold': hold}, indent=1))
 
 def make(i, flag):
