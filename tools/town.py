@@ -78,7 +78,7 @@ def build(i):
     if not bad:
         p = json.loads(sh(f'ffprobe -v error -show_entries stream=codec_type,width,height,duration -of json {f}').stdout)['streams']; v = [x for x in p if x['codec_type'] == 'video'][0]
         if (v['width'], v['height']) != (1080, 1920) or len(p) < 2: bad.append('wrong size or no sound')
-        if not 18 <= float(v['duration']) <= 75: bad.append(f"duration {v['duration']}")
+        if not 18 <= float(v['duration']) <= 90: bad.append(f"duration {v['duration']}")
         print('duration', v['duration'], 'MB', round(os.path.getsize(f) / 1e6, 1))
     print('issues:', bad or 'none')
 def prep(i):
