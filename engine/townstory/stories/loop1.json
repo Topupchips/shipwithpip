@@ -1,0 +1,23 @@
+{"id":"loop1","title":"Every morning there is a note under my door, in my own handwriting","voice":"af_heart","speed":1.0,"song":true,
+ "caption":"Every morning there is a note under my door, in my own handwriting. So who wrote the first one?","tags":["mystery","timeloop","storytime","animation","shipwithpip"],
+ "score":[["drone","n_note","n_there"],["drone","n_open","n_end"]],
+ "takes":[
+ [{"s":"n_note","t":"Every morning, there is a note under my door.","tail":0.4,"sfx":[["whoosh",0.1]]},
+  {"s":"n_hand","t":"It is in my handwriting. I never wrote it.","tail":0.5},
+  {"s":"n_umb","t":"Monday said, take an umbrella.","tail":0.4},
+  {"s":"n_rain","t":"One minute later, only I was dry.","tail":0.6,"sfx":[["splash",0.1]]},
+  {"s":"n_stop","t":"Tuesday said, stop right here.","tail":1.2,"sfx":[["thud","e+0.2"],["splash","e+0.25"]]}],
+ [{"s":"n_blue","t":"Wednesday said, never open the blue door.","tail":0.5},
+  {"s":"n_none","t":"We do not have a blue door.","tail":0.7},
+  {"s":"n_there","t":"That night, we did.","tail":0.9,"sfx":[["sting",0.1]]}],
+ [{"s":"n_open","t":"So I opened it.","tail":0.6,"sfx":[["creak",0.2]]},
+  {"s":"n_room","t":"Inside was a desk, a pen, and another door.","tail":0.5},
+  {"s":"n_feet","t":"Under that door, I saw feet. They were mine.","tail":0.7,"sfx":[["heart",1.2]]},
+  {"s":"n_mon","t":"On the other side, it was still Monday.","tail":0.7,"sfx":[["rumble",0.2]]}],
+ [{"s":"n_write","t":"So I wrote, take an umbrella.","tail":0.6,"sfx":[["whoosh","e+0.1"]]},
+  {"s":"n_page","t":"Then I had one page left.","tail":0.5},
+  {"s":"n_if","t":"If I warn him about the blue door, he will open it.","tail":0.4},
+  {"s":"n_not","t":"If I do not, nobody ever writes the notes.","tail":0.8,"sfx":[["heart",0.4]]}],
+ [{"s":"n_did","t":"I wrote it.","tail":0.7},
+  {"s":"n_end","t":"And behind me, a note slid under the door.","tail":3.4,"sfx":[["whoosh","e-0.4"],["sting","e+0.5"],["rumble","e+1.0"]]}]
+ ]}

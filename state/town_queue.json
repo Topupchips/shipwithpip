@@ -22,7 +22,8 @@
   "yawn1",
   "laugh1",
   "snow1",
-  "lend1"
+  "lend1",
+  "loop1"
  ],
  "index": 22,
  "ideas": [
@@ -51,7 +52,12 @@
   "Two parts: The tooth fairy left a bill (Part 2: I went to her office to complain)",
   "In this town, your thoughts show up on your shirt",
   "SPOOKY: Our teacher has been the same age in every class photo since the school was built (and she is so tired of math)",
-  "In this town, it rains whatever you forgot"
+  "In this town, it rains whatever you forgot",
+  "MIND BENDER: I found a model of our town in the attic, with a tiny me looking into a tiny attic (then the roof above me opened)",
+  "MIND BENDER: This story happens backwards: first he says goodbye, last he meets her, and only then we see why he left",
+  "MIND BENDER: Everybody in town forgets one day a year, the same day, and I filmed it (the video shows us agreeing to forget)",
+  "MIND BENDER two parts: There are two of me and we take turns being awake (Part 2: neither of us is the first one)",
+  "MIND BENDER: One minute in the cellar is one year upstairs, and I only went down to get the cake for her birthday"
  ],
  "claims": {
   "yawn1": "2026-12-17T00:09:26.869780",
