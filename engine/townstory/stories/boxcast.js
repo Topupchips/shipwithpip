@@ -17,7 +17,7 @@ const rm=L.my=L.rm(0xbcd3f2,0xc08d5c,0xffffff);box(rm,1.5,.5,3,0xffffff,3.1,.45,
 const tb=L.tb=L.G();box(tb,2.6,.14,1.5,0xb9774a,0,.83,0);for(const s of[-1,1])box(tb,.16,.8,1.3,0x9a6a44,s*1.1,.4,0);
 const sh=L.shelf=L.G();box(sh,3,.14,1.1,0x9a6a44,0,3.5,-2.75);for(const s of[-1,1])box(sh,.14,.5,.8,0x7a4a2c,s*1.2,3.2,-2.85);
 L.room=(k=.85)=>{L.indoor();rm.visible=true;L.dim(k);S.environmentIntensity=.42*k;L.wm.color.setHex(k<.5?0x0c1030:0x9fdcff);if(k<.5){L.lamp.position.set(0,2.6,2.4);L.lamp.intensity=8}};
-L.table=(n,x=0,z=0,o)=>{tb.visible=true;tb.position.set(x,0,z);L.bx(n,x,.9,z,o)};
+L.table=(n,x=0,z=0,o)=>{tb.visible=true;tb.position.set(x,0,z);L.bx(n,x,.9,z,{s:.7,...o})};
 /* the sky: a line of light, the far wall of the big box, the giant behind it */
 const gl=c=>new T.MeshBasicMaterial({color:c,fog:false});const line=L.line=L.G();plane(line,400,1,gl(0xffffff),0,0,0);
 const bk=L.bk=L.G();plane(bk,500,260,gl(0xffe7b0),0,60,-120);
@@ -26,7 +26,7 @@ const fing=L.fing=L.G();for(const s of[-1,1])for(let i=0;i<4;i++)box(fing,2.5,7,
 const stars=[];const st=L.stars=L.G(),sg=new T.SphereGeometry(1,10,8),sM=gl(0xfff6cf);for(let i=0;i<110;i++){const m=new T.Mesh(sg,sM);m.position.set(i?sn(i*12.9898)*46:3,i?20+((i*37.7)%52):30,-70);m.userData.r=i?.22+(i%5)*.07:.62;st.add(m);stars.push(m)}
 L.star=(n,tw=1)=>{st.visible=true;stars.forEach((m,i)=>{m.visible=i<n;m.scale.setScalar(m.userData.r*(1+.25*sn(X.GT*4+i*2)*tw))})};
 L.out=(open=0)=>{clouds.visible=open<=0;if(open>0){S.fog.near=160;S.fog.far=420}};
-L.giant=(p,up,o={})=>{bk.visible=wall.visible=true;put(p,0,-82,{s:21,y:lp(-52,-12,up),settle:0,nod:.22,...o})};
+L.giant=(p,up,o={})=>{bk.visible=wall.visible=true;put(p,0,-92,{s:23,y:lp(-56,-13,up),settle:0,nod:.22,...o})};
 const pc=L.pencil=L.G();L.cyl(pc,.07,.07,1.2,0xffc629,0,.75,0);shape(pc,new T.ConeGeometry(.07,.16,14),0x25222f,0,.08,0).rotation.x=PI;L.cyl(pc,.072,.072,.12,0xff7fb5,0,1.4,0);
 const bl=L.blanket=L.G();box(bl,1.9,1.25,1.6,0x3487ea,0,.62,0,.12);for(let i=-1;i<2;i++)box(bl,.2,1.27,1.62,0xffffff,i*.55,.62,0,.1);
 const ring=[['a',-1.25,-.6],['d',1.3,-.8],['c',-2.1,-2.2],['b',2.1,-2.4],['e',-.6,-2.8],['x1',.8,-3.2]];
