@@ -1,0 +1,17 @@
+{"id":"lend1","title":"In this town, everything you lend comes back bigger","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, everything you lend comes back bigger. What would you lend out first?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","b_rule","b_egg2"],["groove","b_never","b_ask"],["tense","b_hill","b_bad"],["groove","b_bro","b_bro"]],
+ "takes":[
+ [{"s":"b_rule","t":"In this town, everything you lend comes back bigger.","tail":0.4,"sfx":[["thud",0.35]]},
+  {"s":"b_chair1","t":"My teacher lent somebody her chair.","tail":0.3,"sfx":[["pop",0.2]]},
+  {"s":"b_chair2","t":"Now we can not hear the homework.","tail":0.7,"sfx":[["thud",0.02]]},
+  {"s":"b_egg1","t":"The baker lent his neighbor one egg.","tail":0.3,"sfx":[["pop",0.2]]},
+  {"s":"b_egg2","t":"We do not talk about the chicken.","tail":0.9,"sfx":[["step",0.4],["step",0.9],["bigcluck","e+0.1"]]}],
+ [{"s":"b_never","t":"But the old lady next door never lends anything.","tail":0.4,"sfx":[["bump","e-0.2"]]},
+  {"s":"b_ask","t":"She said, I lent out my cat once.","tail":0.45}],
+ [{"s":"b_hill","t":"Then she pointed at the hill.","tail":0.5},
+  {"s":"b_eyes","t":"And the hill opened its eyes.","tail":1.1,"sfx":[["rumble",0.3],["holy","e+0.0"]]}],
+ [{"s":"b_bad","t":"That is when I remembered something.","tail":0.5,"sfx":[["heart",0.2]]},
+  {"s":"b_bro","t":"Yesterday, I lent my aunt my baby brother.","tail":0.5,"sfx":[["squeak",1.0]]},
+  {"s":"b_end","t":"He comes home today.","tail":2.6,"sfx":[["thud",0.3],["thud",1.0],["thud",1.7],["boing","e+0.75"]]}]
+ ]}
