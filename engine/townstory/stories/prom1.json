@@ -1,0 +1,19 @@
+{"id":"prom1","title":"In this town, every promise is a rock you have to carry","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, every promise is a rock you have to carry. What is the heaviest one you made?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","p_rule","p_dad2"],["groove","p_may1","p_may2"],["groove","p_gran1","p_trick"],["groove","p_me","p_dark"]],
+ "takes":[
+ [{"s":"p_rule","t":"In this town, every promise is a rock you have to carry.","at":-0.5,"tail":0.5,"sfx":[["thud","q"]]},
+  {"s":"p_teach1","t":"My teacher promised us a pizza party.","at":-0.1,"tail":0.5,"sfx":[["thud","q"]]},
+  {"s":"p_teach2","t":"It gets bigger every year she forgets.","tail":0.6,"sfx":[["rumble",0.3]]},
+  {"s":"p_dad1","t":"My dad said, I will fix the door tomorrow.","at":-0.1,"tail":0.5,"sfx":[["thud","q"]]},
+  {"s":"p_dad2","t":"He says that every day.","tail":0.9,"sfx":[["whoosh",0.1],["quack","e+0.1"]]}],
+ [{"s":"p_may1","t":"Our mayor promised everybody a swimming pool.","tail":0.4,"sfx":[["cheer",0.6]]},
+  {"s":"p_may2","t":"Now we call him Mount Mayor.","tail":0.9,"sfx":[["thud",0.02]]}],
+ [{"s":"p_gran1","t":"But my grandpa only has one tiny pebble.","tail":0.4},
+  {"s":"p_gran2","t":"He promised to dance with my grandma every Sunday.","tail":0.4},
+  {"s":"p_gran3","t":"And every time he does it, the rock gets smaller.","tail":0.6,"sfx":[["pop",0.6],["pop",1.4],["pop",2.2]]},
+  {"s":"p_trick","t":"So that is the trick. You just have to do it.","tail":0.4,"sfx":[["ding","e-0.3"]]}],
+ [{"s":"p_me","t":"So I promised my mom I would clean my room.","tail":0.35},
+  {"s":"p_dark","t":"Then it got very dark.","tail":0.9,"sfx":[["slideup",0.7]]},
+  {"s":"p_end","t":"Mom said, start with the socks.","tail":1.9,"sfx":[["thud",0.02],["squeak","e+0.2"]]}]
+ ]}
