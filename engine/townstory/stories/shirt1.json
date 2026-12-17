@@ -1,0 +1,18 @@
+{"id":"shirt1","title":"In this town, your thoughts show up on your shirt","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, your thoughts show up on your shirt. What does yours say right now?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","t_rule","t_bake"],["groove","t_coat","t_hot"],["tense","t_hot","t_read"],["groove","t_all","t_me"]],
+ "takes":[
+ [{"s":"t_rule","t":"In this town, your thoughts show up on your shirt.","at":-0.6,"tail":0.6,"sfx":[["pop","q"]]},
+  {"s":"t_teach","t":"My teacher said, that is a great question.","at":0.05,"tail":0.95,"sfx":[["pop","q"]]},
+  {"s":"t_aunt","t":"My aunt said, I love this gift.","at":0.05,"tail":0.95,"sfx":[["pop","q"]]},
+  {"s":"t_bake","t":"The baker said, this bread is fresh.","at":0.05,"tail":1.0,"sfx":[["pop","q"],["crickets","q+0.1"]]}],
+ [{"s":"t_coat","t":"But our mayor always wears a big coat.","tail":0.3},
+  {"s":"t_guess","t":"So nobody knows what he is thinking.","tail":0.4},
+  {"s":"t_hot","t":"Then came the hottest day of the year.","tail":0.4},
+  {"s":"t_off","t":"And he had to take it off.","tail":0.6,"sfx":[["whoosh","e-0.2"]]}],
+ [{"s":"t_read","t":"His shirt said, does anybody like me?","tail":0.9},
+  {"s":"t_quiet","t":"Nobody said a word.","tail":0.6},
+  {"s":"t_all","t":"They did not have to.","at":-0.3,"tail":1.5,"sfx":[["pop","q"],["pop","q+0.2"],["pop","q+0.4"],["pop","q+0.6"],["ding","q+0.8"]]}],
+ [{"s":"t_me","t":"Then everybody looked at my shirt.","tail":0.5},
+  {"s":"t_end","t":"I was thinking about something else.","at":0.2,"tail":2.4,"sfx":[["pop","q"],["wah","q+0.6"]]}]
+ ]}

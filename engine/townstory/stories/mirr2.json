@@ -1,0 +1,17 @@
+{"id":"mirr2","series":"mirr","part":2,"title":"My reflection blinked first (part 2)","voice":"af_heart","speed":1.02,"song":true,
+ "caption":"Part 2. He took my place, but he wore his heart on the wrong side. Who else does? Look again.","tags":["scarystories","mystery","animation","part2","shipwithpip"],
+ "score":[["drone","s_in","s_stop"],["tense","s_stop","s_home"],["groove","s_home","s_how"],["drone","s_how","s_end"]],
+ "takes":[
+ [{"s":"s_in","t":"My reflection took my place. Now I live in the mirror.","tail":0.4,"sfx":[["knock",1.5]]},
+  {"s":"s_words","t":"In here, every word is backwards.","tail":0.5},
+  {"s":"s_copy","t":"And when he moves, I have to move.","tail":0.8,"sfx":[["boing",0.7],["boing",1.5]]}],
+ [{"s":"s_cake","t":"He ate my pancakes. I ate nothing.","tail":0.5},
+  {"s":"s_hug","t":"He hugged my mom. I hugged the air.","tail":0.8}],
+ [{"s":"s_stop","t":"But my mom stopped. She looked at him for a long time.","tail":0.4,"sfx":[["heart",0.6]]},
+  {"s":"s_pin","t":"She said, your heart is on the wrong side.","tail":0.8,"sfx":[["sting","e"]]}],
+ [{"s":"s_pull","t":"Then she put her hand right through the glass.","tail":0.6,"sfx":[["holy",1.3]]},
+  {"s":"s_home","t":"And she pulled me home.","tail":0.7,"sfx":[["whoosh",0.1]]}],
+ [{"s":"s_how","t":"I asked her, how did you know how to do that?","tail":0.4},
+  {"s":"s_mom","t":"She just smiled, and fixed her own heart.","tail":0.7},
+  {"s":"s_end","t":"In our old family photo, it is on the other side.","tail":2.8,"sfx":[["creak",0.2],["sting","e+0.0"],["heart","e+0.6"]]}]
+ ]}
