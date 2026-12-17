@@ -1,0 +1,19 @@
+{"id":"years1","title":"In this town, you can borrow years from your grandpa","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, you can borrow years from your grandpa. How many would you ask for?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","y_rule","y_sit"],["groove","y_never","y_note"],["tense","y_note","y_wall"],["groove","y_hand","y_end"]],
+ "takes":[
+ [{"s":"y_rule","t":"In this town, you can borrow years from your grandpa.","at":-1.2,"tail":0.5,"sfx":[["pop","q"],["ding","q+0.12"]]},
+  {"s":"y_coast","t":"My friend borrowed ten, to ride the big roller coaster.","tail":0.3,"sfx":[["whoosh",0.2],["whoosh",1.5]]},
+  {"s":"y_job","t":"Now he has to go to work.","tail":0.9,"sfx":[["thud",0.05],["crickets","e+0.1"]]}],
+ [{"s":"y_girl","t":"My neighbor borrowed sixty, to skip school.","at":-0.5,"tail":0.8,"sfx":[["pop","q"],["ding","q+0.12"]]},
+  {"s":"y_sit","t":"Now she babysits her grandpa.","tail":0.9,"sfx":[["boing",0.3],["boing",1.1],["boing",1.9]]}],
+ [{"s":"y_never","t":"But my grandpa never lends me any.","tail":0.6,"sfx":[["bump","e+0.0"]]}],
+ [{"s":"y_note","t":"One night, I found his little notebook.","tail":0.4,"sfx":[["creak",0.1]]},
+  {"s":"y_page","t":"It said, borrowed one year. Eleven times.","tail":0.5,"sfx":[["heart",0.5]]},
+  {"s":"y_from","t":"He was borrowing them from me.","tail":0.7,"sfx":[["thud","e-0.15"]]}],
+ [{"s":"y_wall","t":"That is why I have been nine for eleven years.","tail":0.9,"sfx":[["click",0.15],["click",0.75],["click",1.35]]}],
+ [{"s":"y_why","t":"I asked him why.","tail":0.4},
+  {"s":"y_hand","t":"He said, big kids stop holding hands.","tail":0.9,"sfx":[["holy","e+0.0"]]}],
+ [{"s":"y_keep","t":"So I let him keep them.","tail":0.6},
+  {"s":"y_end","t":"But now he does my homework.","at":0.9,"tail":2.4,"sfx":[["thud",0.2],["pop","q"],["ding","q+0.1"],["wah","q+0.6"]]}]
+ ]}
