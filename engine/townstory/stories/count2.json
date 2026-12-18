@@ -1,0 +1,284 @@
+{
+ "id": "count2",
+ "series": "count",
+ "part": 2,
+ "title": "In this town, nobody is allowed to count past ninety nine (part 2)",
+ "voice": "af_heart",
+ "speed": 1.06,
+ "song": true,
+ "caption": "Part 2. She hid for ninety six years. Who did you always play hide and seek with? Send this to them.",
+ "tags": [
+  "storytime",
+  "wholesome",
+  "animation",
+  "part2",
+  "shipwithpip"
+ ],
+ "score": [
+  [
+   "tense",
+   "d_recap",
+   "d_up"
+  ],
+  [
+   "groove",
+   "d_hid",
+   "d_under"
+  ],
+  [
+   "tense",
+   "d_me",
+   "d_tea"
+  ],
+  [
+   "groove",
+   "d_nine",
+   "d_wait"
+  ],
+  [
+   "groove",
+   "d_six",
+   "d_end"
+  ]
+ ],
+ "takes": [
+  [
+   {
+    "s": "d_recap",
+    "t": "Nobody in my town can count past ninety nine. I said one hundred.",
+    "tail": 0.5,
+    "sfx": [
+     [
+      "rumble",
+      1.6
+     ]
+    ]
+   },
+   {
+    "s": "d_up",
+    "t": "Then the hill stood up, and said, ready or not.",
+    "tail": 0.8,
+    "sfx": [
+     [
+      "creak",
+      0.2
+     ],
+     [
+      "thud",
+      1.1
+     ],
+     [
+      "rumble",
+      "e+0.0"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "d_hid",
+    "t": "So the whole town hid.",
+    "tail": 0.8,
+    "sfx": [
+     [
+      "whoosh",
+      0.2
+     ],
+     [
+      "whoosh",
+      0.5
+     ]
+    ]
+   },
+   {
+    "s": "d_duck",
+    "t": "The mayor hid behind the duck.",
+    "tail": 1.0,
+    "sfx": [
+     [
+      "quack",
+      "e+0.1"
+     ]
+    ]
+   },
+   {
+    "s": "d_under",
+    "t": "The giant looked under the school.",
+    "tail": 0.9,
+    "sfx": [
+     [
+      "creak",
+      0.5
+     ],
+     [
+      "bump",
+      "e+0.1"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "d_me",
+    "t": "Then he looked at me, and shook his head.",
+    "tail": 0.8,
+    "sfx": [
+     [
+      "step",
+      0.1
+     ],
+     [
+      "thud",
+      0.5
+     ],
+     [
+      "boing",
+      "e+0.0"
+     ]
+    ]
+   },
+   {
+    "s": "d_tea",
+    "t": "And my great grandma put down her tea.",
+    "tail": 0.9,
+    "sfx": [
+     [
+      "click",
+      "e-0.2"
+     ],
+     [
+      "heart",
+      "e+0.1"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "d_nine",
+    "t": "When she was nine, they played hide and seek.",
+    "tail": 0.4,
+    "sfx": [
+     [
+      "pop",
+      0.3
+     ]
+    ]
+   },
+   {
+    "s": "d_knew",
+    "t": "But he only knew numbers up to ninety nine.",
+    "tail": 1.0,
+    "sfx": [
+     [
+      "crickets",
+      "e-0.1"
+     ]
+    ]
+   },
+   {
+    "s": "d_wait",
+    "t": "So he kept his eyes closed, and waited for somebody to help.",
+    "tail": 0.6
+   }
+  ],
+  [
+   {
+    "s": "d_ban",
+    "t": "The town got scared, and made sure nobody did.",
+    "tail": 0.6,
+    "sfx": [
+     [
+      "thud",
+      "e-0.4"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "d_found",
+    "t": "He said, I found you.",
+    "tail": 0.9,
+    "sfx": [
+     [
+      "step",
+      0.1
+     ],
+     [
+      "ding",
+      "e+0.1"
+     ]
+    ]
+   },
+   {
+    "s": "d_long",
+    "t": "She said, what took you so long?",
+    "tail": 0.9,
+    "sfx": [
+     [
+      "cheer",
+      "e+0.1"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "d_six",
+    "t": "That day, she had six birthdays.",
+    "tail": 0.8,
+    "sfx": [
+     [
+      "pop",
+      0.4
+     ],
+     [
+      "pop",
+      0.6
+     ],
+     [
+      "pop",
+      0.8
+     ],
+     [
+      "pop",
+      1.0
+     ],
+     [
+      "pop",
+      1.2
+     ],
+     [
+      "pop",
+      1.4
+     ],
+     [
+      "cheer",
+      "e+0.0"
+     ]
+    ]
+   },
+   {
+    "s": "d_turn",
+    "t": "Now it is his turn to hide.",
+    "tail": 0.4
+   },
+   {
+    "s": "d_end",
+    "t": "He is very bad at it. Nobody tells him.",
+    "tail": 2.0,
+    "sfx": [
+     [
+      "crickets",
+      1.3
+     ],
+     [
+      "quack",
+      "e+0.7"
+     ]
+    ]
+   }
+  ]
+ ]
+}

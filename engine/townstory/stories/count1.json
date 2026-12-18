@@ -1,0 +1,210 @@
+{
+ "id": "count1",
+ "series": "count",
+ "part": 1,
+ "title": "In this town, nobody is allowed to count past ninety nine (part 1)",
+ "voice": "af_heart",
+ "speed": 1.06,
+ "song": true,
+ "caption": "In this town, nobody is allowed to count past ninety nine. Did you see what grandma keeps looking at? Part 2 is next.",
+ "tags": [
+  "storytime",
+  "mystery",
+  "animation",
+  "part1",
+  "shipwithpip"
+ ],
+ "score": [
+  [
+   "groove",
+   "c_rule",
+   "c_gran2"
+  ],
+  [
+   "tense",
+   "c_hill",
+   "c_after"
+  ],
+  [
+   "groove",
+   "c_bed",
+   "c_nums"
+  ],
+  [
+   "tense",
+   "c_said",
+   "c_eyes"
+  ]
+ ],
+ "takes": [
+  [
+   {
+    "s": "c_rule",
+    "t": "In this town, nobody is allowed to count past ninety nine.",
+    "tail": 0.5,
+    "sfx": [
+     [
+      "thud",
+      0.1
+     ]
+    ]
+   },
+   {
+    "s": "c_coin",
+    "t": "If you get one more coin, you give it to a duck.",
+    "tail": 0.5,
+    "sfx": [
+     [
+      "ding",
+      "e-0.5"
+     ],
+     [
+      "quack",
+      "e+0.1"
+     ]
+    ]
+   },
+   {
+    "s": "c_duck",
+    "t": "The duck is doing very well.",
+    "tail": 1.0,
+    "sfx": [
+     [
+      "holy",
+      0.1
+     ],
+     [
+      "quack",
+      "e+0.2"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "c_gran",
+    "t": "My great grandma is ninety nine.",
+    "tail": 0.4,
+    "sfx": [
+     [
+      "pop",
+      0.2
+     ]
+    ]
+   },
+   {
+    "s": "c_gran2",
+    "t": "She has been ninety nine for six years.",
+    "tail": 0.9,
+    "sfx": [
+     [
+      "crickets",
+      "e+0.0"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "c_hill",
+    "t": "Every night, she looks at the hill, and giggles.",
+    "tail": 0.6
+   },
+   {
+    "s": "c_ask",
+    "t": "I said, what comes after ninety nine?",
+    "tail": 0.3
+   },
+   {
+    "s": "c_after",
+    "t": "She said, he does.",
+    "tail": 1.2,
+    "sfx": [
+     [
+      "sting",
+      "e+0.0"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "c_bed",
+    "t": "That night, I could not sleep. So I counted sheep.",
+    "tail": 0.4,
+    "sfx": [
+     [
+      "boing",
+      "e-0.5"
+     ]
+    ]
+   },
+   {
+    "s": "c_nums",
+    "t": "Ninety seven. Ninety eight. Ninety nine.",
+    "tail": 0.5,
+    "sfx": [
+     [
+      "boing",
+      0.2
+     ],
+     [
+      "boing",
+      1.2
+     ],
+     [
+      "boing",
+      2.2
+     ]
+    ]
+   },
+   {
+    "s": "c_more",
+    "t": "Then one more sheep jumped.",
+    "tail": 0.9,
+    "sfx": [
+     [
+      "boing",
+      "e-0.2"
+     ],
+     [
+      "thud",
+      "e+0.3"
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "s": "c_said",
+    "t": "And I said it.",
+    "tail": 1.1,
+    "sfx": [
+     [
+      "rumble",
+      "e+0.0"
+     ]
+    ]
+   },
+   {
+    "s": "c_eyes",
+    "t": "And the hill opened its eyes.",
+    "tail": 2.3,
+    "sfx": [
+     [
+      "creak",
+      0.3
+     ],
+     [
+      "holy",
+      "e+0.0"
+     ],
+     [
+      "rumble",
+      "e+0.2"
+     ]
+    ]
+   }
+  ]
+ ]
+}
