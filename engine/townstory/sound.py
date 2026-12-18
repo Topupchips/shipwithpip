@@ -185,7 +185,9 @@ def mix(tl, T, out, song=True, score=None):
     def creak(t): a = tt(1.0); f = 190 + 60 * np.sin(2 * np.pi * .9 * a) + 25 * np.sin(2 * np.pi * 5 * a); ph = np.cumsum(f) / SR; add(fx, np.convolve((ph % 1 < .08) - .08, np.sin(2 * np.pi * 900 * tt(.006)), 'same') / 30 * np.sin(np.pi * a) ** .7, t, .35)
     def sting(t): a = tt(1.5); add(fx, sum(np.sin(2 * np.pi * f * a * (1 + .002 * np.sin(2 * np.pi * 6 * a))) for f in (466, 494, 699, 740)) * np.exp(-a * 2.6) * np.minimum(1, a / .01), t, .1); thud(t, 1.1)
     def heart(t): [thud(t + i * .8 + j, .5) for i in range(3) for j in (0, .22)]
-    FX = dict(ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step, pop=pop, quack=quack, squeak=squeak, bump=bump, cheer=lambda t: cheer(t, 1.6), crickets=crickets, knock=knock, creak=creak, sting=sting, heart=heart)
+    def horn(t):  # two tone car alarm
+        for i in range(4): a = tt(.19); f = (620, 470)[i % 2]; add(fx, np.tanh(2 * np.sin(2 * np.pi * f * a) + np.sin(2 * np.pi * f * 2 * a)) * np.minimum(1, np.minimum(a, .19 - a) / .012), t + i * .2, .1)
+    FX = dict(horn=horn, ding=ding, click=click, splash=splash, cluck=cluck, bigcluck=bigcluck, bark=bark, wah=wah, boing=boing, slideup=slideup, holy=holy, rumble=rumble, whoosh=lambda t: whoosh(t, .7, 1.2), thud=thud, step=step, pop=pop, quack=quack, squeak=squeak, bump=bump, cheer=lambda t: cheer(t, 1.6), crickets=crickets, knock=knock, creak=creak, sting=sting, heart=heart)
     at = {}; mk = {}; big = {'rule': 1.1, 'teacher1': 1.1, 'mail1': 1.1, 'door': .8, 'duck': .5, 'sorry1': 3.4, 'sorry2': 2, 'sorry3': 1.3, 'sorry4': .8, 'end': .6}
     for l in tl:
         s, t, d = l['s'], l['t0'], l['t1'] - l['t0']; at[s] = t; add(vo, l['_x'], t + l['lead'])
