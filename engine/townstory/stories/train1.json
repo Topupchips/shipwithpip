@@ -1,0 +1,16 @@
+{"id":"train1","series":"train","part":1,"title":"In this town, nobody is allowed to wave at the train (part 1)","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, nobody is allowed to wave at the train. Did you read the little sign on it? Part 2 is next.","tags":["storytime","mystery","animation","part1","shipwithpip"],
+ "score":[["groove","t_rule","t_foot"],["tense","t_bee","t_looks"],["tense","t_stop","t_door"]],
+ "takes":[
+ [{"s":"t_rule","t":"In this town, nobody is allowed to wave at the train.","tail":0.4,"sfx":[["rumble",0.0],["whoosh",0.9]]},
+  {"s":"t_nice","t":"It goes by every day at five. The people on it always wave.","tail":0.4,"sfx":[["rumble",0.1]]},
+  {"s":"t_never","t":"We never wave back.","tail":1.0,"sfx":[["crickets","e+0.0"]]}],
+ [{"s":"t_mayor","t":"The mayor made the rule. He has to hold his own hand down.","tail":0.9,"sfx":[["boing","e-0.5"],["thud","e+0.1"]]},
+  {"s":"t_crow","t":"Even the scarecrow had to change.","tail":1.0,"sfx":[["creak","e-0.3"],["bump","e+0.2"]]},
+  {"s":"t_foot","t":"If you must say hello, you use your foot.","tail":0.9,"sfx":[["boing","e-0.3"],["boing","e+0.2"]]}],
+ [{"s":"t_bee","t":"Then one day, at five, a bee sat on my nose.","tail":0.7,"sfx":[["pop","e-0.2"]]},
+  {"s":"t_swat","t":"I was not waving.","tail":0.9,"sfx":[["whoosh",0.1],["whoosh",0.6],["whoosh",1.1]]},
+  {"s":"t_looks","t":"But it really looked like waving.","tail":0.8,"sfx":[["sting","e-0.1"]]}],
+ [{"s":"t_stop","t":"And the train stopped. It never stops.","tail":0.8,"sfx":[["creak",0.2],["thud",1.1]]},
+  {"s":"t_door","t":"Then a door opened. And somebody said, at last.","tail":1.9,"sfx":[["creak",0.6],["holy",1.1],["step","e+0.3"]]}]
+ ]}
