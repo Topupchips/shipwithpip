@@ -9,7 +9,7 @@
  [{"s":"k_car","t":"On Wednesday, the king was a car alarm.","tail":0.8,"sfx":[["horn","e+0.0"]]},
   {"s":"k_off","t":"Nobody could turn him off.","tail":0.8,"sfx":[["horn",0.1],["horn","e+0.0"]]}],
  [{"s":"k_girl","t":"But the girl next door never yelled. Not once.","tail":0.5}],
- [{"s":"k_mayor","t":"Then the mayor said, today the winner is king forever.","tail":0.4,"sfx":[["holy","e-0.6"]]},
+ [{"s":"k_mayor","t":"Then the mayor said, the next winner is king forever.","tail":0.4,"sfx":[["holy","e-0.6"]]},
   {"s":"k_all","t":"So everybody yelled, all day long.","tail":0.8,"sfx":[["cheer",0.1],["rumble",0.6],["cheer","e+0.0"]]}],
  [{"s":"k_gone","t":"By night, nobody had a voice left.","tail":0.9,"sfx":[["squeak","e+0.1"]]},
   {"s":"k_hello","t":"Then the girl whispered, hello.","tail":0.7},
