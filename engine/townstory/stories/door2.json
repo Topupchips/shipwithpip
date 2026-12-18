@@ -1,0 +1,17 @@
+{"id":"door2","series":"door","part":2,"title":"In this town, nobody is allowed to open the blue door (part 2)","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"Part 2. Cookies and milk, for fifty years. Who do you know that should finally open the door? Send it to them.","tags":["storytime","wholesome","animation","part2","shipwithpip"],
+ "score":[["tense","e_recap","e_scream"],["groove","e_rule","e_fifty"],["groove","e_broke","e_end"]],
+ "takes":[
+ [{"s":"e_recap","t":"Nobody is allowed to open the blue door. Last night, it opened itself.","tail":0.4,"sfx":[["creak",1.9]]},
+  {"s":"e_cookie","t":"A girl came out. She took one cookie.","tail":0.5,"sfx":[["step",0.4],["step",0.8],["pop","e-0.2"]]},
+  {"s":"e_scream","t":"Then, she saw me.","tail":1.1,"sfx":[["sting","e+0.1"]]}],
+ [{"s":"e_rule","t":"She said, in my town, nobody is allowed to open the red door.","tail":0.5,"sfx":[["ding","e-0.4"]]},
+  {"s":"e_town","t":"Behind her, there was a whole other town.","tail":0.7,"sfx":[["holy",0.5]]}],
+ [{"s":"e_milk","t":"Every night, her grandpa leaves out a glass of milk.","tail":0.4,"sfx":[["click",1.6]]},
+  {"s":"e_gran","t":"And I knew who drinks it.","tail":1.0,"sfx":[["boing","e+0.0"]]}],
+ [{"s":"e_fifty","t":"Cookies and milk, for fifty years. And they had never met.","tail":0.8,"sfx":[["heart",0.6]]}],
+ [{"s":"e_broke","t":"So we broke the rule.","tail":0.8,"sfx":[["creak",0.1],["holy","e+0.0"]]},
+  {"s":"e_meet","t":"He said, so it was you.","tail":1.2,"sfx":[["pop","e+0.1"],["ding","e+0.2"]]}],
+ [{"s":"e_now","t":"Now the blue door is always open.","tail":0.5,"sfx":[["cheer",0.2]]},
+  {"s":"e_end","t":"But this morning, there was a green one.","tail":1.8,"sfx":[["thud",0.9],["bump","e+0.5"],["bump","e+0.8"]]}]
+ ]}

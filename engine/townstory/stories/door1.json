@@ -1,0 +1,14 @@
+{"id":"door1","series":"door","part":1,"title":"In this town, nobody is allowed to open the blue door (part 1)","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, nobody is allowed to open the blue door. Did you see what was next to the empty plate? Part 2 is next.","tags":["storytime","mystery","animation","part1","shipwithpip"],
+ "score":[["groove","d_rule","d_gran"],["groove","d_gran","d_hide"],["tense","d_hide","d_open"]],
+ "takes":[
+ [{"s":"d_rule","t":"In this town, nobody is allowed to open the blue door.","tail":0.4,"sfx":[["thud",0.1]]},
+  {"s":"d_road","t":"It stands in the middle of the road. We just drive around it.","tail":0.4,"sfx":[["whoosh",1.4]]},
+  {"s":"d_back","t":"There is nothing behind it. I checked.","tail":0.6,"sfx":[["step",0.3],["step",0.7],["step",1.1],["boing","e+0.0"]]}],
+ [{"s":"d_sign","t":"The sign says, do not open, do not knock, do not ask.","tail":0.5,"sfx":[["click",0.6],["click",1.5],["click",2.4]]}],
+ [{"s":"d_gran","t":"But every night, my grandma leaves cookies by it.","tail":0.5,"sfx":[["ding",1.6]]},
+  {"s":"d_empty","t":"And every morning, the plate is empty.","tail":0.9,"sfx":[["pop",0.2]]}],
+ [{"s":"d_hide","t":"So one night, I hid, and I watched.","tail":0.6,"sfx":[["crickets",0.4]]},
+  {"s":"d_handle","t":"At midnight, the handle moved.","tail":0.9,"sfx":[["creak","e-0.3"]]},
+  {"s":"d_open","t":"And the blue door opened. From the other side.","tail":2.0,"sfx":[["creak",0.5],["holy",1.0],["sting","e+0.1"]]}]
+ ]}

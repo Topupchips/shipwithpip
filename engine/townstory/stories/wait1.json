@@ -1,0 +1,18 @@
+{"id":"wait1","title":"In this town, if you say wait, time stops for everybody but you","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, if you say wait, time stops for everybody but you. Who in your life is always catching everybody?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","w_rule","w_lucky"],["tense","w_finn","w_grey"],["tense","w_saw","w_list"],["groove","w_so","w_end"]],
+ "takes":[
+ [{"s":"w_rule","t":"In this town, if you say wait, time stops for everybody but you.","at":-1.9,"tail":0.5,"sfx":[["click","q"],["whoosh","q"]]}],
+ [{"s":"w_sis","t":"My sister says it at breakfast.","tail":0.8,"sfx":[["click","e+0.0"],["pop","e+0.45"]]},
+  {"s":"w_may","t":"The mayor says it in every race.","tail":0.9,"sfx":[["click","e-0.1"],["cheer","e+0.4"]]}],
+ [{"s":"w_lucky","t":"And nobody here ever gets hurt. We are just lucky.","tail":0.7,"sfx":[["slideup",0.3],["boing","e-0.6"]]}],
+ [{"s":"w_finn","t":"But my neighbor Finn is strange. Last year, he was in my class.","tail":0.5,"sfx":[["ding","e-0.3"]]},
+  {"s":"w_grey","t":"Now, he has a gray beard.","tail":1.1,"sfx":[["boing","e+0.0"]]}],
+ [{"s":"w_saw","t":"One day, I bounced too high. And I heard somebody say, wait.","tail":0.8,"sfx":[["boing",0.25],["boing",0.85],["slideup",0.9],["click","e-0.2"]]},
+  {"s":"w_pillow","t":"I landed on a pillow. Finn was out of breath.","tail":0.8,"sfx":[["bump",0.3],["boing",0.35]]}],
+ [{"s":"w_list","t":"We were never lucky. We had Finn.","tail":1.0,"sfx":[["heart",0.4],["holy","e+0.0"]]},
+  {"s":"w_years","t":"He stopped time for all of us. And only he got older.","tail":0.8}],
+ [{"s":"w_so","t":"So today, I told him to sit down.","tail":0.5,"sfx":[["thud",1.3]]},
+  {"s":"w_wait","t":"And I said, wait.","tail":0.9,"sfx":[["click","e-0.1"],["whoosh","e-0.1"]]},
+  {"s":"w_end","t":"It is a lot of pillows.","tail":2.0,"sfx":[["pop","e+0.35"],["ding","e+0.45"]]}]
+ ]}

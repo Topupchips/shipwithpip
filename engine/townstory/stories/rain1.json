@@ -1,0 +1,17 @@
+{"id":"rain1","title":"In this town, it rains whatever you forgot","voice":"af_heart","speed":1.07,"song":true,
+ "caption":"In this town, it rains whatever you forgot. What would be falling on your house right now?","tags":["storytime","animation","funny","shipwithpip"],
+ "score":[["groove","r_rule","r_pants"],["tense","r_candle","r_who"],["groove","r_mail","r_dry"],["tense","r_almost","r_shadow"]],
+ "takes":[
+ [{"s":"r_rule","t":"In this town, it rains whatever you forgot.","tail":0.6,"sfx":[["bump",0.5],["bump",1.1],["bump",1.8]]}],
+ [{"s":"r_home","t":"On Monday, it rained homework. My teacher was so happy.","tail":0.4,"sfx":[["whoosh",0.3],["ding","e-0.4"]]},
+  {"s":"r_keys","t":"On Tuesday, it rained car keys. One of them hit my dad.","at":0.0,"tail":0.8,"sfx":[["ding",0.9],["click",1.3],["ding","q"],["bump","q"]]}],
+ [{"s":"r_pants","t":"On Wednesday, it rained one pair of pants. Nobody looked at the mayor.","tail":1.3,"sfx":[["thud",1.5],["crickets","e+0.1"]]}],
+ [{"s":"r_candle","t":"Then one morning, it rained birthday candles.","tail":0.5,"sfx":[["click",0.8],["click",1.1],["click",1.5],["click",1.8]]},
+  {"s":"r_who","t":"The whole town forgot somebody's birthday.","tail":0.8,"sfx":[["sting","e+0.0"]]}],
+ [{"s":"r_mail","t":"It was the mailman. He brings all our cards. He never got one.","tail":0.9,"sfx":[["heart",0.5]]},
+  {"s":"r_party","t":"So we brought him ours.","tail":1.0,"sfx":[["cheer","e-0.3"],["pop","e+0.1"]]}],
+ [{"s":"r_dry","t":"And the rain stopped. We remembered everything.","tail":0.8,"sfx":[["ding",0.6]]},
+  {"s":"r_almost","t":"Almost everything.","tail":0.9,"sfx":[["slideup",0.5]]},
+  {"s":"r_shadow","t":"That is my little brother.","tail":0.4},
+  {"s":"r_end","t":"I left him at the store.","tail":2.0,"sfx":[["thud",0.75],["wah","e+0.5"]]}]
+ ]}

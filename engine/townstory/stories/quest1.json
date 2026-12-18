@@ -1,0 +1,17 @@
+{"id":"quest1","title":"In this town, you only get one question in your whole life","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"In this town, you only get one question in your whole life. What would you use yours on?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","q_rule","q_test"],["groove","q_old","q_sit"],["tense","q_sit","q_never"],["groove","q_told","q_end"]],
+ "takes":[
+ [{"s":"q_rule","t":"In this town, you only get one question in your whole life.","at":-0.9,"tail":0.4,"sfx":[["pop",0.15],["ding","q"]]},
+  {"s":"q_dad","t":"My dad used his on, are you going to eat that?","at":0.05,"tail":0.9,"sfx":[["pop","q"],["boing","q+0.15"]]}],
+ [{"s":"q_mayor","t":"The mayor used his on, is this thing on?","at":0.05,"tail":0.9,"sfx":[["squeak","e-0.5"],["pop","q"],["crickets","q+0.2"]]}],
+ [{"s":"q_test","t":"My teacher used hers too. Now her tests are weird.","tail":0.9,"sfx":[["click",0.2]]}],
+ [{"s":"q_old","t":"But Miss Bell is ninety, and she still has hers.","tail":0.5,"sfx":[["ding",0.4]]},
+  {"s":"q_crowd","t":"Everybody waits to hear it. It has to be a big one.","tail":0.5,"sfx":[["click",0.4],["click",0.8],["click",1.3]]}],
+ [{"s":"q_sit","t":"One day, I sat down next to her. I was sad.","tail":0.5,"sfx":[["thud",0.6]]},
+  {"s":"q_ask","t":"She looked at me, and she said, how was your day?","at":0.1,"tail":1.2,"sfx":[["pop","q"],["holy","q+0.1"]]},
+  {"s":"q_never","t":"Nobody had ever asked me that. It costs too much.","tail":0.8,"sfx":[["heart",0.4]]}],
+ [{"s":"q_told","t":"So I told her everything. It took two hours.","tail":0.5},
+  {"s":"q_mine","t":"Then I used mine. I said, how was yours?","at":0.1,"tail":1.0,"sfx":[["pop","q"],["ding","q+0.15"]]},
+  {"s":"q_end","t":"She had ninety years to tell me. We are still on year six.","tail":1.8,"sfx":[["pop","e+0.1"]]}]
+ ]}
