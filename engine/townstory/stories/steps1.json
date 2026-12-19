@@ -1,0 +1,21 @@
+{"id":"steps1","title":"In this town, you only get ten steps a day","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, you only get ten steps a day. Who would you spend your last ten on?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","s_rule","s_mail"],["groove","s_ivy","s_nine"],["tense","s_old","s_sea"],["tense","s_out","s_far"],["groove","s_tower","s_end"]],
+ "takes":[
+ [{"s":"s_rule","t":"In this town, you only get ten steps a day.","at":-0.5,"tail":0.8,"sfx":[["step",0.35],["step",1.05],["splash","q"]]},
+  {"s":"s_bed","t":"So everybody sleeps next to the fridge.","tail":0.7,"sfx":[["click","e+0.0"]]}],
+ [{"s":"s_teach","t":"My teacher ran out at the bus stop. So now, that is our school.","tail":0.7,"sfx":[["ding","e+0.1"]]},
+  {"s":"s_mail","t":"And our mail man has very good aim.","tail":0.9,"sfx":[["whoosh","e-0.5"],["bump","e+0.05"]]}],
+ [{"s":"s_ivy","t":"But one girl, Ivy, never stops walking.","tail":0.8,"sfx":[["whoosh",0.5]]},
+  {"s":"s_nine","t":"I followed her, to see how she cheats. It took me nine days.","tail":0.7,"sfx":[["step",0.6],["step",1.3],["crickets","e-0.4"]]}],
+ [{"s":"s_old","t":"She was not cheating. My old neighbor gives her his ten.","tail":0.7,"sfx":[["pop","e-0.2"]]},
+  {"s":"s_all","t":"So does every grandma, and every grandpa.","tail":0.6,"sfx":[["pop",0.5],["pop",1.0],["pop",1.5]]},
+  {"s":"s_sea","t":"And she walks to the sea, and brings it back for them.","tail":1.1,"sfx":[["holy","e-0.2"]]}],
+ [{"s":"s_out","t":"Then one night, she ran out. All alone, far from home.","tail":0.8,"sfx":[["thud",1.5],["crickets","e+0.0"]]},
+  {"s":"s_far","t":"She was forty steps away. I only had ten.","tail":0.6}],
+ [{"s":"s_tower","t":"So the mayor carried all of us, for ten.","tail":0.7,"sfx":[["step",0.4],["step",0.9],["step",1.4],["step",1.9]]},
+  {"s":"s_tower2","t":"Then my teacher. Then the mail man.","tail":0.6,"sfx":[["step",0.4],["step",0.9],["step",1.5],["step",2.0]]},
+  {"s":"s_ten","t":"And I took the last ten.","tail":1.0,"sfx":[["step",0.4],["step",0.9],["step",1.4],["heart","e+0.0"]]}],
+ [{"s":"s_home","t":"She asked, how do we get home now?","tail":0.5},
+  {"s":"s_end","t":"We do not. We are all stuck here until tomorrow.","tail":2.2,"sfx":[["cheer","e+0.1"]]}]
+ ]}
