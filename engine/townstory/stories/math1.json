@@ -1,0 +1,18 @@
+{"id":"math1","title":"In this town, you cannot leave school until you pass math","voice":"af_heart","speed":1.07,"song":true,
+ "caption":"In this town, you cannot leave school until you pass math. Quick, no counting on fingers: what is seven times eight?","tags":["storytime","animation","mystery","shipwithpip"],
+ "score":[["groove","m_rule","m_stay"],["tense","m_ten","m_day"],["tense","m_tired","m_back"],["groove","m_quiz","m_cam"]],
+ "takes":[
+ [{"s":"m_rule","t":"In this town, you cannot leave school until you pass math.","tail":0.6},
+  {"s":"m_mail","t":"The mail man took eleven years.","at":0.1,"tail":0.9,"sfx":[["cheer",0.5]]},
+  {"s":"m_may","t":"The mayor passed last week. There was a parade.","tail":0.9,"sfx":[["cheer","e+0.0"]]}],
+ [{"s":"m_stay","t":"But our teacher cannot leave until everybody does.","tail":0.9,"sfx":[["creak","e+0.1"]]}],
+ [{"s":"m_ten","t":"This is her, ten years ago.","tail":0.6,"sfx":[["click",0.02]]},
+  {"s":"m_fifty","t":"This is her, fifty years ago.","tail":0.6,"sfx":[["click",0.02]]},
+  {"s":"m_day","t":"And this is the day they built the school.","tail":0.9,"sfx":[["click",0.02]]}],
+ [{"s":"m_tired","t":"I said, you look so tired. She said, it is just one kid.","tail":0.7},
+  {"s":"m_back","t":"So I looked at the back row. It is always the same kid.","tail":0.8},
+  {"s":"m_me","t":"It was me.","lead":0.9,"at":-0.5,"tail":1.5,"sfx":[["sting","q"]]}],
+ [{"s":"m_quiz","t":"She said, please. What is seven times eight?","tail":1.0,"sfx":[["crickets","e+0.1"]]},
+  {"s":"m_wrong","t":"I said, fifty four.","at":0.35,"tail":1.5,"sfx":[["wah","q"]]},
+  {"s":"m_cam","t":"So she got the camera.","at":0.7,"tail":1.5,"sfx":[["click","q"]]}]
+ ]}
