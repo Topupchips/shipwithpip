@@ -1,0 +1,20 @@
+{"id":"lie1","title":"In this town, you only get one lie in your whole life","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, you only get one lie in your whole life. What would you save yours for?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","l_rule","l_sign"],["groove","l_gp","l_ask"],["tense","l_move","l_will"],["groove","l_me","l_end"]],
+ "takes":[
+ [{"s":"l_rule","t":"In this town, you only get one lie in your whole life.","at":-0.2,"tail":0.8,"sfx":[["pop","q"]]},
+  {"s":"l_dog","t":"The mail man used his on a dog.","at":0.2,"tail":0.8,"sfx":[["bark",0.2],["pop","q"]]},
+  {"s":"l_honest","t":"Now he has to be honest, with everybody.","tail":0.9,"sfx":[["wah","e+0.1"]]}],
+ [{"s":"l_may","t":"The mayor used his to get the job.","at":0.15,"tail":0.75,"sfx":[["pop","q"]]},
+  {"s":"l_sign","t":"You should see his new signs.","tail":1.0,"sfx":[["crickets","e+0.0"]]}],
+ [{"s":"l_gp","t":"But my grandpa is eighty, and he still has his.","tail":0.5,"sfx":[["squeak",1.0]]},
+  {"s":"l_ask","t":"I said, what are you saving it for? He said, something good.","tail":0.5}],
+ [{"s":"l_move","t":"Then one day, we had to move away. Very far.","tail":0.6,"sfx":[["thud",0.9]]},
+  {"s":"l_will","t":"I asked him, will you be okay without me?","tail":0.6},
+  {"s":"l_fine","t":"He smiled, and he said, I will be fine.","at":1.0,"tail":1.9,"sfx":[["pop","q"]]},
+  {"s":"l_heard","t":"Everybody heard it.","tail":1.0,"sfx":[["heart",0.2]]}],
+ [{"s":"l_me","t":"So I looked at my mom, and I said, the car is broken.","at":0.3,"tail":0.9,"sfx":[["pop","q"]]},
+  {"s":"l_mom","t":"She looked at grandpa. Then she said, yes. Very broken.","at":0.3,"tail":1.0,"sfx":[["pop","q"]]}],
+ [{"s":"l_three","t":"That was three years ago.","tail":0.6,"sfx":[["cluck","e+0.0"]]},
+  {"s":"l_end","t":"The car is fine.","tail":2.2,"sfx":[["horn","e+0.3"],["cheer","e+0.9"]]}]
+ ]}
