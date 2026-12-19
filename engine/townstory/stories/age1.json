@@ -1,0 +1,21 @@
+{"id":"age1","title":"In this town, your age is how many friends you have","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, your age is how many friends you have. How old would you be?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","f_rule","f_push"],["tense","f_bench","f_pass"],["groove","f_nine","f_end"]],
+ "takes":[
+ [{"s":"f_rule","t":"In my town, your age is how many friends you have.","at":-1.5,"tail":0.5,"sfx":[["pop","q"],["pop","q+0.45"],["pop","q+0.9"],["ding","q+1.0"]]},
+  {"s":"f_me","t":"I have nine friends, so I am nine.","tail":0.4,"sfx":[["cheer",0.5]]},
+  {"s":"f_mail","t":"The mailman knows everybody. He is one hundred and four.","tail":0.6,"sfx":[["whoosh",0.2]]}],
+ [{"s":"f_may1","t":"Our mayor says he has a thousand friends.","tail":0.3},
+  {"s":"f_may2","t":"He is six.","tail":0.9,"sfx":[["squeak",0.15],["crickets","e+0.1"]]}],
+ [{"s":"f_mean","t":"My big sister was mean to everybody.","at":0.1,"tail":0.7,"sfx":[["pop","q"]]},
+  {"s":"f_push","t":"Now I push her stroller.","tail":0.8,"sfx":[["squeak",0.3],["squeak",1.1]]}],
+ [{"s":"f_bench","t":"But there is a baby on the old bench.","tail":0.4},
+  {"s":"f_zero","t":"She is zero. She has been zero for years.","tail":0.5,"sfx":[["heart",0.4]]},
+  {"s":"f_pass","t":"Everybody says, so cute. And nobody stops.","tail":0.6,"sfx":[["step",0.3],["step",0.7],["step",1.1]]}],
+ [{"s":"f_sit","t":"So I sat down. I asked her name.","tail":0.5,"sfx":[["thud",0.15]]},
+  {"s":"f_rose","t":"She said, I am Rose. I thought nobody would ask.","at":-0.2,"tail":0.8,"sfx":[["pop","q"],["ding","q+0.12"]]}],
+ [{"s":"f_nine","t":"The next day, I brought my nine friends.","at":-0.2,"tail":0.7,"sfx":[["pop","q"],["cheer","q+0.1"]]},
+  {"s":"f_old","t":"Then they brought theirs.","at":0.1,"tail":1.0,"sfx":[["pop","q"],["holy","q+0.1"]]}],
+ [{"s":"f_truth","t":"Rose was never a baby. She was just lonely.","tail":1.1,"sfx":[["heart","e+0.1"]]},
+  {"s":"f_end","t":"The mayor came too. Now he is seven.","at":0.15,"tail":2.0,"sfx":[["pop","q"],["ding","q+0.1"],["squeak","q+0.5"]]}]
+ ]}
