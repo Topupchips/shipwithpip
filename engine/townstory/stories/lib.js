@@ -3,6 +3,7 @@
  indoor() hide the town | night(k) dark sky, lights at k | dim(k) lights at k | lamp PointLight (position, intensity)
  stack(parent,n,{k,sway,y}) wobbly hat tower | grow(person,n0,[times],U) hats that pop on at times | lawn, plane_ (aeroplane), cloudsUp sets
  follow(lastShot) follow card on the last shot of a one part story (give that line tail 1.7 or more)
+ board([[txt,color],...],k) chalkboard at the top of this frame, for learning stories (k 0..1 pops it in); no bubble above y 480 in that shot
  part(txt,last) pill at the top of every shot; last={shot,txt} shows a follow card on that shot */
 export default X=>{
 const {T,S,C,P,defs,person,light,box,shape,plane,grp,textTex,mat,spring,town,school,clouds,sn,sm}=X;
@@ -28,10 +29,13 @@ const lights=()=>S.children.filter(o=>o.isDirectionalLight||o.isHemisphereLight)
 lights().forEach(l=>l.userData.i=l.intensity);
 const sky=S.background,fogC=S.fog.color.getHex(),dark=new T.Color(0x18204a);
 const dim=k=>lights().forEach(l=>l.intensity=l.userData.i*k);
+let BD=null;const drawBoard=(g,W)=>{if(!BD||BD.k<.02)return;const fs=BD.fs;g.save();g.translate(W/2,300);g.scale(BD.k,BD.k);g.font=fs+'px P';g.textAlign='left';g.textBaseline='middle';const ws=BD.a.map(([t])=>g.measureText(t).width),gap=fs*.24,w=ws.reduce((a,b)=>a+b,0)+gap*(ws.length-1),bw=Math.max(300,w+fs*.9),h=fs*1.6;g.fillStyle='rgba(15,14,28,.3)';X.rr(-bw/2-12,-h/2+6,bw+24,h+20,36);g.fill();g.fillStyle='#b9774a';X.rr(-bw/2-12,-h/2-12,bw+24,h+24,36);g.fill();g.fillStyle='#24503f';X.rr(-bw/2,-h/2,bw,h,24);g.fill();let x=-w/2;BD.a.forEach(([t,c],i)=>{g.fillStyle=c||'#ffffff';g.fillText(t,x,fs*.07);x+=ws[i]+gap});g.restore()};
+X.overlay=(g,s,U,D,W)=>drawBoard(g,W);
 const L={G,add,sph,cyl,glow,rm,sign,hat,stack,grow,lawn,plane_,cloudsUp,lamp,dim,lights,HC,
  indoor(){town.visible=school.visible=clouds.visible=false},
  night(k=.35,c=0x18204a){dark.setHex(c);S.background=dark;S.fog.color.setHex(c);S.environmentIntensity=.42*k;clouds.visible=false;dim(k)},
- part(txt,last){X.overlay=(g,s,U,D,W,H)=>{const pill=(t,y,fs,bg,fg,k=1)=>{g.save();g.translate(W/2,y);g.scale(k,k);g.font=fs+'px P';const w=g.measureText(t).width+fs*1.1,h=fs*1.75;g.fillStyle='rgba(15,14,28,.3)';X.rr(-w/2,-h/2+10,w,h,h/2);g.fill();g.fillStyle=bg;X.rr(-w/2,-h/2,w,h,h/2);g.fill();g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';g.fillText(t,0,fs*.07);g.restore()};if(txt)pill(txt,235,56,'#1b1a2b','#ffd928');if(last&&s==last.shot&&U>D-(last.hold||1.5))pill(last.txt,last.y||1500,last.fs||78,'#ea3a30','#fff',Math.max(.01,spring(U-D+(last.hold||1.5),15,9)))}}};
+ part(txt,last){X.overlay=(g,s,U,D,W,H)=>{const pill=(t,y,fs,bg,fg,k=1)=>{g.save();g.translate(W/2,y);g.scale(k,k);g.font=fs+'px P';const w=g.measureText(t).width+fs*1.1,h=fs*1.75;g.fillStyle='rgba(15,14,28,.3)';X.rr(-w/2,-h/2+10,w,h,h/2);g.fill();g.fillStyle=bg;X.rr(-w/2,-h/2,w,h,h/2);g.fill();g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';g.fillText(t,0,fs*.07);g.restore()};if(txt)pill(txt,235,56,'#1b1a2b','#ffd928');if(last&&s==last.shot&&U>D-(last.hold||1.5))pill(last.txt,last.y||1500,last.fs||78,'#ea3a30','#fff',Math.max(.01,spring(U-D+(last.hold||1.5),15,9)));drawBoard(g,W)}}};
 L.follow=(shot,txt="FOLLOW FOR TOMORROW'S RULE",o={})=>L.part(null,{shot,txt,fs:54,hold:1.5,...o});
-X.reset=()=>{all.forEach(g=>{g.visible=false;g.position.set(0,0,0);g.rotation.set(0,0,0);g.scale.setScalar(1)});pools.forEach(q=>q.forEach(h=>h.visible=false));lamp.intensity=0;clouds.visible=true;S.background=sky;S.fog.color.setHex(fogC);S.environmentIntensity=.42;dim(1);L.onreset&&L.onreset()};
+L.board=(a,k=1,fs=130)=>{BD={a,k,fs}};
+X.reset=()=>{BD=null;all.forEach(g=>{g.visible=false;g.position.set(0,0,0);g.rotation.set(0,0,0);g.scale.setScalar(1)});pools.forEach(q=>q.forEach(h=>h.visible=false));lamp.intensity=0;clouds.visible=true;S.background=sky;S.fog.color.setHex(fogC);S.environmentIntensity=.42;dim(1);L.onreset&&L.onreset()};
 return L}

@@ -1,0 +1,20 @@
+{"id":"ten1","title":"In this town, the boat only leaves with ten people","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, the boat only leaves with ten people. Seven are on. How many more do we need? Send this to somebody learning to add.","tags":["learnmath","storytime","animation","shipwithpip"],
+ "score":[["groove","n_rule","n_one"],["tense","n_otto","n_look"],["groove","n_he","n_end"]],
+ "takes":[
+ [{"s":"n_rule","t":"In this town, the boat only leaves with ten people.","tail":0.4,"sfx":[["splash",0.3]]},
+  {"s":"n_duck","t":"The captain is a duck. He is very strict.","tail":0.7,"sfx":[["quack","e+0.1"]]}],
+ [{"s":"n_eight","t":"So eight people get on, and they wait.","tail":0.6,"sfx":[["crickets","e-0.1"]]},
+  {"s":"n_five","t":"Then five more come.","tail":0.7,"sfx":[["step",0.3],["step",0.6],["step",0.9]]},
+  {"s":"n_two","t":"Two get on. Eight and two is ten.","at":-1.5,"tail":0.8,"sfx":[["boing","q"],["boing","q+0.3"],["quack","e+0.1"]]},
+  {"s":"n_three","t":"Three are left. Ten and three is thirteen.","tail":0.9,"sfx":[["splash",0.3],["ding","e+0.05"]]}],
+ [{"s":"n_nine","t":"The next day, nine get on, and four come.","tail":0.7,"sfx":[["step",1.2],["step",1.5]]},
+  {"s":"n_one","t":"One gets on. Three are left. Thirteen again.","at":-2.3,"tail":0.8,"sfx":[["boing","q"],["ding","e+0.05"]]}],
+ [{"s":"n_otto","t":"But old Otto is always left. He lets everybody go first.","tail":0.7},
+  {"s":"n_sis","t":"His sister lives across the water. She waves every day.","tail":0.8,"sfx":[["heart","e+0.0"]]}],
+ [{"s":"n_night","t":"Then one night, only nine people came.","tail":0.6,"sfx":[["splash",0.3]]},
+  {"s":"n_look","t":"No ten, no boat. So everybody looked at Otto.","tail":1.0,"sfx":[["quack","e+0.3"]]}],
+ [{"s":"n_he","t":"Nine and one is ten.","at":0.05,"tail":1.1,"sfx":[["boing","q"],["holy","q+0.3"]]},
+  {"s":"n_hug","t":"He was never left over. He was the one we needed.","tail":1.0,"sfx":[["cheer","e+0.0"]]}],
+ [{"s":"n_end","t":"Today, there are seven on the boat. So, how many more?","tail":2.0,"sfx":[["quack","e+0.2"],["pop","e+0.5"]]}]
+ ]}
