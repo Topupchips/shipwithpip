@@ -1,0 +1,18 @@
+{"id":"pair1","title":"In this town, you must always hold hands with somebody","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, you must always hold hands with somebody. Nine people come to a party. Is somebody left over? Send this to the friend who always picks you.","tags":["learnmath","storytime","animation","shipwithpip"],
+ "score":[["groove","h_rule","h_lamp"],["tense","h_mia","h_her"],["groove","h_walk","h_end"]],
+ "takes":[
+ [{"s":"h_rule","t":"In this town, you must always hold hands with somebody.","tail":0.4,"sfx":[["pop",0.2],["pop",0.5]]},
+  {"s":"h_mayor","t":"Even the mayor. Even with the mail lady.","tail":0.7,"sfx":[["squeak","e+0.1"]]}],
+ [{"s":"h_four","t":"Four people make two pairs. Nobody is left. Four is even.","tail":0.7,"sfx":[["ding","e+0.05"]]},
+  {"s":"h_five","t":"But five people make two pairs, and one left over.","tail":0.6,"sfx":[["boing","e+0.0"]]},
+  {"s":"h_odd","t":"Five is odd. Somebody always stands alone.","tail":0.9,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"h_leo","t":"On my street, there are seven of us.","tail":0.6,"sfx":[["step",0.3],["step",0.6]]},
+  {"s":"h_lamp","t":"So Leo is always left over. He holds the lamp post.","tail":0.9,"sfx":[["thud","e+0.1"]]}],
+ [{"s":"h_mia","t":"Then one day, a girl named Rose came from across town.","tail":0.6,"sfx":[["step",0.6],["step",1.0],["step",1.4]]},
+  {"s":"h_her","t":"Her street has five people. She was always the left over one.","tail":0.8,"sfx":[["crickets","e-0.1"]]}],
+ [{"s":"h_walk","t":"She walked a very long way, just to hold his hand.","tail":0.9,"sfx":[["heart","e+0.0"]]},
+  {"s":"h_twelve","t":"Seven and five is twelve. Twelve is even.","tail":0.9,"sfx":[["ding","e+0.05"],["cheer","e+0.2"]]},
+  {"s":"h_none","t":"Now nobody is left over. Not even Leo.","tail":0.9,"sfx":[["holy","e+0.0"]]}],
+ [{"s":"h_end","t":"Today, nine people came to my party. Is somebody left over?","tail":2.0,"sfx":[["pop","e+0.4"]]}]
+ ]}
