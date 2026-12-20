@@ -1,0 +1,24 @@
+/* Nobody is allowed to jump, part 2: the town is on a giant's belly, and he is holding still for them. */
+import cast from './jumpcast.js';
+export default X=>{const L=cast(X),{P,K,S,put,cam,light,say,sm,lp,sn,spring,town,face,clouds}=X,PI=Math.PI,abs=Math.abs;
+L.part('PART 2');
+const stomp=(k,x,z,o)=>{L.rocks(k);put(P[k],x,z,{y:.09,...o})};
+const nite=()=>{L.nite(.55);L.gl.intensity=330;L.lamp.position.set(0,3,4);L.lamp.intensity=3};
+const field=()=>{L.indoor();L.lawn.visible=clouds.visible=true};
+const sitBelly=(p,x,b,z,o)=>{put(P[p],x,b.z+z,{y:b.y,...o});P[p].u.blob.scale.setScalar(.001)};
+return{
+g_rec(q,U,D){nite();const t=1.5,a=U-t,j=a>0&&a<.5?sn(a/.5*PI)*.6:0;L.hill(a>.5?2:0,a>.5?{mat:face(a>1.6&&a<1.72?'shut':'big','line','',0)}:{});if(a<.5)L.gl.intensity=150;put(K,-.1,.9,{s:.85,ry:PI,p:a>0?'up':'idle',jump:j});X.shake=a>.5?.05*Math.exp(-(a-.5)*4):0;cam(0,2.9,lp(6.4,5.7,sm(U/D)),0,3.3,0);light(0,0,8)},
+g_ask(q,U,D){nite();L.hill(2,{f:'flat',nod:.12});put(K,-.75,.7,{s:.85,ry:PI-.5,p:'plead',talk:1});say('SORRY!',-.6,2.5,.4,.35,.9);cam(.2,2.8,lp(6.2,5.8,sm(U/D)),0,3.2,0);light(0,0,8)},
+g_no(q,U,D){nite();L.hill(2,{f:U>1.1?'happy':'flat',talk:U<D-.5,hy:U<.9?sn(U*7)*.12:0,tilt:U>1.2?.08:0});put(K,0,1.6,{s:.8,ry:PI,p:'idle',nod:-.2});cam(0,3.0,lp(7.2,6.4,sm(U/D)),0,3.35,0,46);light(0,0,8)},
+g_belly(q,U,D){field();const c=sm((U-.2)/(D-1.2)),b=L.lie('giant',4,3,{f:U>D*.55?'joy':'happy',hy:0});L.onbelly(b);sitBelly('kid',0,b,.85,{s:.17,f:'shock',p:'up'});cam(0,lp(b.y+1.0,9.5,c),lp(b.z+3.2,11.0,c),0,lp(b.y+.3,1.0,c),lp(b.z,-1.2,c),50);light(0,-1,lp(5,9,c))},
+g_long(q,U,D){field();L.lie('giant',4,3,{mat:face('shut','smile','',0)});say('ZZZ',.6,3.4,-4.4,.3,1.0);cam(lp(.8,.2,sm(U/D)),9.0,lp(11.5,10.5,sm(U/D)),0,1.0,-1.2);light(0,-1,9)},
+g_house(q,U,D){field();const a=U>q,b=L.lie('giant',4,3,a&&U>q+.35?{f:'shock',react:null}:{mat:face('shut','smile','',0)});if(a){L.onbelly(b,1,1);L.one.scale.setScalar(.2*Math.max(.01,spring(U-q,15,9)))}cam(0,lp(8.2,6.6,sm(U/D)),lp(8.8,6.6,sm(U/D)),0,1.6,-2.0);light(0,-1,8)},
+g_still(q,U,D){field();L.one.scale.setScalar(.17);const b=L.lie('giant',4,3,{f:U>D*.55?'happy':'worry',look:U<1?1:U<1.8?-1:0});L.onbelly(b,1,U>1.0?2:1);['kid','d','mail','c'].forEach((k,i)=>{if(U>1.0)sitBelly(k,[-.1,.35,-.45,.2][i],b,[.6,.35,.2,1.0][i],{s:.14,f:'happy',ry:sn(U+i)})});clouds.position.x=U*8;cam(0,lp(7.2,7.8,sm(U/D)),lp(7.6,8.6,sm(U/D)),0,1.5,-2.0);light(sn(U*2)*.5,-1,8)},
+g_want(q,U,D){L.hill(2,{f:'happy',nod:.1});stomp('kid',-.75,.8,{s:.85,ry:PI-.6,p:'shrug',talk:U<D-.5});stomp('gran',.8,.6,{s:.92,ry:PI+.5,p:'hips'});cam(0,2.9,lp(6.8,6.2,sm(U/D)),0,3.25,0);light(0,0,7)},
+g_itch(q,U,D){const w=sn(U*16)*.05;L.hill(2,{f:'worry',talk:U<D-.7,tilt:w,hy:w});stomp('kid',0,1.7,{s:.75,ry:PI,p:'idle',nod:-.2});cam(0,3.0,lp(7.2,6.5,sm(U/D)),0,3.35,0,44);light(0,0,7)},
+g_hold(q,U,D){L.hill(2,{f:'happy',look:0});L.pole.visible=true;[['mayor',-.9,0],['mail',.95,0]].forEach(([k,x],i)=>{put(P[k],x,.15,{ry:i?1.1:-1.1,f:'shock',p:'plead',lean:.15})});L.frog(0,0,1.2,{});put(K,0,.0,{s:.85,f:'worry',p:'gasp'});cam(0,2.0,lp(6.6,5.9,sm(U/D)),0,2.1,0);light(0,0,6)},
+g_scr(q,U,D){const a=U>1.2&&U<2.3,s=a?sn(U*26)*.9:0,k=sm((U-.1)/.9)*(1-sm((U-2.5)/.8));L.hill(2,{f:U>1.2?'joy':'worry',tilt:a?sn(U*13)*.05:0});L.hand.visible=true;L.hand.position.set(1.2+s*.8,lp(-12,5.0,k)+s*.3,-36);L.hand.rotation.z=.12;X.shake=U<2.6?.05:0;stomp('kid',-.85,.6,{s:.8,ry:PI-.2,p:'up',jump:a?abs(sn(U*13))*.15:0});stomp('mayor',.85,.2,{s:.75,ry:PI+.2,p:'up',jump:a?abs(sn(U*13+1))*.15:0});cam(0,2.9,lp(6.9,6.4,sm(U/D)),0,3.3,0,50);light(0,0,8)},
+g_now(q,U,D){L.hill(2,{f:'joy',talk:U>1.3,y:abs(sn(U*9))*.5});const J=i=>abs(sn(U*5+i*1.1));[['kid',-.6,.9,.85],['gran',.65,.8,.9],['mayor',1.75,-1.7,.95],['d',-1.8,-1.7,.95]].forEach(([k,x,z,s],i)=>put(P[k],x,z,{s,f:'joy',p:'up',jump:J(i)*.9}));[0,2].forEach(i=>L.frog(i,[-1.5,0,1.55][i],.9,{y:J(i+4)*1.2,rocks:0,ry:[.3,0,-.3][i]}));say('HEE HEE!',0,6.2,-10,1.3,1);cam(0,2.0,lp(8.0,7.4,sm(U/D)),0,2.9,0);light(0,0,8)},
+g_shh(q,U,D){nite();L.hill(2,{f:'worry',look:0});L.hand.visible=true;L.hand.position.set(0,4.9,-35.5);say('SHHH',0,12,-38,.3,1.05);put(K,0,1.5,{s:.8,ry:PI,p:'idle',nod:-.2,react:.4});cam(0,3.0,lp(7.0,6.4,sm(U/D)),0,3.35,0,47);light(0,0,8)},
+g_down(q,U,D){const a=U-q,c=sm((U-.5)/(q+1.1));L.indoor();L.nite(.55);L.lawn.visible=true;const B=L.lie('giant2',15,14,a>.5?{mat:face(a>1.7&&a<1.82?'shut':'big',a>1.9?'smile':'line','',0)}:{mat:face('shut','line','',0)});const b=L.lie('giant',2.9,B.z+3.3,{f:'worry',p:'idle',p2:'point',k2:U*3,hy:0},B.y);P.giant.u.RA.rotation.set(0,0,.9);L.onbelly(b,.72);L.lamp.position.set(0,B.y+6,B.z+3);L.lamp.intensity=24*(1-c*.6);L.gl.position.set(0,34,4);L.gl.intensity=lp(0,260,c);X.shake=a>-.3&&a<1?.05:0;cam(0,lp(B.y+7,40,c),lp(B.z+9,38,c),0,lp(B.y+.5,3,c),lp(B.z-1,-5,c),50);light(0,-4,lp(10,30,c))},
+}}

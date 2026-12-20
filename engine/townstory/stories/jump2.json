@@ -1,0 +1,19 @@
+{"id":"jump2","series":"jump","part":2,"title":"In this town, nobody is allowed to jump (part 2)","voice":"af_heart","speed":1.07,"song":true,
+ "caption":"Part 2. He held still for three hundred years. Who would you hold still for? Send this to them.","tags":["storytime","wholesome","animation","part2","shipwithpip"],
+ "score":[["drone","g_rec","g_no"],["tense","g_long","g_still"],["groove","g_want","g_now"],["drone","g_shh","g_down"]],
+ "takes":[
+ [{"s":"g_rec","t":"Nobody is allowed to jump. I did, and the hill woke up.","tail":0.6,"sfx":[["boing",1.5],["rumble",2.0]]},
+  {"s":"g_ask","t":"I said, sorry. Did I wake you?","tail":0.5},
+  {"s":"g_no","t":"He said, no. I was never asleep.","tail":0.6,"sfx":[["rumble",0.2]]},
+  {"s":"g_belly","t":"You live on my belly.","tail":1.8,"sfx":[["holy",0.3]]}],
+ [{"s":"g_long","t":"A long time ago, he took a little nap.","tail":0.5},
+  {"s":"g_house","t":"When he woke up, there was a house on him.","at":-0.3,"tail":0.8,"sfx":[["pop","q"]]},
+  {"s":"g_still","t":"So he did not move. For three hundred years.","tail":1.1,"sfx":[["heart","e+0.1"]]}],
+ [{"s":"g_want","t":"I said, can we do anything for you?","tail":0.4},
+  {"s":"g_itch","t":"He said, my nose is so itchy.","tail":0.8},
+  {"s":"g_hold","t":"So everybody held on to something.","tail":0.7,"sfx":[["squeak","e+0.0"]]},
+  {"s":"g_scr","t":"And he scratched his nose.","tail":1.8,"sfx":[["rumble",0.3],["squeak",1.3],["squeak",1.7],["cheer",2.3]]}],
+ [{"s":"g_now","t":"Now everybody can jump. He says it tickles.","tail":1.1,"sfx":[["boing",0.3],["boing",0.9],["cheer",1.0]]}],
+ [{"s":"g_shh","t":"But last night, he told us to be quiet.","tail":0.7,"sfx":[["crickets",0.2]]},
+  {"s":"g_down","t":"And he pointed down.","at":0.9,"tail":3.4,"sfx":[["rumble","q-0.4"],["sting","q+0.5"]]}]
+ ]}

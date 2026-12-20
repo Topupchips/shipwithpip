@@ -1,0 +1,16 @@
+{"id":"jump1","series":"jump","part":1,"title":"In this town, nobody is allowed to jump (part 1)","voice":"af_heart","speed":1.07,"song":true,
+ "caption":"In this town, nobody is allowed to jump. Did you spot it in the very first scene? Part 2 is next.","tags":["storytime","mystery","animation","part1","shipwithpip"],
+ "score":[["groove","j_rule","j_frog"],["tense","j_warm","j_none"],["drone","j_off","j_eye"]],
+ "takes":[
+ [{"s":"j_rule","t":"In this town, nobody is allowed to jump.","tail":0.5,"sfx":[["thud",0.35]]},
+  {"s":"j_rocks","t":"We all wear rocks on our feet.","tail":0.7,"sfx":[["thud",0.3],["thud",0.9],["thud",1.5]]},
+  {"s":"j_hoop","t":"So our basketball hoop is very, very low.","tail":0.7,"sfx":[["ding","e+0.1"]]},
+  {"s":"j_frog","t":"And our frogs have to take the bus.","tail":0.9,"sfx":[["crickets","e-0.1"]]}],
+ [{"s":"j_warm","t":"The ground is always warm. Even in winter.","tail":0.6,"sfx":[["splash","e-0.2"]]},
+  {"s":"j_breath","t":"And at night, it goes up and down. Very slowly.","tail":1.0,"sfx":[["rumble",0.4]]}],
+ [{"s":"j_pipes","t":"The mayor says, it is just the pipes.","tail":0.5},
+  {"s":"j_none","t":"We do not have pipes.","tail":0.9,"sfx":[["splash","e+0.1"]]}],
+ [{"s":"j_off","t":"So last night, I took off my rocks.","tail":0.6,"sfx":[["thud",0.5]]},
+  {"s":"j_jump","t":"I did one tiny jump.","at":0.2,"tail":1.4,"sfx":[["boing","q"],["bump","q+0.55"]]},
+  {"s":"j_eye","t":"And the hill opened its eyes.","at":0.0,"tail":2.5,"sfx":[["rumble","q-0.3"],["sting","q+0.1"]]}]
+ ]}
