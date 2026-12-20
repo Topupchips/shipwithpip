@@ -2,6 +2,7 @@
  G() set group | rm(wall,floor,trim,tile) room | add(key,def) new character | sph cyl box shape plane textTex | sign(txt,w,h,bg,fg) group
  indoor() hide the town | night(k) dark sky, lights at k | dim(k) lights at k | lamp PointLight (position, intensity)
  stack(parent,n,{k,sway,y}) wobbly hat tower | grow(person,n0,[times],U) hats that pop on at times | lawn, plane_ (aeroplane), cloudsUp sets
+ follow(lastShot) follow card on the last shot of a one part story (give that line tail 1.7 or more)
  part(txt,last) pill at the top of every shot; last={shot,txt} shows a follow card on that shot */
 export default X=>{
 const {T,S,C,P,defs,person,light,box,shape,plane,grp,textTex,mat,spring,town,school,clouds,sn,sm}=X;
@@ -30,6 +31,7 @@ const dim=k=>lights().forEach(l=>l.intensity=l.userData.i*k);
 const L={G,add,sph,cyl,glow,rm,sign,hat,stack,grow,lawn,plane_,cloudsUp,lamp,dim,lights,HC,
  indoor(){town.visible=school.visible=clouds.visible=false},
  night(k=.35,c=0x18204a){dark.setHex(c);S.background=dark;S.fog.color.setHex(c);S.environmentIntensity=.42*k;clouds.visible=false;dim(k)},
- part(txt,last){X.overlay=(g,s,U,D,W,H)=>{const pill=(t,y,fs,bg,fg,k=1)=>{g.save();g.translate(W/2,y);g.scale(k,k);g.font=fs+'px P';const w=g.measureText(t).width+fs*1.1,h=fs*1.75;g.fillStyle='rgba(15,14,28,.3)';X.rr(-w/2,-h/2+10,w,h,h/2);g.fill();g.fillStyle=bg;X.rr(-w/2,-h/2,w,h,h/2);g.fill();g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';g.fillText(t,0,fs*.07);g.restore()};pill(txt,235,56,'#1b1a2b','#ffd928');if(last&&s==last.shot&&U>D-(last.hold||1.5))pill(last.txt,last.y||1500,78,'#ea3a30','#fff',Math.max(.01,spring(U-D+(last.hold||1.5),15,9)))}}};
+ part(txt,last){X.overlay=(g,s,U,D,W,H)=>{const pill=(t,y,fs,bg,fg,k=1)=>{g.save();g.translate(W/2,y);g.scale(k,k);g.font=fs+'px P';const w=g.measureText(t).width+fs*1.1,h=fs*1.75;g.fillStyle='rgba(15,14,28,.3)';X.rr(-w/2,-h/2+10,w,h,h/2);g.fill();g.fillStyle=bg;X.rr(-w/2,-h/2,w,h,h/2);g.fill();g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';g.fillText(t,0,fs*.07);g.restore()};if(txt)pill(txt,235,56,'#1b1a2b','#ffd928');if(last&&s==last.shot&&U>D-(last.hold||1.5))pill(last.txt,last.y||1500,last.fs||78,'#ea3a30','#fff',Math.max(.01,spring(U-D+(last.hold||1.5),15,9)))}}};
+L.follow=(shot,txt="FOLLOW FOR TOMORROW'S RULE",o={})=>L.part(null,{shot,txt,fs:54,hold:1.5,...o});
 X.reset=()=>{all.forEach(g=>{g.visible=false;g.position.set(0,0,0);g.rotation.set(0,0,0);g.scale.setScalar(1)});pools.forEach(q=>q.forEach(h=>h.visible=false));lamp.intensity=0;clouds.visible=true;S.background=sky;S.fog.color.setHex(fogC);S.environmentIntensity=.42;dim(1);L.onreset&&L.onreset()};
 return L}

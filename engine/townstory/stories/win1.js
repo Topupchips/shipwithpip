@@ -35,6 +35,7 @@ const pod=L.G();[[0,1.3,'1',0xffd34d,'#ffd34d'],[-1.4,.8,'2',0xdfe5ee,'#dfe5ee']
 const gcup=cup(L.G(),0,0,0,1.1);const gc=gcup.parent;
 const flag=L.G();box(flag,.1,3.4,.1,0xffffff,0,1.7,0,.02);box(flag,1.2,.75,.05,0xea3a30,.65,2.95,0,.02);
 const sb=L.sign('MAYOR 400|ME 0',3.1,1.5,'#22202a','#ffd928',X.S,94);
+L.follow('g_end');
 return{
 g_rule(q,U,D){finish(1.0);[['a',-1.12,'joy','point'],['mail',-.02,'worry','shrug'],['d',1.12,'joy','plead']].forEach(([k,x,f,p],i)=>put(P[k],x,.45+sn(U*2+i)*.03,{f,p,lean:-.16+Math.exp(-U*5)*.4,ry:i==0?.5:i==2?-.5:0,hy:i==1?sn(U*3)*.5:0,talk:i!=1&&sn(U*3+i*2)>0}));say('NO, AFTER YOU!',.0,3.05,.6,.15,.95);cam(lp(.5,0,sm(U/D)),2.0,lp(7.9,7.1,sm(U/D)),0,2.2,0);light(0,0,7)},
 g_may(q,U,D){finish(1.0);snow.visible=day.visible=true;day.position.set(0,3.45,1.1);const xs=[-1.12,0,1.12];['a','mail','d'].forEach((k,i)=>{put(P[k],xs[i],.45,{f:i==1?'worry':'flat',p:'cross',tilt:i==0?.18:0,hy:i==2?-.2:0});const c=caps[i];c.visible=true;c.position.set(xs[i],2.5,.43)});X.conf.forEach((m,i)=>{});cam(lp(-.3,.1,sm(U/D)),1.9,lp(7.9,7.2,sm(U/D)),0,2.15,0);light(0,0,7)},

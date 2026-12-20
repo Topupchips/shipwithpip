@@ -48,37 +48,51 @@
   "lie1",
   "math1",
   "age1",
+  "secret1",
   "win1",
   "jump1",
-  "jump2",
-  "secret1"
+  "jump2"
  ],
  "index": 48,
  "ideas": [
+  "In this town, nobody is allowed to say goodbye (grandma has been leaving our house since Sunday). Send to: the one who takes an hour to leave",
+  "In this town, you only get one hug a year (my dad gave his away to a stranger). Send to: dad",
+  "In this town, nobody is allowed to be early (one boy has waited outside since he was four). Send to: the friend who is always late",
+  "In this town, you can only call one person, ever (my grandpa's phone has rung every day). Send to: the one you always call",
+  "In this town, nobody is allowed to say I am fine (the doctor is very busy). Send to: the friend who always says it",
+  "In this town, you must finish every fight before dinner (one table has been set for twenty years). Send to: brother or sister",
+  "In this town, nobody is allowed to ask for help (so everybody pretends to drop things). Send to: the one who never asks",
+  "In this town, you only get one song your whole life (grandma and grandpa picked the same one). Send to: the one who sings it",
+  "In this town, nobody is allowed to keep a present (one gift has gone around for sixty years). Send to: the best gift giver",
+  "In this town, you only get one photo (my mom is not in ours). Send to: mom",
+  "In this town, nobody is allowed to be last (so every line is a circle). Send to: the slow friend",
+  "In this town, you are as tall as the nicest thing you did today (the giant never says what he did). Send to: somebody kind",
+  "In this town, dogs vote and people do not",
+  "Two parts: In this town, your name changes every morning (Part 2: one person kept theirs)",
+  "MIND BENDER: I found a model of our town in the attic, with a tiny me looking into a tiny attic (then the roof above me opened)",
+  "MIND BENDER: This story happens backwards: first he says goodbye, last he meets her, and only then we see why he left",
+  "MIND BENDER: Everybody in town forgets one day a year, the same day, and I filmed it (the video shows us agreeing to forget)",
+  "MIND BENDER: One minute in the cellar is one year upstairs, and I only went down to get the cake for her birthday"
+ ],
+ "claims": {
+  "age1": "2026-12-20T15:09:08.150254"
+ },
+ "parked_ideas": [
   "SPOOKY: Every night at 3 the town bell rings once more than it should",
   "Two parts: In this school, the floor is lava every Tuesday (the janitor is never burned. Part 2: why)",
   "SPOOKY: The ice cream truck comes at midnight and only sells one flavor",
-  "In this town, dogs vote and people do not",
   "SPOOKY two parts: My night light has been unplugged for a year (Part 2: what has been keeping it on)",
   "SPOOKY two parts: The school bus came early, and everybody on it was asleep (Part 2: the driver asks for my stop)",
-  "Two parts: In this town, your name changes every morning (Part 2: one person kept theirs)",
   "SPOOKY two parts: There is a phone in our wall that rings only for me (Part 2: the caller is me, older, and he wants one favor)",
   "Two parts: The moon is late (Part 2: I go up to wake it)",
   "Two parts: My goldfish can tell the future but only boring parts (Part 2: the one that was not boring)",
   "In this town, everybody is born old and gets younger (my baby brother is ninety)",
   "SPOOKY two parts: Every photo of our town has the same man in the back (Part 2: he is the one taking care of us)",
   "Two parts: The tooth fairy left a bill (Part 2: I went to her office to complain)",
-  "MIND BENDER: I found a model of our town in the attic, with a tiny me looking into a tiny attic (then the roof above me opened)",
-  "MIND BENDER: This story happens backwards: first he says goodbye, last he meets her, and only then we see why he left",
-  "MIND BENDER: Everybody in town forgets one day a year, the same day, and I filmed it (the video shows us agreeing to forget)",
   "MIND BENDER two parts: There are two of me and we take turns being awake (Part 2: neither of us is the first one)",
-  "MIND BENDER: One minute in the cellar is one year upstairs, and I only went down to get the cake for her birthday",
   "SPOOKY two parts: Our elevator has a button with no number (Part 2: where it goes)",
   "SLOW BURN three parts: The phone says somebody will knock at nine, and it is eight fifty (one minute at a time, Part 3: who was calling)",
   "SLOW BURN three parts: One more stair goes down into our basement every night (Part 3: the bottom, and who is building it up)",
   "SLOW BURN two parts: Everybody in town got a letter that says do not read this until Sunday, and one person did"
- ],
- "claims": {
-  "age1": "2026-12-20T15:09:08.150254"
- }
+ ]
 }

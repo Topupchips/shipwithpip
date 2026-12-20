@@ -34,6 +34,7 @@ const sit=p=>{p.u.LL.rotation.x=p.u.RL.rotation.x=-1.45;p.u.LL.k.rotation.x=p.u.
 const wagon=(x,z,ry,full=1)=>{wag.visible=true;wag.position.set(x,0,z);wag.rotation.y=ry;wl.visible=!!full;cov.visible=!full};
 const hold=(p,x,y,z,s=1)=>{cone.visible=true;cone.position.set(x,y,z);cone.scale.setScalar(s)};
 const nite=(x,y,z,i=16)=>{L.night(.42);L.lamp.position.set(x,y,z);L.lamp.intensity=i};
+L.follow('m_end');
 return{
 m_rule(q,U,D){stall.visible=true;stall.position.set(0,0,-.6);put(P.ven,.75,-1.4,{f:U>1.3?'shock':'ask',ry:-.35,p:'ear',lean:.12});put(K,-.75,.55,{s:.85,ry:.75,f:U>.9?'worry':'smug',p:'gasp',talk:1,look:1});say('PSST...',-.5,3.15,.6,-1,1);hold(0,.95,1.55,-.35,1.1);cam(lp(-.5,.1,sm(U/D)),2.1,lp(6.9,6.3,sm(U/D)),0,1.75,-.3);light(0,-.5,7)},
 m_cone(q,U,D){const a=U>q;stall.visible=true;stall.position.set(0,0,-.8);put(P.ven,.8,-1.6,{f:a?'joy':'happy',ry:-.2,p:a?'up':'chin'});put(K,-.4,.7,{s:.85,ry:.12,f:a?'joy':'worry',p:a?'wave':'plead',talk:U<q,react:q});if(a)hold(K,.55,lp(1.5,1.75,spring(U-q,14,8)),1.0,1.25);say('I ATE THE COOKIE.',-.2,3.5,.6,.3,.85,q);cam(lp(.3,.1,sm(U/D)),2.1,lp(6.4,5.9,sm(U/D)),0,1.9,-.2);light(0,-.5,7)},

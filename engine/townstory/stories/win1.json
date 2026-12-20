@@ -1,5 +1,5 @@
 {"id":"win1","title":"In this town, nobody is allowed to win","voice":"af_heart","speed":1.1,"song":true,
- "caption":"In this town, nobody is allowed to win. Who would still play with you if you won every time?","tags":["storytime","animation","wholesome","shipwithpip"],
+ "caption":"In this town, nobody is allowed to win. Send this to the person who never lets you win.","tags":["storytime","animation","wholesome","shipwithpip"],
  "score":[["groove","g_rule","g_chair"],["tense","g_door","g_baby"],["tense","g_won","g_alone"],["groove","g_race","g_race"],["groove","g_again","g_end"]],
  "takes":[
  [{"s":"g_rule","t":"In this town, nobody is allowed to win.","tail":0.7,"sfx":[["squeak",0.15]]},
