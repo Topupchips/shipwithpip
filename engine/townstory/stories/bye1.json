@@ -1,0 +1,17 @@
+{"id":"bye1","title":"In this town, nobody is allowed to say goodbye","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, nobody is allowed to say goodbye. Send this to the person who takes an hour to leave.","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","b_rule","b_mail"],["groove","b_mayor","b_phone"],["tense","b_ask","b_old"],["groove","b_now","b_end"]],
+ "takes":[
+ [{"s":"b_rule","t":"In this town, nobody is allowed to say goodbye.","tail":0.8,"sfx":[["thud","e+0.0"]]},
+  {"s":"b_gran","t":"So my grandma has been leaving our house since Sunday.","tail":0.8,"sfx":[["click",0.6],["click",1.2],["click",1.8],["click",2.4],["ding","e+0.1"]]}],
+ [{"s":"b_sleep","t":"My friend came for one sleepover. In June.","tail":1.0,"sfx":[["whoosh","e-0.3"],["ding","e+0.2"]]},
+  {"s":"b_mail","t":"And the mail man just backs away, very slowly.","tail":0.8,"sfx":[["step",0.8],["step",1.6],["step",2.4],["step",3.2]]}],
+ [{"s":"b_mayor","t":"Our mayor's speech started in the spring.","tail":0.9,"sfx":[["crickets","e-0.2"]]},
+  {"s":"b_phone","t":"And phone calls never end. Dad just sleeps on them.","tail":0.9,"sfx":[["boing","e+0.0"]]}],
+ [{"s":"b_ask","t":"One night, I asked grandma, do you even want to go?","tail":0.6},
+  {"s":"b_idea","t":"She smiled. She said, this rule was my idea.","tail":0.9,"sfx":[["holy","e-0.3"]]},
+  {"s":"b_old","t":"Long ago, her kids grew up and stopped visiting.","tail":1.0,"sfx":[["crickets",0.4]]}],
+ [{"s":"b_now","t":"Now nobody can leave. So nobody is ever alone.","tail":0.8,"sfx":[["cheer",0.9]]},
+  {"s":"b_room","t":"So I gave her my room.","tail":0.8,"sfx":[["pop","e+0.0"]]},
+  {"s":"b_end","t":"I sleep by the front door now. In case she tries to leave.","tail":2.0,"sfx":[["boing","e+0.3"]]}]
+ ]}
