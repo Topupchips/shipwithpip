@@ -13,5 +13,5 @@
   {"s":"b_old","t":"Long ago, her kids grew up and stopped visiting.","tail":1.0,"sfx":[["crickets",0.4]]}],
  [{"s":"b_now","t":"Now nobody can leave. So nobody is ever alone.","tail":0.8,"sfx":[["cheer",0.9]]},
   {"s":"b_room","t":"So I gave her my room.","tail":0.8,"sfx":[["pop","e+0.0"]]},
-  {"s":"b_end","t":"I sleep by the front door now. In case she tries to leave.","tail":2.0,"sfx":[["boing","e+0.3"]]}]
+  {"s":"b_end","t":"I sleep by the front door now. In case she wants to leave.","tail":2.0,"sfx":[["boing","e+0.3"]]}]
  ]}
