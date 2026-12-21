@@ -1,0 +1,18 @@
+{"id":"hug1","title":"In this town, you only get one hug a year","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, you only get one hug a year. Send this to your dad.","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","h_rule","h_mayor"],["tense","h_dad","h_gave"],["groove","h_sorry","h_end"]],
+ "takes":[
+ [{"s":"h_rule","t":"In this town, you only get one hug a year.","tail":0.9,"sfx":[["pop","e+0.0"]]},
+  {"s":"h_jan","t":"Most people use theirs at midnight, on January first.","tail":0.7,"sfx":[["cheer","e-0.4"]]},
+  {"s":"h_wave","t":"Then it is a very long year of waving.","tail":1.0,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"h_gran","t":"Grandma uses hers on whoever comes through the door first.","tail":1.1,"sfx":[["click","e+0.0"],["boing","e+0.4"]]},
+  {"s":"h_mayor","t":"The mayor is saving his for when he wins.","tail":0.4},
+  {"s":"h_lose","t":"He has not won.","tail":0.9,"sfx":[["wah","e+0.1"]]}],
+ [{"s":"h_dad","t":"But in December, my dad still had his.","tail":0.6,"sfx":[["ding","e+0.0"]]},
+  {"s":"h_door","t":"I knew it was for me. So I waited.","tail":0.8,"sfx":[["crickets","e+0.0"]]},
+  {"s":"h_bus","t":"Then at the bus stop, a man sat crying, all alone.","tail":0.8},
+  {"s":"h_gave","t":"My dad walked over, and gave it to him.","tail":1.2,"sfx":[["heart","e+0.0"]]}],
+ [{"s":"h_sorry","t":"At home he said, sorry. I have none left for you.","tail":0.7},
+  {"s":"h_mine","t":"That is okay. I saved mine all year, for you.","tail":1.1,"sfx":[["holy","e+0.0"],["cheer","e+0.5"]]},
+  {"s":"h_end","t":"So now we wave until January. We are very good at it.","tail":2.0,"sfx":[["boing","e+0.3"]]}]
+ ]}
