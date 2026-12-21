@@ -1,0 +1,19 @@
+{"id":"early1","title":"In this town, nobody is allowed to be early","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, nobody is allowed to be early. Send this to the friend who is always late.","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","e_rule","e_party"],["groove","e_theo","e_late"],["tense","e_ask","e_foot"],["groove","e_mo","e_end"]],
+ "takes":[
+ [{"s":"e_rule","t":"In this town, nobody is allowed to be early.","tail":0.8,"sfx":[["step",0.3],["step",0.7],["thud","e+0.0"]]},
+  {"s":"e_mail","t":"So the mail man hides in a bush until nine.","tail":0.8,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"e_teach","t":"My teacher waits outside her own school.","tail":0.8,"sfx":[["step",0.6],["step",1.4],["step",2.2]]},
+  {"s":"e_party","t":"Every guest at my party came early. So it was outside.","tail":0.9,"sfx":[["boing","e+0.1"]]}],
+ [{"s":"e_theo","t":"But one boy, Sam, is early every single day.","tail":0.7,"sfx":[["click",0.8],["click",1.5],["click",2.2],["ding","e+0.1"]]},
+  {"s":"e_snow","t":"He waits by the gate. In the rain. In the snow.","tail":0.8,"sfx":[["whoosh",0.6]]},
+  {"s":"e_late","t":"And his best friend Mo is late every single day.","tail":0.8,"sfx":[["step",0.4],["step",0.9],["step",1.4],["step",1.9]]}],
+ [{"s":"e_ask","t":"One morning, I asked Sam, why come so early?","tail":0.6},
+  {"s":"e_door","t":"He said, the gate only stays open one minute.","tail":0.8,"sfx":[["click","e-0.6"],["thud","e+0.2"]]},
+  {"s":"e_foot","t":"So every day, he holds it open with his foot.","tail":0.9,"sfx":[["squeak",0.8],["squeak",1.8]]}],
+ [{"s":"e_mo","t":"Mo has never missed a day.","tail":0.6,"sfx":[["step",0.3],["step",0.8],["step",1.3]]},
+  {"s":"e_slow","t":"He thinks the gate is just slow.","tail":0.9,"sfx":[["holy","e-0.2"]]},
+  {"s":"e_now","t":"So now, I come early too.","tail":0.6,"sfx":[["step",0.4],["step",0.9]]},
+  {"s":"e_end","t":"Somebody has to bring Sam breakfast.","tail":2.0,"sfx":[["pop","e-0.4"],["cheer","e+0.2"]]}]
+ ]}
