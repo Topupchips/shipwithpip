@@ -1,0 +1,19 @@
+{"id":"pizza1","title":"In this town, every pizza must be cut so it is fair","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, every pizza must be cut so it is fair. Three people share one pizza. What do we call each slice? Send this to your grandma.","tags":["learnmath","storytime","animation","shipwithpip"],
+ "score":[["groove","z_rule","z_small"],["tense","z_bea","z_cut"],["groove","z_tiny","z_end"]],
+ "takes":[
+ [{"s":"z_rule","t":"In this town, every pizza must be cut so it is fair.","tail":0.4,"sfx":[["pop",0.3]]},
+  {"s":"z_mayor","t":"The mayor checks every slice. He brings a ruler.","tail":0.7,"sfx":[["squeak","e+0.1"]]}],
+ [{"s":"z_two","t":"Two people, two pieces. Each one gets one half.","tail":0.7,"sfx":[["click",0.4],["ding","e+0.05"]]},
+  {"s":"z_four","t":"Two more come. Cut again. Now each gets one quarter.","tail":0.7,"sfx":[["step",0.3],["step",0.6],["click","e-0.6"],["ding","e+0.05"]]},
+  {"s":"z_eight","t":"Eight people? Cut again. Each slice is one eighth.","tail":0.7,"sfx":[["click","e-0.7"],["ding","e+0.05"]]},
+  {"s":"z_small","t":"More people means smaller slices.","tail":0.9,"sfx":[["boing","e+0.0"]]}],
+ [{"s":"z_bea","t":"But Grandma Bea always eats alone. Her pizza is one whole.","tail":0.8,"sfx":[["crickets","e-0.2"]]},
+  {"s":"z_chairs","t":"Nobody to share with. She keeps the chairs anyway.","tail":0.9}],
+ [{"s":"z_knock","t":"So one night, seven of us knocked on her door.","tail":0.6,"sfx":[["knock",0.2],["knock",0.5],["step","e-0.3"],["step","e+0.0"]]},
+  {"s":"z_cut","t":"Eight people. She cut her pizza into eighths.","tail":0.8,"sfx":[["click","e-0.5"],["ding","e+0.05"]]}],
+ [{"s":"z_tiny","t":"Her slice was the smallest she ever had.","tail":0.8},
+  {"s":"z_big","t":"She said it was the biggest dinner of her life.","tail":0.9,"sfx":[["heart","e+0.0"],["cheer","e+0.2"]]},
+  {"s":"z_wide","t":"The slices got smaller. The table got bigger.","tail":1.0,"sfx":[["holy","e+0.0"]]}],
+ [{"s":"z_end","t":"Tomorrow, three of us are coming. What do we call each slice?","tail":2.0,"sfx":[["pop","e+0.4"]]}]
+ ]}
