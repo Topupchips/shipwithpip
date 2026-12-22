@@ -1,0 +1,18 @@
+{"id":"photo1","title":"In this town, you only get one photo in your whole life","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, you only get one photo in your whole life. Send this to your mom.","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","p_rule","p_quiet"],["groove","p_gran","p_mom"],["tense","p_found","p_held"],["groove","p_day","p_end"]],
+ "takes":[
+ [{"s":"p_rule","t":"In this town, you only get one photo in your whole life.","at":-0.6,"tail":0.8,"sfx":[["click","q"],["pop","q+0.1"]]},
+  {"s":"p_best","t":"So everybody saves it for their best day ever.","tail":0.7,"sfx":[["crickets","e+0.0"]]}],
+ [{"s":"p_teach","t":"My teacher took hers the day our class was quiet.","tail":0.5,"sfx":[["click","e+0.0"]]},
+  {"s":"p_quiet","t":"It was one second long.","tail":1.0,"sfx":[["boing","e-0.6"],["cheer","e-0.4"]]}],
+ [{"s":"p_gran","t":"Grandma took hers at nineteen. She shows it to everybody.","tail":0.8,"sfx":[["ding","e+0.0"]]},
+  {"s":"p_mayor","t":"The mayor is still waiting for a better day.","tail":1.0,"sfx":[["crickets","e-0.3"]]}],
+ [{"s":"p_wall","t":"Ours is on our wall. Me, my dad, and my sister.","tail":0.6,"sfx":[["pop","e-0.4"]]},
+  {"s":"p_mom","t":"But never my mom. I thought she just did not like photos.","tail":0.8}],
+ [{"s":"p_found","t":"Then I found her old camera. It said zero.","tail":1.0,"sfx":[["thud","e-0.5"]]},
+  {"s":"p_held","t":"She was never missing. She was the one holding the camera.","tail":1.1,"sfx":[["heart","e+0.0"]]}],
+ [{"s":"p_day","t":"She picked the day we laughed so hard, we fell over.","tail":0.8,"sfx":[["bump","e-0.2"],["cheer","e+0.0"]]},
+  {"s":"p_mine","t":"So today, I used mine.","tail":0.9,"sfx":[["click","e+0.2"],["holy","e+0.35"]]},
+  {"s":"p_end","t":"It is just her, laughing. I will never need another one.","tail":2.0,"sfx":[["cheer","e+0.2"]]}]
+ ]}
