@@ -1,0 +1,19 @@
+{"id":"bake1","title":"In this town, the bakery only counts what is gone","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, the bakery only counts what is gone. Today the sign says eight. How many cakes are left? Send this to the person who taught you to cook.","tags":["learnmath","storytime","animation","shipwithpip"],
+ "score":[["groove","c_rule","c_four"],["tense","c_early","c_baker"],["groove","c_pell","c_end"]],
+ "takes":[
+ [{"s":"c_rule","t":"In this town, the bakery only counts what is gone.","tail":0.5,"sfx":[["pop",1.3],["ding",1.45]]},
+  {"s":"c_ten","t":"Every morning, she bakes ten cakes.","tail":0.6,"sfx":[["ding","e-0.3"]]}],
+ [{"s":"c_mail","t":"The mail man takes three. The sign says, gone, three.","tail":0.6,"sfx":[["pop",0.5],["pop",0.85],["pop",1.2]]},
+  {"s":"c_seven","t":"Ten take away three. Seven are left.","tail":0.6,"sfx":[["ding","e+0.05"]]}],
+ [{"s":"c_mayor","t":"The mayor takes six, for his party.","tail":0.6,"sfx":[["pop",0.3],["pop",0.55],["pop",0.8],["pop",1.05],["pop",1.3],["pop",1.55],["boing","e+0.1"]]},
+  {"s":"c_four","t":"Ten take away six. Four are left.","tail":0.6,"sfx":[["ding","e+0.05"]]}],
+ [{"s":"c_early","t":"But every morning, one cake is gone before she opens.","tail":0.6,"sfx":[["crickets","e-0.3"]]},
+  {"s":"c_nine","t":"Ten take away one is nine. But who took it?","tail":0.7,"sfx":[["ding","e-0.6"]]}],
+ [{"s":"c_hide","t":"So one night, I hid under the counter.","tail":0.6,"sfx":[["creak",0.2]]},
+  {"s":"c_baker","t":"It was the baker. She took it herself.","tail":0.6,"sfx":[["step",0.2],["step",0.6],["heart","e+0.0"]]}],
+ [{"s":"c_pell","t":"She walked it to old Mister Pell. He lives alone.","tail":0.7,"sfx":[["step",0.3],["step",0.7],["step",1.1]]},
+  {"s":"c_taught","t":"He was the baker before her. He taught her to make ten.","tail":0.7,"sfx":[["holy","e-0.4"]]}],
+ [{"s":"c_home","t":"She says, that cake is not gone. It went home.","tail":0.7,"sfx":[["pop","e+0.0"],["cheer","e+0.3"]]},
+  {"s":"c_end","t":"Today the sign says, gone, eight. So how many are left?","tail":2.0,"sfx":[["pop","e+0.4"]]}]
+ ]}
