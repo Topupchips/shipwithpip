@@ -1,0 +1,21 @@
+{"id":"twins1","title":"In this town, everybody has a twin","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, everybody has a twin. Eight kids came, all with twins. How many? Send this to your twin, or the friend who feels like one.","tags":["learnmath","storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","t_rule","t_odd"],["tense","t_pic","t_none"],["groove","t_timer","t_end"]],
+ "takes":[
+ [{"s":"t_rule","t":"In this town, everybody has a twin.","tail":0.5,"sfx":[["pop",0.2],["pop",0.5],["pop",0.8],["pop",1.1]]},
+  {"s":"t_mayor","t":"Even the mayor. Both of him.","tail":0.8,"sfx":[["boing","e+0.0"],["boing","e+0.25"]]}],
+ [{"s":"t_six","t":"My class has six kids, and six twins.","tail":0.4,"sfx":[["pop",1.2],["pop",1.5],["pop",1.8],["pop",2.1],["pop",2.4],["pop",2.7]]},
+  {"s":"t_twelve","t":"Six and six is twelve.","tail":0.8,"sfx":[["ding","e+0.05"]]},
+  {"s":"t_band","t":"The band is four, and four more. Eight.","tail":0.8,"sfx":[["boing",1.4],["boing",1.7],["ding","e+0.05"]]}],
+ [{"s":"t_nell","t":"But Nell has no twin. Just one Nell.","tail":0.8,"sfx":[["crickets","e-0.2"]]},
+  {"s":"t_odd","t":"Twelve and Nell is thirteen. An odd number.","tail":0.8,"sfx":[["boing",1.5],["wah","e+0.05"]]}],
+ [{"s":"t_pic","t":"And here, every class picture must come in doubles.","tail":0.6,"sfx":[["click","e-0.2"]]},
+  {"s":"t_out","t":"So every year, Nell steps out. She smiles anyway.","tail":0.8,"sfx":[["step",0.6],["step",1.0],["step",1.4]]},
+  {"s":"t_mo","t":"She stands with old Mo, who takes the picture.","tail":0.7,"sfx":[["click","e+0.1"]]},
+  {"s":"t_saw","t":"This year, I noticed. Mo is in no pictures.","tail":0.8,"sfx":[["thud","e-0.1"]]},
+  {"s":"t_none","t":"Mo has no twin either. Nobody ever counted him.","tail":1.1,"sfx":[["heart","e-0.2"]]}],
+ [{"s":"t_timer","t":"So Nell set the timer, and pulled Mo in.","tail":0.5,"sfx":[["click",0.9],["whoosh",1.6],["whoosh",2.1]]},
+  {"s":"t_fourteen","t":"Two rows of seven. Seven and seven is fourteen.","tail":0.9,"sfx":[["boing",1.1],["boing",1.5],["ding","e+0.05"],["click","e+0.4"],["cheer","e+0.5"]]},
+  {"s":"t_hug","t":"His first picture ever. He keeps it in his hat.","tail":1.0,"sfx":[["heart","e-0.3"]]}],
+ [{"s":"t_end","t":"Eight kids came to my party, all with twins. How many?","tail":2.0,"sfx":[["pop","e+0.4"]]}]
+ ]}

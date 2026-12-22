@@ -1,0 +1,45 @@
+/* LEARNING story: doubles. Everybody has a twin, so groups come as n + n. Twelve plus Nell is odd; Nell plus Mo makes seven and seven. */
+import lib from './lib.js';
+export default X=>{const L=lib(X),{T,S,P,K,defs,box,grp,shape,textTex,put,cam,light,say,sm,lp,sn,spring,town,school}=X,PI=Math.PI,abs=Math.abs,{sph,cyl}=L;
+const W=0xeceef4,Yl='#ffd928',Bl='#7fd4ff',Wh='#ffffff',Gr='#8dffb0',Rd='#ff6b5e';
+const CLS=['kid','a','b','c','d','e'],BAND=['x1','x2','x3','teacher'],PARTY=['kid','a','b','c','d','e','x1','x2'];
+for(const k of[...CLS,...BAND,'mayor'])L.add(k+'2',{...defs[k]});
+L.add('nell',{skin:0xffdbb8,shirt:0xffc629,pants:0x3b5ba8,hair:0xc9552f,long:1});
+L.add('mo',{skin:0xf5bd96,shirt:0x6b4a35,pants:0x434a64,hair:W,sf:'gl'});{const g=grp(P.mo.u.hd);g.position.set(0,.14,.36);box(g,.66,.2,.16,W,0,-.02,0,.07)}
+const moHat=L.hat(P.mo.u.hat,0x34324a,0xea3a30);
+const T2=k=>P[k+'2'];
+/* world: lawn, a bench for the back row, Mo's camera on legs */
+const world=()=>{town.visible=school.visible=false;L.lawn.visible=true};
+const bench=L.G();box(bench,5.2,.35,.7,0xc98646,0,.17,0,.05);
+const camr=L.G();box(camr,.62,.46,.42,0x25222f,0,1.55,0,.08);{const l=cyl(camr,.13,.15,.3,0x4a5068,0,1.55,.32);l.rotation.x=PI/2}sph(camr,.07,0xffffff,.18,1.86,0);for(const [x,z] of[[-.3,-.2],[.3,-.2],[0,.3]]){const g=box(camr,.07,1.4,.07,0x8a5432,x*.55,.68,z*.55,.02);g.rotation.set(z*.35,0,-x*.35)}
+const flashL=sph(camr,.12,0,-.18,1.9,.1);flashL.material=L.glow(0xfff6c8);
+const photo=L.G();box(photo,.62,.48,.04,0xffffff,0,0,0,.02);X.plane(photo,.52,.38,textTex('','#7fd4ff','#ffffff',100,80,40),0,0,.025);for(let i=0;i<7;i++){sph(photo,.03,0xffcb9c,-.21+i*.07,.05,.03);sph(photo,.03,0xffcb9c,-.21+i*.07,-.08,.03)}
+/* one row of people, each twin right beside the other */
+const row=(ks,x0,z,g=.58,o={},beats=null,U=0)=>ks.forEach((k,i)=>{const t=beats?beats[i]:-1;const k2=beats?Math.max(.01,spring(U-t,17,9)):1;put(P[k],x0+(i-(ks.length-1)/2)*g,z,{s:.62*(o.pop&&o.pop(i)?k2:1),f:o.f||'happy',p:o.p||'idle',y:o.y||0,ry:o.ry||0,walk:o.walk||0,jump:o.jump?abs(sn(X.GT*8+i))*.12:0,look:o.look||0})});
+const pairs=ks=>ks.flatMap(k=>[k,k+'2']);
+const hopK=(U,t)=>U>t&&U<t+.45?sn(PI*(U-t)/.45)*.5:0;
+const view=(U,D,y=3.2,z0=10.2,z1=9.4,lz=-.4,x=0)=>{cam(lp(x-.3,x+.2,sm(U/D)),y,lp(z0,z1,sm(U/D)),x,1.0,lz);light(0,-1,9)};
+const camAt=(x,z,ry=0)=>{camr.visible=true;camr.position.set(x,0,z);camr.rotation.y=ry};
+/* class picture spot: two rows on and in front of the bench */
+const picRows=(front,back,o={},bF=null,bB=null,U=0)=>{bench.visible=true;bench.position.set(0,0,-1.6);front.forEach((k,i)=>{const t=bF?bF[i]:1e9;put(P[k],(i-(front.length-1)/2)*.62,-.7,{s:.62,y:hopK(U,t),f:U>t?'joy':(o.f||'happy'),p:U>t?'up':(o.p||'idle'),look:o.look||0})});back.forEach((k,i)=>{const t=bB?bB[i]:1e9;put(P[k],(i-(back.length-1)/2)*.62,-1.6,{s:.62,y:.35+hopK(U,t),f:U>t?'joy':(o.f||'happy'),p:U>t?'up':(o.p||'idle'),look:o.look||0})})};
+const F12=pairs(['kid','a','b']),B12=pairs(['c','d','e']);
+const or=L.onreset;L.onreset=()=>{or&&or();flashL.visible=false;moHat.position.y=0};
+L.follow('t_end');
+return{
+t_rule(q,U,D){world();const ks=pairs(['kid','a','b','c','d']);ks.forEach((k,i)=>{const pr=Math.floor(i/2),x=(pr-2)*1.2+(i%2?.3:-.3);put(P[k],x,0,{s:.62,f:'joy',p:sn(X.GT*4+pr)>0?'wave':'up',ry:i%2?-.12:.12,jump:abs(sn(X.GT*6+pr))*.1})});L.board([['1',Yl],['+',Wh],['1',Yl]],spring(U-.3,14,9),150);view(U,D,3.4,11.8,11.0,-.2)},
+t_mayor(q,U,D){world();const b=U>D-1.0;put(P.mayor,-.48,1.2,{s:.9,f:'smug',p:b?'hips':'idle',ry:.18});put(T2('mayor'),.48,1.2,{s:.9,f:'smug',p:b?'hips':'idle',ry:-.18});cam(lp(-.2,.1,sm(U/D)),2.3,lp(7.8,7.0,sm(U/D)),0,1.7,1.2);light(0,0,6)},
+t_six(q,U,D){world();const ks=pairs(CLS),b=[1.2,1.5,1.8,2.1,2.4,2.7];row(ks,0,0,.58,{pop:i=>i%2==1},ks.map((k,i)=>i%2?b[(i-1)/2]:-1),U);L.board(U>2.8?[['6',Bl],['+',Wh],['6',Yl],['= ?',Wh]]:[['6',Bl]],spring(U-.3,14,9),140);view(U,D,3.0,9.4,8.8,0)},
+t_twelve(q,U,D){world();const ks=pairs(CLS),e=D-.86;ks.forEach((k,i)=>put(P[k],(i-5.5)*.58,0,{s:.62,f:U>e?'joy':'happy',p:U>e?'up':'idle',jump:U>e?abs(sn(X.GT*8+i))*.12:0}));L.board(U>e-.2?[['6',Bl],['+',Wh],['6',Yl],['=',Wh],['12',Gr]]:[['6',Bl],['+',Wh],['6',Yl],['= ?',Wh]],U>e-.2?1+.15*Math.exp(-(U-e+.2)*6):1,140);view(U,D,3.0,8.8,8.6,0)},
+t_band(q,U,D){world();const ks=pairs(BAND),e=D-.86;ks.forEach((k,i)=>{const sh=i%2==1,t=sh?1.4+((i-1)/2)*.3:-1,k2=sh?Math.max(.01,spring(U-t,17,9)):1;put(P[k],(i-3.5)*.66,.3,{s:.62*k2,f:'joy',p:sn(X.GT*7+i)>0?'up':'fists',jump:abs(sn(X.GT*7))*.1});L.stack(P[k].u.hat,1,{o:Math.floor(i/2)*2})});L.board(U>e-.2?[['4',Bl],['+',Wh],['4',Yl],['=',Wh],['8',Gr]]:[['4',Bl],['+',Wh],['4',Yl],['= ?',Wh]],spring(U-.4,14,9),140);view(U,D,2.9,8.0,7.4,0)},
+t_nell(q,U,D){world();put(P.nell,0,1.4,{s:.9,f:U>D*.5?'flat':'happy',p:U>D*.5?'shrug':'idle'});for(const[k,x,z] of[['c',-2.4,-1.2],['d',2.4,-1.2]]){put(P[k],x-.31,z,{s:.75,f:'joy',ry:.3});put(T2(k),x+.31,z,{s:.75,f:'joy',ry:-.3})}cam(lp(.15,-.1,sm(U/D)),2.1,lp(6.4,5.4,sm(U/D)),0,1.5,0);light(0,0,7)},
+t_odd(q,U,D){world();const ks=[...pairs(CLS),'nell'],e=D-.86,t=1.5;ks.forEach((k,i)=>{const nl=k=='nell';put(P[k],(i-6)*.56,0,{s:.62,f:nl?(U>e?'worry':'happy'):'happy',y:nl?hopK(U,t):0,p:nl&&U>t&&U<t+.5?'up':'idle',look:U>e&&!nl?1:0})});L.board(U>e-.1?[['13',Rd],['is',Wh],['odd',Rd]]:U>t?[['12',Bl],['+',Wh],['1',Yl],['=',Wh],['13',Rd]]:[['12',Bl],['+',Wh],['1',Yl]],spring(U-.3,14,9),130);view(U,D,3.0,9.2,8.8,0)},
+t_pic(q,U,D){world();picRows([...F12,'nell'],B12,{f:'happy'});camAt(.2,3.2,PI);put(P.mo,.2,3.9,{s:.62,ry:PI});L.board([['6',Bl],['+',Wh],['6',Yl],['+',Wh],['1',Rd],['= ?',Wh]],spring(U-.5,14,9),120);cam(lp(2.4,1.8,sm(U/D)),5.6,lp(9.8,9.2,sm(U/D)),0,.9,-1.2);light(0,-1,9)},
+t_out(q,U,D){world();const h=sm((U-.5)/1.4);picRows(F12,B12,{f:U>2?'worry':'happy',look:U>1.4?1:0});camAt(.2,3.2,PI);put(P.mo,.2,3.9,{s:.62,ry:PI});const nx=lp(3.4,1.1,h),nz=lp(-.7,3.7,h);put(P.nell,nx,nz,{s:.62,ry:h>0&&h<1?2.6:0,walk:h>0&&h<1?10:0,f:'happy',p:h>=1?'wave':'idle'});L.board([['12',Gr],['is',Wh],['even',Gr]],spring(U-2.0,14,9),120);cam(lp(2.4,2.0,sm(U/D)),5.6,lp(9.8,9.2,sm(U/D)),.6,.9,-.6);light(0,0,10)},
+t_mo(q,U,D){world();camAt(-.45,1.1,-.25);flashL.visible=U>D-.9&&U<D-.7;put(P.mo,-.6,1.9,{s:.9,ry:.35,f:'happy',p:'idle',lean:.15});put(P.nell,.75,1.6,{s:.88,ry:-.3,f:'happy',p:'wave'});cam(lp(-.1,.15,sm(U/D)),2.1,lp(6.4,5.6,sm(U/D)),0,1.5,.6);light(0,1,7)},
+t_saw(q,U,D){world();const a=U>D*.45;put(K,-.35,1.6,{s:.9,f:a?'shock':'ask',p:a?'gasp':'chin',ry:.2});put(T2('kid'),.45,1.4,{s:.9,f:a?'shock':'happy',p:a?'gasp':'idle',ry:-.2,look:a?-1:0});camAt(-2.6,-1.6,.4);put(P.mo,-2.6,-2.3,{s:.62,ry:.4});cam(lp(.2,0,sm(U/D)),2.1,lp(6.0,5.0,sm(U/D)),0,1.6,.6);light(0,0,8)},
+t_none(q,U,D){world();put(P.mo,0,1.3,{s:.95,f:'flat',p:'idle',hy:.1});put(P.nell,1.0,1.7,{s:.82,f:'worry',p:'idle',ry:-.5,look:-1});for(const[k,x] of[['a',-2.6],['b',-1.9]]){put(P[k],x,-2.4,{s:.7,f:'joy',ry:.3})}cam(lp(.1,-.05,sm(U/D)),2.0,lp(5.8,4.6,sm(U/D)),.2,1.5,.6);light(0,0,7)},
+t_timer(q,U,D){world();picRows(F12,B12,{f:'happy'});camAt(.2,3.2,PI);const t0=1.1,h=sm((U-t0)/1.3);put(P.nell,lp(.9,3.7,h),lp(3.7,-.7,h),{s:.62,ry:h<=0?2.8:(h<1?-2.6:0),walk:h>0&&h<1?11:0,f:'joy',p:U<t0?'point':'idle'});put(P.mo,lp(.2,3.7,sm((U-t0-.15)/1.3))+(h>0&&h<1?-.4:0),lp(3.9,-1.6,sm((U-t0-.15)/1.3)),{s:.62,y:sm((U-t0-.6)/.8)*.35,ry:h<=0?PI:(h<1?-2.6:0),walk:h>0&&h<1?11:0,f:h>0?'shock':'happy',p:h>0&&h<1?'fly':'idle'});cam(lp(2.0,1.5,sm(U/D)),3.4,lp(9.2,8.6,sm(U/D)),.6,1.0,.2);light(0,0,10)},
+t_fourteen(q,U,D){world();bench.visible=true;bench.position.set(0,0,-1.6);bench.scale.x=1.2;const F=[...F12,'nell'],B=[...B12,'mo'],e=D-.96,bF=F.map(()=>1.0),bB=B.map(()=>1.4);const ok=U>e;F.forEach((k,i)=>put(P[k],(i-3)*.62,-.7,{s:.62,y:hopK(U,bF[i]),f:ok||U>bF[i]?'joy':'happy',p:ok?'up':'idle'}));B.forEach((k,i)=>put(P[k],(i-3)*.62,-1.6,{s:.62,y:.35+hopK(U,bB[i]),f:ok||U>bB[i]?'joy':'happy',p:ok?'up':'idle'}));camAt(0,3.4,PI);camr.visible=false;flashL.visible=false;if(U>e+.4&&U<e+.6)L.dim(2.2);L.board(U>e-.2?[['7',Bl],['+',Wh],['7',Yl],['=',Wh],['14',Gr]]:U>1.4?[['7',Bl],['+',Wh],['7',Yl],['= ?',Wh]]:[['7',Bl]],U>e-.2?1+.15*Math.exp(-(U-e+.2)*6):spring(U-.3,14,9),140);view(U,D,3.4,8.6,8.0,-1.0)},
+t_hug(q,U,D){world();put(P.mo,-.1,1.5,{s:1.0,f:'joy',p:'plead'});P.mo.u.RA.rotation.set(-1.1,0,0);P.mo.u.LA.rotation.set(-1.1,0,0);P.mo.u.RA.e.rotation.set(0,0,0);P.mo.u.LA.e.rotation.set(0,0,0);const u=sm((U-D*.55)/.9);moHat.position.y=sn(PI*u)*.45;photo.visible=u<.6;photo.position.set(lp(-.85,-.1,u),lp(1.0,2.9,u),lp(2.25,1.5,u));photo.rotation.x=-.15-u*.6;photo.scale.setScalar(lp(1,.6,u));put(P.nell,1.2,1.8,{s:.82,f:'joy',p:'up',ry:-.45,jump:abs(sn(U*5))*.08});cam(lp(.2,0,sm(U/D)),2.4,lp(7.2,6.5,sm(U/D)),.2,1.9,.6);light(0,0,7)},
+t_end(q,U,D){world();const ks=pairs(PARTY);ks.forEach((k,i)=>{const r=Math.floor(i/8),c=i%8;put(P[k],(c-3.5)*.6,.4-r*1.0,{s:.62,y:r?.0:0,f:U>D-1.8?'ask':'joy',p:U>D-1.8?(i%3?'idle':'shrug'):(i%2?'wave':'up')})});L.board([['8',Bl],['+',Wh],['8',Yl],['= ?',Wh]],spring(U-.6,14,9),140);view(U,D,3.6,9.4,8.8,-.4)},
+}}
