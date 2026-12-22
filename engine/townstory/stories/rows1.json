@@ -1,0 +1,18 @@
+{"id":"rows1","title":"In this town, you can only walk in rows","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, you can only walk in rows. Twelve of us, rows of two. How many rows? Send this to somebody learning their times tables.","tags":["learnmath","storytime","animation","shipwithpip"],
+ "score":[["groove","r_rule","r_two"],["groove","r_sun","r_gone"],["tense","r_wide","r_cake"],["groove","r_turn","r_end"]],
+ "takes":[
+ [{"s":"r_rule","t":"In this town, you can only walk in rows.","tail":0.5,"sfx":[["step",0.3],["step",0.7],["step",1.1],["step",1.5]]},
+  {"s":"r_count","t":"Three rows of four. Four, eight, twelve.","tail":0.8,"sfx":[["boing",1.4],["boing",1.9],["boing",2.4],["ding","e+0.1"]]}],
+ [{"s":"r_two","t":"The band walks in two rows of five. Five, ten.","tail":0.8,"sfx":[["boing",1.9],["boing",2.5],["ding","e+0.1"]]}],
+ [{"s":"r_sun","t":"Every Sunday, my whole family walks to grandma.","tail":0.6,"sfx":[["step",0.4],["step",0.8],["step",1.2],["step",1.6]]},
+  {"s":"r_gone","t":"But this Sunday, the old bridge was gone.","tail":0.7,"sfx":[["splash",0.4],["wah","e+0.1"]]}],
+ [{"s":"r_wide","t":"The new bridge was only three people wide.","tail":0.6,"sfx":[["thud","e-0.3"]]},
+  {"s":"r_stuck","t":"Four wide does not fit. And rows are the law.","tail":0.7,"sfx":[["bump",0.6],["bump",1.4]]},
+  {"s":"r_cake","t":"Grandma waited with her cake. The candles were melting.","tail":0.8,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"r_turn","t":"So I turned us around. Four rows of three.","tail":0.6,"sfx":[["whoosh",0.5],["whoosh",1.0],["pop","e+0.1"]]},
+  {"s":"r_same","t":"Three, six, nine, twelve. Still all of us.","tail":0.8,"sfx":[["boing",0.3],["boing",0.9],["boing",1.5],["boing",2.1],["ding","e+0.1"]]},
+  {"s":"r_cross","t":"Grandma counted us twice. She always does.","tail":0.7,"sfx":[["step",0.3],["step",0.7],["step",1.1],["cheer","e+0.0"]]}],
+ [{"s":"r_hug","t":"She built that bridge herself. Narrow, so we stand closer.","tail":1.0,"sfx":[["heart","e-0.3"]]}],
+ [{"s":"r_end","t":"Today it is twelve of us, rows of two. How many rows?","tail":2.0,"sfx":[["pop","e+0.4"]]}]
+ ]}
