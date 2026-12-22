@@ -1,0 +1,19 @@
+{"id":"gift1","title":"In this town, nobody is allowed to keep a present","voice":"af_heart","speed":1.06,"song":true,
+ "caption":"In this town, nobody is allowed to keep a present. Send this to the best gift giver you know.","tags":["storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","g_rule","g_back"],["groove","g_old","g_me"],["tense","g_hide","g_none"],["groove","g_door","g_end"]],
+ "takes":[
+ [{"s":"g_rule","t":"In this town, nobody is allowed to keep a present.","tail":0.8,"sfx":[["whoosh",0.3],["whoosh",1.1],["whoosh",1.9]]},
+  {"s":"g_sock","t":"You open it, you say thank you, and you pass it on.","tail":0.8,"sfx":[["pop",0.6],["whoosh","e+0.0"]]}],
+ [{"s":"g_drum","t":"My teacher got a drum. Every house has had a turn.","tail":0.9,"sfx":[["thud",0.3],["thud",0.8],["thud","e+0.1"]]},
+  {"s":"g_crown","t":"The mayor got a crown that says, best mayor.","tail":0.5,"sfx":[["ding","e+0.0"]]},
+  {"s":"g_back","t":"It has come back to him four times.","tail":0.9,"sfx":[["wah","e+0.1"]]}],
+ [{"s":"g_old","t":"But one old present has gone around for sixty years.","tail":0.7,"sfx":[["holy","e-0.3"]]},
+  {"s":"g_sad","t":"It always shows up at your door, on your worst day.","tail":0.8,"sfx":[["click",0.2],["heart","e+0.0"]]},
+  {"s":"g_me","t":"Last week, I lost my big game. It was at my door.","tail":0.8,"sfx":[["click","e-0.6"]]}],
+ [{"s":"g_hide","t":"So that night, I hid by the window, to see who brings it.","tail":0.7,"sfx":[["crickets",0.2]]},
+  {"s":"g_gran","t":"It was my grandma.","tail":1.0,"sfx":[["step",0.2],["step",0.6],["holy","e+0.1"]]},
+  {"s":"g_years","t":"Sixty years. Every worst day, in the whole town.","tail":0.8,"sfx":[["click",0.5],["click",1.2],["click",1.9]]},
+  {"s":"g_none","t":"But nobody brings it to her. Nobody knows her worst days.","tail":1.0,"sfx":[["crickets","e-0.4"]]}],
+ [{"s":"g_door","t":"So the next morning, I left it at her door.","tail":1.2,"sfx":[["click","e-0.4"],["heart","e+0.3"]]},
+  {"s":"g_end","t":"She cannot keep it. So now it comes back to me every day.","tail":2.0,"sfx":[["whoosh","e-0.4"],["cheer","e+0.4"]]}]
+ ]}
