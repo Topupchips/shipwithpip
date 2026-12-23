@@ -1,0 +1,22 @@
+{"id":"tall1","title":"In this town, you are as tall as the nicest thing you did today","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, you are as tall as the nicest thing you did today. Send this to the person who does nice things and never says.","tags":["storytime","animation","wholesome","kindness","shipwithpip"],
+ "score":[["groove","t_rule","t_duck"],["groove","t_may","t_me"],["tense","t_night","t_lie"],["groove","t_bus","t_end"]],
+ "takes":[
+ [{"s":"t_rule","t":"In this town, you are as tall as the nicest thing you did today.","at":-0.7,"tail":0.6,"sfx":[["pop","q"],["slideup","q+0.05"]]},
+  {"s":"t_fries","t":"My sister shared her lunch.","at":0.05,"tail":0.6,"sfx":[["slideup","q"]]},
+  {"s":"t_fence","t":"Now she can see over the fence.","tail":0.6,"sfx":[["boing","e-0.2"]]}],
+ [{"s":"t_teach","t":"My teacher said, no homework today.","at":0.05,"tail":0.6,"sfx":[["cheer","q"],["slideup","q+0.1"]]},
+  {"s":"t_duck","t":"Now she has to duck to get in.","tail":0.6,"sfx":[["bump","e-0.3"]]}],
+ [{"s":"t_may","t":"The mayor gave a long talk about being nice.","tail":0.4},
+  {"s":"t_may2","t":"He stayed this tall.","tail":0.9,"sfx":[["squeak","e-0.1"],["crickets","e+0.2"]]}],
+ [{"s":"t_bo","t":"But Mister Bo is taller than the clouds. Every single day.","tail":0.7,"sfx":[["thud",0.3],["thud",1.4],["holy","e-0.4"]]},
+  {"s":"t_never","t":"Nobody knows what nice thing he does. He never says.","tail":0.6},
+  {"s":"t_me","t":"And me? I am always this small.","tail":0.8,"sfx":[["boing","e-0.3"]]}],
+ [{"s":"t_night","t":"So one night, I followed him.","tail":0.5,"sfx":[["thud",0.4],["thud",1.2],["thud",2.0]]},
+  {"s":"t_river","t":"He went to the river, where the old bridge fell down.","tail":0.4,"sfx":[["splash","e-0.5"]]},
+  {"s":"t_lie","t":"And he lay down across it.","tail":0.8,"sfx":[["thud","e-0.2"],["splash","e-0.1"]]}],
+ [{"s":"t_bus","t":"So the night bus could get everybody home.","tail":0.9,"sfx":[["whoosh",0.6],["holy","e+0.0"]]},
+  {"s":"t_years","t":"He has done it every night, for twenty years.","tail":0.9,"sfx":[["heart","e-0.2"]]}],
+ [{"s":"t_blank","t":"So I gave him my blanket, and stayed until morning.","tail":0.7},
+  {"s":"t_end","t":"And now, I am taller than the mayor.","at":-0.6,"tail":2.1,"sfx":[["pop","q"],["slideup","q+0.05"],["cheer","e+0.3"]]}]
+ ]}
