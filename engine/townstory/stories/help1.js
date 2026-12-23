@@ -19,7 +19,7 @@ const wob=(g,U,a=.04)=>{g.rotation.z=sn(U*3)*a};
 const dusk=k=>{L.night(k,0x6a4a8a);L.lamp.intensity=0};
 L.follow('x_end');
 return{
-p_rule(q,U,D){at(sgn,-1.9,0,-.6);put(P.e,.5,0,{f:'worry',p:'up',hy:sn(U*2)*.1});at(st6,.5,2.55,0);wob(st6,U,.05);
+p_rule(q,U,D){at(sgn,-1.45,0,-.9);put(P.e,.5,0,{f:'worry',p:'up',hy:sn(U*2)*.1});at(st6,.5,2.55,0);wob(st6,U,.05);
  put(P.a,1.9,-1.4,{s:.9,f:'flat',p:'cross',ry:-.3});
  cam(lp(.2,0,sm(U/D)),2.6,lp(8.4,7.8,sm(U/D)),0,2.4,0);light(0,0,8)},
 p_drop(q,U,D){const t=D-1.4,k=Math.min(1,Math.max(0,(U-t)/.35));put(P.e,.1,0,{f:U>t?'smug':'worry',p:U>t?'hips':'up',ry:U>t?.6:0});
@@ -28,18 +28,18 @@ p_drop(q,U,D){const t=D-1.4,k=Math.min(1,Math.max(0,(U-t)/.35));put(P.e,.1,0,{f:
 p_mail(q,U,D){const k=sm(U/D);put(P.mail,-.8,.2,{f:'happy',p:'wave',ry:.3});put(D_,lp(.6,2.6,k),lp(-.6,-3.6,k),{f:'flat',p:'up',ry:PI-.5,walk:9});at(one,lp(.6,2.6,k),2.55,lp(-.6,-3.6,k),.5);
  cam(lp(-.2,.2,k),2.2,lp(7.2,6.8,k),.4,1.8,-1);light(0,-1,8)},
 p_mayor(q,U,D){const k=sm(U/D);at(mess,-.3,0,.9);put(Y,-.5,.1,{f:U>1.2?'joy':'worry',p:U>1.2?'plead':'idle',ry:.3});if(U>1.2)at(pz2,-.5,1.3,.6);
- put(D_,lp(1.0,3.2,k),lp(-.4,-3.0,k),{f:'flat',p:'idle',ry:PI-.6,walk:9});
+ put(D_,lp(.9,2.6,k),lp(-.6,-3.4,k),{f:'flat',p:'idle',ry:PI-.6,walk:9});
  cam(lp(.2,0,k),2.2,lp(7.0,6.6,k),.3,1.6,-.6);light(0,-1,8)},
 p_piano(q,U,D){const k=sm(U/D);put(P.teacher,-1.1,.4,{f:'joy',p:'wave',ry:.3});put(D_,lp(.8,1.8,k),lp(-.8,-4.8,k),{f:'flat',p:'up',ry:PI,walk:8});at(piano,lp(.8,1.8,k),2.6,lp(-.8,-4.8,k),PI);wob(piano,U,.06);
  cam(lp(-.3,.2,k),2.4,lp(7.4,7.0,k),.4,2.0,-1.5);light(0,-1,9)},
 p_dad(q,U,D){const k=sm(U/D);put(D_,0,lp(-.6,.3,k),{f:'grump',p:'up',walk:7});at(st8,0,2.55,lp(-.6,.3,k));wob(st8,U,.035);
- cam(0,3.0,lp(9.6,9.0,k),0,3.1,0);light(0,0,8)},
+ cam(0,3.1,lp(10.4,9.8,k),0,3.3,0);light(0,0,8)},
 p_tired(q,U,D){const k=sm(U/D);dusk(.6);put(D_,0,lp(-2.5,-.2,k),{f:'flat',p:'idle',walk:5,hy:-.35,nod:-.3});
  cam(0,2.0,lp(6.8,6.2,k),0,1.7,-1);light(0,-1,8)},
 p_follow(q,U,D){const k=sm(U/D);at(bush,-.4,0,1.3);put(K,-.5,.7,{s:.85,f:'smug',p:'idle',y:.1,hy:sn(U*1.5)*.3});
  put(D_,lp(.9,1.5,k),lp(-3.0,-5.5,k),{f:'flat',p:'idle',ry:PI-.2,walk:7});
  cam(lp(-.4,0,k),2.1,lp(6.8,6.2,k),.3,1.7,-1);light(0,-1,8)},
-p_three(q,U,D){const k=sm(U/D);at(bush,-1.5,0,1.4);put(K,-1.6,.8,{s:.85,f:U>1.3?'shock':'ask',p:U>1.3?'gasp':'idle',y:.1});
+p_three(q,U,D){const k=sm(U/D);at(bush,-1.1,0,1.4);put(K,-1.15,.8,{s:.85,f:U>1.3?'shock':'ask',p:U>1.3?'gasp':'idle',y:.1});
  put(D_,1.0,-1.6,{f:'flat',p:'up',walk:6,ry:-.3});
  const b=U>.15,p=U>.75,n=U>1.35;if(b)at(one,1.0,n?3.75:(p?2.69:2.55),-1.6,-.3,b?Math.min(1,(U-.15)*5):1);if(p)at(pz,1.0,n?3.6:2.55,-1.6,-.3,Math.min(1,(U-.75)*5));if(n)at(piano,1.0,2.6,-1.6,PI-.3,Math.min(1,(U-1.35)*5));
  cam(lp(-.2,0,k),2.8,lp(8.6,8.0,k),0,2.4,-.6);light(0,-1,8)},
