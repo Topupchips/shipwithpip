@@ -1,0 +1,19 @@
+{"id":"zed1","title":"In this town, you are worth the number over your head","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, you are worth the number over your head. Five stands first, then Zed. What number is that? Send this to somebody learning big numbers.","tags":["learnmath","storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","z_rule","z_last"],["groove","z_new","z_line"],["tense","z_walk","z_alone"],["groove","z_g10","z_end"]],
+ "takes":[
+ [{"s":"z_rule","t":"In this town, you are worth the number over your head.","tail":0.6,"sfx":[["pop",0.2],["pop",0.4],["pop",0.6],["pop",0.8],["pop",1.0]]},
+  {"s":"z_nine","t":"Nine always gets to go first. Every single time.","tail":0.7,"sfx":[["ding","e+0.1"]]}],
+ [{"s":"z_zed","t":"And then there is Zed. Zed is a zero.","tail":0.8,"sfx":[["wah","e+0.1"]]},
+  {"s":"z_last","t":"He always goes last. Zero is worth nothing.","tail":0.8,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"z_new","t":"Then a new kid stood next to him. She was a one.","tail":0.6,"sfx":[["step",0.3],["step",0.6],["step",0.9],["pop","e-0.4"]]},
+  {"s":"z_ten","t":"One, then zero. That is not one. That is ten.","at":-0.45,"tail":1.0,"sfx":[["boing","q"],["holy","q+0.2"]]},
+  {"s":"z_two","t":"Two tried it next. Two, then zero. Twenty!","at":-0.5,"tail":0.9,"sfx":[["boing","q"],["ding","q+0.2"]]},
+  {"s":"z_line","t":"Now everybody wanted to stand next to Zed.","tail":0.8,"sfx":[["whoosh",0.2],["cheer","e-0.3"]]}],
+ [{"s":"z_walk","t":"But Zed walked past them all. Right to my grandpa.","tail":0.7,"sfx":[["step",0.5],["step",1.0],["step",1.5],["step",2.0]]},
+  {"s":"z_alone","t":"Grandpa is only a one. Nobody ever sits with him.","tail":0.9,"sfx":[["crickets",0.3]]}],
+ [{"s":"z_g10","t":"So Zed sat down right next to him. Ten.","at":-0.3,"tail":1.0,"sfx":[["thud",0.6],["boing","q"],["heart","q+0.3"]]},
+  {"s":"z_me","t":"So I sat down too. I am a zero, like Zed.","at":-1.0,"tail":0.9,"sfx":[["thud",0.5],["pop","q"]]},
+  {"s":"z_100","t":"One, zero, zero. One hundred. Now we go first.","tail":1.0,"sfx":[["ding",0.4],["boing","e-0.3"],["cheer","e+0.1"]]}],
+ [{"s":"z_end","t":"Five stands first, then Zed. What number is that?","tail":2.0,"sfx":[["pop",0.5],["pop","e+0.4"]]}]
+ ]}
