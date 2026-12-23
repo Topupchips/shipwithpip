@@ -1,0 +1,17 @@
+{"id":"call1","title":"In this town, you can only call one person, ever","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, you can only call one person, ever. Send this to the one you always call.","tags":["storytime","animation","wholesome","family","shipwithpip"],
+ "score":[["groove","c_rule","c_mail"],["tense","c_gp","c_none"],["groove","c_birth","x_end"]],
+ "takes":[
+ [{"s":"c_rule","t":"In this town, you can only call one person, ever.","tail":0.6,"sfx":[["pop",0.3],["pop",0.9]]},
+  {"s":"c_pick","t":"You pick on your seventh birthday. Most kids pick mom.","tail":0.6,"sfx":[["pop","e-1.6"],["pop","e-1.15"],["pop","e-0.7"]]}],
+ [{"s":"c_mayor","t":"The mayor picked the pizza place. No regrets.","tail":0.9,"sfx":[["boing","e+0.05"]]},
+  {"s":"c_mail","t":"The mail man picked himself, by mistake.","tail":1.2,"sfx":[["click","e+0.0"]]}],
+ [{"s":"c_gp","t":"But my grandpa's phone rings every day, at seven.","tail":0.6,"sfx":[["ding",0.4],["ding",0.9]]},
+  {"s":"c_hide","t":"Nobody picked grandpa. So I hid, to see who calls.","tail":0.6,"sfx":[["whoosh",0.3]]},
+  {"s":"c_mom","t":"It was my mom. She picked him when she was seven.","tail":0.7,"sfx":[["holy","e-1.6"]]},
+  {"s":"c_none","t":"Then I checked. Nobody ever picked mom.","tail":0.9,"sfx":[["crickets","e-0.3"]]}],
+ [{"s":"c_birth","t":"Then I turned seven. Everybody said, pick your best friend.","tail":0.5,"sfx":[["cheer",0.6]]},
+  {"s":"c_press","t":"I picked mom.","tail":0.8,"sfx":[["click",0.6],["ding",0.75]]},
+  {"s":"c_ring","t":"Now her phone rings every day, at seven.","tail":0.5,"sfx":[["ding",0.3],["ding",0.8]]},
+  {"s":"x_end","t":"She picks up before it even rings.","tail":1.9,"sfx":[["cheer","e+0.1"]]}]
+ ]}
