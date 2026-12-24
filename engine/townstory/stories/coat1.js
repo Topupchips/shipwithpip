@@ -19,7 +19,7 @@ const off=()=>WORN.forEach(o=>{o.g.visible=false;o.sl.forEach(s=>s.visible=false
 const loose=c=>{const g=L.G(),b=grp(g);box(b,.96,.9,.4,c,0,0,0,.12);box(b,.66,.16,.44,0xf4f4fa,0,.44,0,.07);[.22,0,-.22].forEach(y=>sph(b,.05,0x2a2a35,0,y,.21));
  for(const s of[-1,1]){const a=grp(b);a.position.set(s*.5,.32,0);a.rotation.z=s*.35;box(a,.3,.8,.34,c,s*.08,-.38,0,.09)}return g};
 const LC={B:loose(BLU),G:loose(GRN),Y:loose(YEL),P:loose(PNK),R:loose(RED),R2:loose(RED)};
-{const t=L.sign('MOM',.42,.2,'#ffffff','#e8483c',LC.R2,70);t.position.set(0,.2,.23)}
+{const t=L.sign('MOM',.62,.3,'#ffffff','#e8483c',LC.R2,90);t.position.set(0,.18,.23)}
 const at=(g,x,y,z,ry=0,s=1,rz=0)=>{g.visible=true;g.position.set(x,y,z);g.rotation.set(0,ry,rz);g.scale.setScalar(Math.max(.01,s))};
 const fly=(g,x0,x1,y,z,t,h=1.2)=>at(g,lp(x0,x1,t),y+sn(t*PI)*h,z,t*PI*2,1,sn(t*PI*2)*.3);
 /* snow falling, snowy ground, a cap of snow on a head */
@@ -76,15 +76,15 @@ c_mine(q,U,D){off();const k=sm(U/D),t=D*.45;L.indoor();kit.visible=true;at(frame
  put(M,1.4,-.6,{f:'happy',p:'idle',ry:-.4});
  cam(lp(-.2,0,k),2.1,lp(6.4,5.8,k),.3,1.6,0);light(0,0,7)},
 c_tag(q,U,D){off();const k=sm(U/D),t=1.4;L.indoor();kit.visible=true;
- at(LC.R2,.55,1.55,.75,-.15,1.15);put(K,-.55,0,{s:.85,f:U>t?'shock':'ask',p:'idle',ry:.4});
- cam(lp(.15,.3,k),1.8,lp(4.6,4.0,k),.25,1.6,.3);light(0,0,5)},
+ at(LC.R2,.55,1.5,.8,-.1,1.05);put(K,-.95,0,{s:.85,f:U>t?'shock':'ask',p:'idle',ry:.4});
+ cam(lp(.0,.1,k),1.8,lp(5.6,5.1,k),0,1.5,.2);light(0,0,5)},
 c_sew(q,U,D){off();const k=sm(U/D);L.indoor();kit.visible=true;L.night(.45,0x243070);L.lamp.position.set(0,3,1.5);L.lamp.intensity=12;
  at(tbl,0,0,0);at(stool,0,0,-1.0);sit(M,0,-1.0,{f:'happy',p:'idle',hy:sn(U*2)*.1});at(flat,-.3,1.14,0);at(thread,.75,1.17,.35);
  M.u.RA.rotation.x=-1.1+sn(U*6)*.25;M.u.LA.rotation.x=-1.0;
- at(frame,-2.6,0,-1.2,.3);put(K,-2.55,-.9,{s:.85,f:'shock',p:'gasp',ry:.35});
+ at(frame,-2.0,0,-1.6,.3);put(K,-1.9,-1.2,{s:.85,f:'shock',p:'gasp',ry:.35});
  cam(lp(.3,0,k),2.4,lp(6.6,6.0,k),-.4,1.5,-.4);light(0,0,7)},
 c_give(q,U,D){off();const k=sm(U/D),t=sm((U-1.3)/1.1);snow(0,0,1);ground(.6);L.night(.6,0x34407a);
- if(t<.02)wear(CT.kid);else if(t<.98)fly(LC.R,-.6,.8,1.4,.4,t,.6);
+ if(t<.02)wear(CT.kid);else if(t<.98)fly(LC.R,-.6,.8,1.0,.9,t,.25);
  put(K,-.8,.3,{s:.85,f:'joy',p:t>0&&t<1?'plead':'idle',ry:.4});
  put(M,.9,0,{f:t>.6?'shock':'happy',p:t>.6?'gasp':'idle',ry:-.4});capOn(M,1,0);
  cam(lp(.2,0,k),2.1,lp(6.4,5.8,k),0,1.6,0);light(0,0,7)},
