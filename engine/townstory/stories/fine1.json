@@ -1,0 +1,17 @@
+{"id":"fine1","title":"In this town, a fake I am fine brings a rain cloud","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, a fake I am fine brings a rain cloud. Send this to the friend who always says I am fine.","tags":["storytime","animation","wholesome","friendship","shipwithpip"],
+ "score":[["groove","f_rule","f_mayor"],["tense","f_ben","f_follow"],["groove","f_tess","x_end"]],
+ "takes":[
+ [{"s":"f_rule","t":"In this town, a fake I am fine brings a rain cloud.","tail":0.6,"sfx":[["splash",0.4]]},
+  {"s":"f_teach","t":"My teacher lost her keys. She said, I am fine.","at":0.05,"tail":0.8,"sfx":[["pop","q"],["splash","q+0.3"]]}],
+ [{"s":"f_mail","t":"The mail man said it nine times today.","tail":0.8,"sfx":[["rumble","e-0.2"]]},
+  {"s":"f_mayor","t":"The mayor says it so much, he owns a boat.","tail":1.0,"sfx":[["splash","e-0.6"],["boing","e+0.1"]]}],
+ [{"s":"f_ben","t":"But my friend Ben says I am fine every day.","tail":0.5},
+  {"s":"f_dry","t":"And he is always dry.","tail":0.9,"sfx":[["ding","e+0.0"]]},
+  {"s":"f_follow","t":"So I followed him, to see how.","tail":0.5,"sfx":[["step",0.4],["step",0.9],["step",1.4]]}],
+ [{"s":"f_tess","t":"It was Tess. She holds an umbrella over him, all day.","tail":0.8,"sfx":[["holy",0.3]]},
+  {"s":"f_wet","t":"And Tess was soaking wet.","tail":0.8,"sfx":[["splash",0.2]]},
+  {"s":"f_ask","t":"I asked her, are you okay? She said, I am fine.","at":0.05,"tail":0.9,"sfx":[["rumble","q"]]}],
+ [{"s":"f_two","t":"So now I walk behind Tess, with an umbrella.","tail":0.8,"sfx":[["step",0.5],["step",1.0],["heart","e+0.0"]]},
+  {"s":"x_end","t":"Then mom asked if I was fine. I said yes. No cloud.","tail":1.9,"sfx":[["ding","e-0.3"],["cheer","e+0.1"]]}]
+ ]}
