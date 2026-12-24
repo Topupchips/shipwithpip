@@ -31,7 +31,7 @@ const dusk=k=>{L.night(k,0x6a4a8a);L.lamp.intensity=0};
 const home=()=>{L.indoor();L.lawn.visible=porch.visible=true};
 L.follow('x_end');
 return{
-g_rule(q,U,D){const k=sm(U/D);at(sgn,-2.1,0,-1.4);
+g_rule(q,U,D){const k=sm(U/D);at(sgn,-1.3,0,-2.6);
  [[P.a,-.9,.2,'gold',.3],[P.c,.6,-.6,'blue',-.2],[P.e,1.9,.4,'red',-.5]].forEach(([p,x,z,c,ry],i)=>{put(p,x,z,{f:'joy',p:i==1?'hips':'idle',ry,talk:true});sing(N[c],x,2.15,z,U+i*.7,{n:5,dir:i==2?.3:-.2})});
  cam(lp(.3,0,k),2.5,lp(8.6,8.0,k),0,2.2,-.3);light(0,0,8)},
 g_pick(q,U,D){const k=sm(U/D),t=D-1.3,b=U>t;home();at(cake,.9,0,.2);cands.forEach(f=>f.visible=!b);
@@ -42,7 +42,7 @@ g_mail(q,U,D){const k=sm(U/D);put(P.mail,-1.1,.2,{f:'happy',p:'idle',ry:.45,talk
  [[P.a,.6,-.5],[P.d,2.0,-1.3]].forEach(([p,x,z],i)=>{put(p,x,z,{f:'flat',p:'idle',ry:-.3,nod:.45,hy:sn(U*.8+i)*.1});zzz(i,x+.3,2.6,z,U)});
  at(env[0],.6,.1,-.1,0,1);env[0].rotation.x=-PI/2;at(env[1],2.0,.1,-.9,.4,1);env[1].rotation.x=-PI/2;
  cam(lp(.2,.4,k),2.3,lp(7.8,7.2,k),.4,1.8,-.4);light(0,-1,8)},
-g_mayor(q,U,D){const k=sm(U/D),sh=sn(U*40)*.03;dusk(.85);put(Y,0,-.4,{f:'shout',p:'fists',talk:true,hy:sh*3});sing(N.red,0,2.5,-.4,U,{n:7,sp:.9,s:1.7,dir:0});
+g_mayor(q,U,D){const k=sm(U/D),sh=sn(U*40)*.03;dusk(.85);put(Y,0,-.4,{f:'shout',p:'fists',talk:true,hy:sh*3});sing(N.red,0,3.4,-.4,U,{n:7,sp:.9,s:1.5,dir:0});
  [[P.b,-1.9,.6,.5],[P.c,1.9,.5,-.5]].forEach(([p,x,z,ry])=>put(p,x+sh,z,{f:'grump',p:'ear',ry,tilt:sh*4}));
  cam(lp(sh,0,k),2.6,lp(8.4,7.8,k),0,2.4,-.3);light(0,0,8)},
 g_teach(q,U,D){const k=sm(U/D);L.indoor();at(board,-1.2,2.4,-2.2);put(P.teacher,1.1,-1.3,{f:'flat',p:'idle',ry:-.3,talk:true});sing(N.pur,1.1,2.2,-1.3,U,{n:5,sp:.3,dir:-.4});
@@ -58,7 +58,7 @@ g_ask(q,U,D){const k=sm(U/D);home();at(bench,.4,0,-.3);sit(GP,.1,-.25,{f:'happy'
  put(K,lp(-2.6,-1.2,Math.min(1,U/1.2)),.6,{s:.85,f:'ask',p:U>1.2?'shrug':'idle',ry:U>1.2?.5:1.2,walk:U<1.2?8:0});
  cam(lp(-.4,-.1,k),2.1,lp(6.8,6.2,k),0,1.6,-.2);light(0,0,7)},
 g_half(q,U,D){const k=sm(U/D),t=D-1.6;home();at(bench,0,0,-.3);sit(GP,-.55,-.25,{f:U>t?'smug':'joy',ry:.15,talk:U<t});sit(GM,.6,-.25,{f:'happy',ry:-.15});
- sing(N.gold,-.55,2.0,-.25,U,{n:6,sp:.6,dir:.25,t1:t});put(K,-2.0,.9,{s:.85,f:U>t+.4?'shock':'happy',p:U>t+.4?'gasp':'idle',ry:.5,react:t+.4});
+ sing(N.gold,-.55,2.0,-.25,U,{n:6,sp:.6,dir:.25,t1:t});put(K,-1.6,.9,{s:.85,f:U>t+.4?'shock':'happy',p:U>t+.4?'gasp':'idle',ry:.5,react:t+.4});
  if(U>t+.2)say('...?',-.55,3.0,-.25,t+.2,.8);cam(lp(-.3,-.5,k),2.1,lp(6.6,6.0,k),-.3,1.7,-.2);light(0,0,7)},
 g_rest(q,U,D){const k=sm(U/D);home();at(bench,0,0,-.3);sit(GP,-.55,-.25,{f:'happy',ry:.15});sit(GM,.6,-.25,{f:'joy',ry:-.15,talk:true});
  sing(N.pink,.6,2.0,-.25,U,{n:6,sp:.6,dir:.25});put(K,-2.0,.9,{s:.85,f:'joy',ry:.5});
