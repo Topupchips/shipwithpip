@@ -1,0 +1,18 @@
+{"id":"song1","title":"In this town, you only get one song your whole life","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, you only get one song your whole life. Send this to the grandma and grandpa who still sing it together.","tags":["storytime","animation","wholesome","family","shipwithpip"],
+ "score":[["groove","g_rule","g_gma"],["tense","g_why","g_half"],["groove","g_rest","x_end"]],
+ "takes":[
+ [{"s":"g_rule","t":"In this town, you only get one song your whole life.","tail":0.5,"sfx":[["ding",0.3]]},
+  {"s":"g_pick","t":"You pick it on your tenth birthday, and that is it.","tail":0.6,"sfx":[["pop","e-0.4"]]}],
+ [{"s":"g_mail","t":"The mail man picked a sleepy one. Nobody gets their mail.","tail":0.8,"sfx":[["crickets","e-0.5"]]},
+  {"s":"g_mayor","t":"The mayor picked a loud one. Every morning. Very early.","tail":0.7,"sfx":[["rumble","e-0.6"]]},
+  {"s":"g_teach","t":"My teacher picked a sad one. Spelling tests are very wet.","tail":0.8,"sfx":[["splash","e-0.3"]]}],
+ [{"s":"g_gma","t":"But my grandma and grandpa picked the very same song.","tail":0.6,"sfx":[["pop","e-0.2"]]},
+  {"s":"g_why","t":"Nobody does that. That is a whole song, wasted.","tail":0.5},
+  {"s":"g_ask","t":"So I asked grandpa why.","tail":0.4,"sfx":[["step",0.2],["step",0.6]]},
+  {"s":"g_half","t":"He sang it for me. He only knows the first half.","tail":0.9,"sfx":[["click","e-0.7"]]},
+  {"s":"g_rest","t":"Grandma knows the second half. Only the second half.","tail":0.6,"sfx":[["ding","e-0.6"]]},
+  {"s":"g_met","t":"They met when she sang the half he was missing.","tail":1.1,"sfx":[["holy","e-0.4"]]}],
+ [{"s":"g_cake","t":"Today is my tenth birthday. I picked my song.","tail":0.5,"sfx":[["cheer","e-0.3"]]},
+  {"s":"x_end","t":"I only learned the first half.","tail":2.0,"sfx":[["ding","e+0.2"]]}]
+ ]}
