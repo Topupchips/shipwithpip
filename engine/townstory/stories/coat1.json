@@ -1,0 +1,18 @@
+{"id":"coat1","title":"In this town, you must give away your coat the first time it snows","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, you must give away your coat the first time it snows. Send this to your mom.","tags":["storytime","animation","wholesome","family","shipwithpip"],
+ "score":[["groove","c_rule","c_mayor"],["groove","c_mom","c_warm"],["tense","c_mine","c_sew"],["groove","c_give","x_end"]],
+ "takes":[
+ [{"s":"c_rule","t":"In this town, you must give away your coat the first time it snows.","tail":0.6,"sfx":[["whoosh","e-1.2"],["pop","e-0.4"]]},
+  {"s":"c_swap","t":"So on the first snow, the whole street trades coats.","tail":0.7,"sfx":[["whoosh",0.9],["whoosh",1.4],["pop","e-0.2"]]}],
+ [{"s":"c_mail","t":"The mail man got one three sizes too big.","tail":0.75,"sfx":[["step",0.4],["step",1.0],["step",1.6],["boing","e-0.2"]]},
+  {"s":"c_mayor","t":"The mayor got one made for a dog.","tail":0.8,"sfx":[["squeak","e-0.5"],["bark","e+0.1"]]}],
+ [{"s":"c_mom","t":"My mom gives hers away every single year.","tail":0.6,"sfx":[["whoosh","e-0.5"]]},
+  {"s":"c_none","t":"But nobody ever gives her one back.","tail":0.75,"sfx":[["crickets","e-0.3"]]},
+  {"s":"c_warm","t":"She says she is not cold. Her teeth say she is.","tail":0.8,"sfx":[["click","e-0.6"],["click","e-0.45"],["click","e-0.3"],["click","e-0.15"]]}],
+ [{"s":"c_mine","t":"And every year, a new coat shows up for me.","tail":0.6,"sfx":[["ding","e-0.3"]]},
+  {"s":"c_tag","t":"This year, I found a name sewn inside it.","tail":0.9,"sfx":[["pop","e+0.1"]]},
+  {"s":"c_sew","t":"She makes her coat into mine. Every single year.","tail":0.9,"sfx":[["heart","e-0.2"]]}],
+ [{"s":"c_give","t":"So tonight, on the first snow, I gave her mine.","tail":0.6,"sfx":[["whoosh","e-0.6"],["pop","e-0.1"]]},
+  {"s":"c_small","t":"It was way too small. She wore it anyway.","tail":0.8,"sfx":[["boing","e-0.3"],["cheer","e+0.1"]]},
+  {"s":"x_end","t":"So this year, I am the cold one. Worth it.","tail":1.9,"sfx":[["click","e-0.4"],["holy","e+0.1"]]}]
+ ]}
