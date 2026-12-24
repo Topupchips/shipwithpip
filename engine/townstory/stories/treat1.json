@@ -1,0 +1,19 @@
+{"id":"treat1","title":"In this town, you can only eat dessert somebody else made you","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, you can only eat dessert somebody else made you. Send this to the one who always cooks for everybody.","tags":["storytime","animation","wholesome","family","shipwithpip"],
+ "score":[["groove","d_rule","d_baker"],["tense","d_never","d_burn"],["groove","d_help","x_end"]],
+ "takes":[
+ [{"s":"d_rule","t":"In this town, you can only eat dessert somebody else made you.","tail":0.6,"sfx":[["boing",0.6],["boing",1.6],["boing",2.6]]},
+  {"s":"d_swap","t":"So every night, the whole street trades.","tail":0.7,"sfx":[["whoosh",0.7],["pop","e+0.1"]]}],
+ [{"s":"d_mail","t":"The mail man delivers cookies, and gets paid in cookies.","tail":0.75,"sfx":[["thud","e-0.3"]]},
+  {"s":"d_mayor","t":"The mayor tried to eat his own pie once. It left town.","tail":0.75,"sfx":[["boing","e-0.9"],["whoosh","e-0.4"]]}],
+ [{"s":"d_baker","t":"But the baker makes every single cake in town.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"d_never","t":"And nobody has ever made one for him.","tail":0.75,"sfx":[["crickets","e-0.3"]]},
+  {"s":"d_ask","t":"I asked when his birthday was. He said, today.","tail":0.65,"sfx":[["click","e-0.4"]]}],
+ [{"s":"d_try","t":"So I tried to bake him a cake.","tail":0.6,"sfx":[["pop",0.6],["pop",1.3],["pop",1.9]]},
+  {"s":"d_burn","t":"It came out like a rock.","tail":0.75,"sfx":[["thud","e+0.1"]]}],
+ [{"s":"d_help","t":"Then mom brought eggs. The mail man brought sugar.","tail":0.6,"sfx":[["step",0.3],["step",0.8],["ding","e-0.2"]]},
+  {"s":"d_town","t":"And the whole town helped me make one big cake.","tail":0.75,"sfx":[["cheer","e-0.3"]]},
+  {"s":"d_give","t":"He took one bite. His first cake in forty years.","tail":0.95,"sfx":[["holy","e-0.5"]]}],
+ [{"s":"d_slice","t":"He gave me a slice. I made it. I cannot eat it.","tail":0.65,"sfx":[["boing","e-0.5"]]},
+  {"s":"x_end","t":"So he baked me a cupcake. Best trade in town.","tail":1.9,"sfx":[["pop","e-0.6"],["cheer","e+0.1"]]}]
+ ]}
