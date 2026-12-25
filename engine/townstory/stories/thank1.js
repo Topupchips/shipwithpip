@@ -27,7 +27,7 @@ f_rule(q,U,D){extras(2);const k=sm(U/D),t=1.3;put(P.a,-.9,.3,{f:'happy',p:'wave'
  put(P.c,-2.6,-3.2,{f:'joy',p:'hips',ry:.3});ring(-2.6,-3.2,10,1.0,U,-9,0,5);say('THANKS!',-.9,2.7,.3,.2,.8,t);cam(lp(.2,0,k),2.2,lp(6.8,6.2,k),0,1.5,0);light(0,0,7)},
 f_teach(q,U,D){const k=sm(U/D);L.indoor();cls.visible=true;put(P.teacher,0,-.8,{f:'joy',p:'hips',talk:U>.6&&U<2});ring(0,-.8,34,1.7,U,-9,0,0,1.3);put(P.c,-1.9,1.3,{s:.8,f:'happy',p:'wave',ry:.6});
  cam(lp(.3,0,k),2.3,lp(6.6,6.0,k),0,1.5,-.6);light(0,0,7)},
-f_mail(q,U,D){const k=sm(U/D),x=lp(-3.2,2.0,U/D);extras(2);put(P.mail,x,0,{f:'joy',p:'idle',walk:6,ry:1.2});for(let i=0;i<12;i++){const fx=-3.4+i*.45;fl(fx,.4+(i%2)*.35,U,(fx+3.6)/5.2*D)}
+f_mail(q,U,D){const k=sm(U/D),x=lp(-3.2,2.0,U/D);extras(2);put(P.mail,x,0,{f:'joy',p:'idle',walk:6,ry:1.2});for(let i=0;i<12;i++){const fx=-3.4+i*.45;fl(fx,.4+(i%2)*.35,U,(fx+3.6)/5.2*D,1.4)}
  put(P.d,-1.5,-2.4,{f:'happy',p:'wave',ry:.2});cam(lp(-.6,.6,k),2.2,7.6,lp(-.6,.6,k),1.4,0);light(0,0,8)},
 f_mayor(q,U,D){const k=sm(U/D),t=D-1.5,g=U>t?spring(U-t,12,7):0;put(P.mayor,-.5,0,{f:U>t?'grump':'smug',p:U>t?'cross':'hips',talk:U<t-.2,ry:.25});at(weed,.8,0,.1,0,g*1.4);
  cam(lp(.2,0,k),2.3,lp(6.8,6.2,k),.1,1.9,0);light(0,0,7)},
@@ -41,10 +41,10 @@ f_plan(q,U,D){const k=sm(U/D);extras(1);put(K,0,.6,{s:.85,f:'smug',p:'point',tal
  cam(0,2.6,lp(6.4,5.8,k),0,1.2,-.3);light(0,0,7)},
 f_wait(q,U,D){const k=sm(U/D),bx=lp(14,1.2,sm(Math.min(1,U/(D-.6))));at(bus,bx,0,-2.4);at(stop,-5.0,0,.2);[K,P.a,P.b,P.c,P.d,P.e,P.x1,P.x2].forEach((p,i)=>put(p,-4.0+i*.95,.9+(i%2)*.5,{s:.85,f:'happy',p:'idle',ry:.15}));
  cam(-.4,2.6,lp(11.8,11.0,k),-.2,1.6,-.6);light(0,-1,11)},
-f_thanks(q,U,D){const k=sm(U/D),t=D-1.3,u=U>t-.6;at(bus,0,0,-2.4);put(DR,3.4,-.2,{f:U>t?'shock':'happy',p:U>t?'gasp':'idle',ry:-.5});[K,P.a,P.b,P.c,P.d].forEach((p,i)=>put(p,-2.6+i*.9,1.4+(i%2)*.4,{s:.85,f:'joy',p:u?'up':'idle',ry:.5,jump:u?ab(sn(U*7+i))*.15:0}));
- say('THANK YOU!',-.8,2.9,1.6,t-.9,.95,t+.6);ring(3.4,-.2,30,2.2,U,t,.02);if(U>t)X.shake=.06*Math.exp(-(U-t)*5);cam(.6,2.4,lp(9.2,8.6,k),.8,1.6,-.4);light(0,-1,9)},
+f_thanks(q,U,D){const k=sm(U/D),t=D-1.3,u=U>t-.6;at(bus,0,0,-2.4);put(DR,2.5,-.1,{f:U>t?'shock':'happy',p:U>t?'gasp':'idle',ry:-.5});[K,P.a,P.b,P.c,P.d].forEach((p,i)=>put(p,-2.4+i*.8,1.5+(i%2)*.4,{s:.85,f:'joy',p:u?'up':'idle',ry:.5,jump:u?ab(sn(U*7+i))*.15:0}));
+ say('THANK YOU!',-.8,2.6,1.6,t-.9,.95,t+.6);ring(2.5,-.1,30,2.0,U,t,.02);if(U>t)X.shake=.06*Math.exp(-(U-t)*5);cam(.2,2.4,lp(9.6,9.0,k),.3,1.6,-.4);light(0,-1,9)},
 f_bloom(q,U,D){const k=sm(U/D);at(bus,0,0,-2.4);for(let i=0;i<42;i++)fl(-3.8+(i%14)*.58+(i/14|0)*.2,-.8+(i/14|0)*.45,U,i*.025,1.2);for(let i=0;i<40;i++)fl(-3.2+(i%10)*.7,-3.4+(i/10|0)*.6,U,.3+i*.025,1.3,3.0);
- put(DR,4.4,.4,{f:'joy',p:'up',ry:-.5});cam(lp(3,1,k),lp(4.5,3.6,k),lp(12.5,11.5,k),.4,1.8,-1.6);light(0,-1,12)},
+ put(DR,2.6,.6,{f:'joy',p:'up',ry:-.4});cam(lp(3,1,k),lp(4.5,3.6,k),lp(12.5,11.5,k),.4,1.8,-1.6);light(0,-1,12)},
 f_quiet(q,U,D){const k=sm(U/D),t=D*.5;at(bus,-1.5,0,-2.6);ring(3.0,0,26,1.6,U,-9,0,0,1.1);put(DR,3.0,0,{f:U>t?'joy':'shock',p:'idle',ry:-.15,nod:U>t?-.1:0});cam(3.0,2.1,lp(5.6,5.0,k),3.0,1.6,0);light(3,0,6)},
 f_back(q,U,D){const k=sm(U/D),t=1.5;at(bus,0,0,-2.6);put(DR,3.2,-.4,{f:'joy',p:'wave',ry:-.5,talk:U<t});[K,P.a,P.b,P.c].forEach((p,i)=>{const x=-2.8+i*1.4,z=1.2;put(p,x,z,{s:.85,f:U>t?'shock':'happy',p:U>t?'gasp':'idle',ry:.4});ring(x,z,9,.8,U,t+i*.12,.03,i*3,1.0)});
  say('THANK YOU!',3.2,3.0,-.4,.1,.9,t);cam(.2,2.4,lp(9.4,8.8,k),.2,1.4,0);light(0,-1,9)},
