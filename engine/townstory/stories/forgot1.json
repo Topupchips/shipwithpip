@@ -1,0 +1,22 @@
+{"id":"forgot1","title":"Once a year, our whole town forgets one day","voice":"af_heart","speed":1.0,"song":true,
+ "caption":"Once a year, our whole town forgets one day. Would you keep the video, or delete it?","tags":["storytime","animation","mystery","wholesome","shipwithpip"],
+ "score":[["drone","g_rule","g_video"],["drone","g_build","g_me"],["drone","g_keep","g_del"],["groove","g_x_end","g_x_end"]],
+ "takes":[
+ [{"s":"g_rule","t":"Once a year, our whole town forgets one day.","tail":0.6,"sfx":[["whoosh",0.3]]},
+  {"s":"g_cal","t":"Nobody can say what happened on it.","tail":0.5,"sfx":[["crickets","e-0.1"]]},
+  {"s":"g_hands","t":"But every year, we all wake up with sore hands.","tail":0.5},
+  {"s":"g_ribbon","t":"And a blue ribbon on every front door.","tail":0.5,"sfx":[["ding","e-0.3"]]},
+  {"s":"g_house","t":"And one new house at the end of our street.","tail":0.8,"sfx":[["sting","e-0.2"]]}],
+ [{"s":"g_cam","t":"This year, I hid a camera on my shelf.","tail":0.5,"sfx":[["click","e-0.3"]]},
+  {"s":"g_next","t":"Next morning, the day was gone again.","tail":0.6,"sfx":[["whoosh",0.2]]},
+  {"s":"g_video","t":"But the camera had filmed all night.","tail":0.8,"sfx":[["heart",0.6]]}],
+ [{"s":"g_build","t":"The whole town was out in the dark, building.","tail":0.6,"sfx":[["thud",0.8],["thud",1.6],["thud",2.4]]},
+  {"s":"g_family","t":"A house, for a family with nowhere to live.","tail":0.6},
+  {"s":"g_vote","t":"Then grandma asked, should they ever know who did this?","tail":0.7},
+  {"s":"g_no","t":"Everybody said no. Then they all agreed to forget.","tail":0.7,"sfx":[["rumble","e-0.3"]]},
+  {"s":"g_me","t":"In the video, I said no too.","tail":0.9,"sfx":[["sting","e-0.4"]]}],
+ [{"s":"g_keep","t":"If I keep it, that family will always know.","tail":0.5},
+  {"s":"g_lose","t":"Delete it, and I forget the kindest thing I ever saw.","tail":0.9,"sfx":[["heart",0.4]]},
+  {"s":"g_del","t":"So I pressed delete.","tail":0.8,"sfx":[["click","e+0.1"]]}],
+ [{"s":"g_x_end","t":"Then I counted the houses on our street. Ours was the first.","tail":2.4,"sfx":[["holy","e-0.2"]]}]
+ ]}
