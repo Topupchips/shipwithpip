@@ -1,0 +1,19 @@
+{"id":"five1","title":"In this town, every coin is worth five","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, every coin is worth five. My jar has six coins. How much is that? Send this to the grandpa who always has a coin for you.","tags":["learnmath","storytime","animation","shipwithpip"],
+ "score":[["groove","f_rule","f_mayor"],["groove","f_gpa","f_three"],["tense","f_short","f_less"],["groove","f_night","f_end"]],
+ "takes":[
+ [{"s":"f_rule","t":"In this town, every coin is worth five.","tail":0.5,"sfx":[["ding","e+0.05"]]},
+  {"s":"f_count","t":"So everybody counts by fives.","tail":0.8,"sfx":[["cheer","e+0.05"]]}],
+ [{"s":"f_apple","t":"An apple costs ten. Five, ten. Two coins.","tail":0.7,"sfx":[["pop","e-1.95"],["pop","e-1.35"],["ding","e+0.05"]]},
+  {"s":"f_pie","t":"A pie costs fifteen. Five, ten, fifteen. Three coins.","tail":0.8,"sfx":[["pop","e-2.85"],["pop","e-2.35"],["pop","e-1.75"],["ding","e+0.05"]]},
+  {"s":"f_mayor","t":"The mayor's cake cost one hundred. He brought a wheelbarrow.","tail":0.9,"sfx":[["squeak",0.5],["squeak",1.1],["squeak",1.7],["boing","e+0.1"]]}],
+ [{"s":"f_gpa","t":"My grandpa counts his coin jar every night.","tail":0.6,"sfx":[["click","e-1.2"],["click","e-0.8"],["click","e-0.4"]]},
+  {"s":"f_bday","t":"His birthday was Sunday. I wanted to buy him a hat.","tail":0.6,"sfx":[["ding","e-0.3"]]},
+  {"s":"f_three","t":"I had three coins. Five, ten, fifteen.","tail":0.7,"sfx":[["pop","e-1.75"],["pop","e-1.25"],["pop","e-0.65"]]}],
+ [{"s":"f_short","t":"But the hat cost twenty. One coin short.","tail":0.9,"sfx":[["wah","e+0.05"]]},
+  {"s":"f_again","t":"Saturday, I counted again. Five, ten, fifteen, twenty.","tail":0.8,"sfx":[["pop","e-2.15"],["pop","e-1.65"],["pop","e-1.1"],["pop","e-0.5"],["holy","e+0.1"]]},
+  {"s":"f_less","t":"And grandpa's jar had exactly one coin less.","tail":1.0,"sfx":[["heart","e-0.1"]]}],
+ [{"s":"f_night","t":"He had slipped one into mine. He never said a word.","tail":0.8,"sfx":[["step",0.3],["step",0.9],["ding","e-0.2"]]},
+  {"s":"f_gift","t":"So I bought the hat. He wears it every day.","tail":0.8,"sfx":[["cheer","e+0.0"]]},
+  {"s":"f_end","t":"Now my jar has six coins. How much is that?","tail":2.0,"sfx":[["pop","e+0.3"]]}]
+ ]}
