@@ -1,0 +1,20 @@
+{"id":"knock1","title":"In this town, doors only open for whoever knocks second","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, doors only open for whoever knocks second. Send this to the friend who always goes first.","tags":["storytime","animation","wholesome","kindness","shipwithpip"],
+ "score":[["groove","k_rule","k_mail"],["groove","k_nell","k_leave"],["tense","k_none","k_never"],["groove","k_all","k_x_end"]],
+ "takes":[
+ [{"s":"k_rule","t":"In this town, doors only open for whoever knocks second.","tail":1.4,"sfx":[["knock",0.3],["knock",0.55],["knock",1.4],["knock",1.65],["creak","e+0.3"]]},
+  {"s":"k_nobody","t":"So nobody wants to knock first.","tail":0.9,"sfx":[["crickets","e+0.0"]]},
+  {"s":"k_uncle","t":"My uncle waited at his own door for three days.","tail":0.8,"sfx":[["thud","e+0.1"]]},
+  {"s":"k_mail","t":"The mailman just throws the letters over the roof.","tail":0.8,"sfx":[["whoosh",0.6],["whoosh",1.4],["whoosh",2.2]]}],
+ [{"s":"k_nell","t":"But old Nell knocks first. On every door, every morning.","tail":0.5,"sfx":[["knock",0.8],["knock",2.0],["knock",3.2]]},
+  {"s":"k_leave","t":"Then she walks away, so the next person gets in.","tail":0.8,"sfx":[["knock",1.2],["knock",1.45],["creak",1.8],["ding","e+0.0"]]}],
+ [{"s":"k_none","t":"One morning, she did not come.","tail":0.8,"sfx":[["crickets","e-0.2"]]},
+  {"s":"k_stuck","t":"Nobody got in anywhere. Not even the mayor.","tail":0.8,"sfx":[["thud",1.4],["thud",1.7],["thud",2.0]]},
+  {"s":"k_house","t":"So we went to her house.","tail":0.4,"sfx":[["step",0.3],["step",0.7],["step",1.1]]},
+  {"s":"k_window","t":"She was climbing in through her own window.","tail":0.9,"sfx":[["squeak",0.5],["thud","e+0.2"]]},
+  {"s":"k_never","t":"Nobody had ever knocked first for her. Not once.","tail":0.9,"sfx":[["heart","e-0.3"]]}],
+ [{"s":"k_all","t":"So the whole town lined up and knocked.","tail":0.6,"sfx":[["knock",0.4],["knock",0.7],["knock",1.0],["knock",1.3],["knock",1.6],["knock",1.9]]},
+  {"s":"k_open","t":"Then Nell knocked, and her door opened.","tail":1.0,"sfx":[["knock",0.4],["creak","e-0.2"],["holy","e+0.0"],["cheer","e+0.4"]]},
+  {"s":"k_end","t":"Now I knock first on her door every morning.","tail":0.6,"sfx":[["knock",0.4],["knock",0.65]]},
+  {"s":"k_x_end","t":"That is why I am late for school every day.","tail":2.0,"sfx":[["step",0.2],["step",0.5],["wah","e+0.2"]]}]
+ ]}
