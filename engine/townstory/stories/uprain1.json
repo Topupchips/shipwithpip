@@ -1,0 +1,22 @@
+{"id":"uprain1","title":"Once a year, the rain in this town falls up","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"Once a year the rain in this town falls up, and this year it took my dog. Send this to the grandma who would give anything for you.","tags":["storytime","animation","adventure","wholesome","shipwithpip"],
+ "score":[["groove","r_rule","r_gma"],["tense","r_dog","r_rise"],["groove","r_island","r_find"],["tense","r_stuck","r_climb"],["groove","r_land","x_end"]],
+ "takes":[
+ [{"s":"r_rule","t":"Once a year in this town, the rain falls up. For one hour.","tail":0.5,"sfx":[["whoosh",0.2],["ding","e+0.05"]]},
+  {"s":"r_tie","t":"And anything not tied down goes up with it.","tail":0.6,"sfx":[["whoosh",0.6],["pop","e-0.4"]]}],
+ [{"s":"r_mail","t":"So the mail man ties every letter to his bag.","tail":0.5,"sfx":[["pop",0.9],["pop",1.2],["pop",1.5]]},
+  {"s":"r_mayor","t":"The mayor forgot his chair once. It is still up there.","tail":0.7,"sfx":[["boing","e+0.05"]]},
+  {"s":"r_gma","t":"My grandma just sits and knits. Her scarf is fifty years long.","tail":0.6,"sfx":[["click",0.6],["click",1.0],["click",1.4]]}],
+ [{"s":"r_dog","t":"This year, my dog Biscuit saw a ball and slipped his rope.","tail":0.4,"sfx":[["bark",0.4],["boing","e-0.3"]]},
+  {"s":"r_gone","t":"And the rain took him up.","tail":0.8,"sfx":[["whoosh",0.1],["wah","e+0.1"]]},
+  {"s":"r_untie","t":"So I untied myself.","tail":0.8,"sfx":[["click","e-0.1"],["slideup","e+0.15"]]}],
+ [{"s":"r_rise","t":"I fell up past the roofs, past the birds, past the clouds.","tail":0.5,"sfx":[["whoosh",0.5],["whoosh",1.7],["whoosh",2.9]]},
+  {"s":"r_island","t":"Up there is an island where every lost thing lands.","tail":0.8,"sfx":[["holy","e-0.6"]]},
+  {"s":"r_find","t":"Biscuit was on a mountain of lost balls. Very happy.","tail":0.7,"sfx":[["bark","e-0.6"],["boing","e+0.1"]]}],
+ [{"s":"r_stuck","t":"But when the hour ends, nothing up here ever comes down.","tail":0.9,"sfx":[["heart","e-0.2"]]},
+  {"s":"r_scarf","t":"Then something came up through the cloud. Grandma's scarf.","tail":0.9,"sfx":[["slideup",0.6],["holy","e-0.3"]]},
+  {"s":"r_climb","t":"She tied one end to her porch. The rain did the rest.","tail":0.6,"sfx":[["whoosh",0.5],["whoosh","e-0.4"]]}],
+ [{"s":"r_land","t":"We touched the ground just as the rain stopped.","tail":0.7,"sfx":[["thud","e-0.3"],["cheer","e+0.05"]]},
+  {"s":"r_cost","t":"She had pulled out fifty years of knitting to make it reach.","tail":0.9,"sfx":[["heart","e-0.1"]]},
+  {"s":"x_end","t":"Now we knit together. She says she lost something up there too.","tail":2.0,"sfx":[["ding","e+0.2"]]}]
+ ]}
