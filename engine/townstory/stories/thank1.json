@@ -1,0 +1,20 @@
+{"id":"thank1","title":"In this town, every thank you grows a flower","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, every thank you grows a flower. Send this to whoever drives you everywhere.","tags":["storytime","animation","wholesome","kindness","shipwithpip"],
+ "score":[["groove","f_rule","f_mayor"],["tense","f_bus","f_count"],["groove","f_plan","x_end"]],
+ "takes":[
+ [{"s":"f_rule","t":"In this town, when you thank someone, a flower grows by them.","tail":0.6,"sfx":[["pop",1.3],["pop",1.55],["pop",1.8]]},
+  {"s":"f_teach","t":"Our teacher stands in flowers up to her knees.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"f_mail","t":"The mail man leaves a trail of flowers on every street.","tail":0.5,"sfx":[["pop",0.8],["pop",1.6],["pop",2.4]]}],
+ [{"s":"f_mayor","t":"The mayor thanked himself once. He got a weed.","tail":0.8,"sfx":[["boing","e-0.6"]]},
+  {"s":"f_bus","t":"But our bus driver has never had one flower.","tail":0.6},
+  {"s":"f_why","t":"Every morning, we climb on half asleep.","tail":0.5,"sfx":[["step",0.5],["step",1.1],["step",1.7]]}],
+ [{"s":"f_off","t":"Every afternoon, we run off without a word.","tail":0.8,"sfx":[["whoosh",0.4],["crickets","e-0.1"]]},
+  {"s":"f_count","t":"He has driven us for twelve years. Not one flower.","tail":0.8,"sfx":[["crickets","e-0.2"]]},
+  {"s":"f_plan","t":"So I told the whole bus my plan.","tail":0.5,"sfx":[["click","e-0.2"]]}],
+ [{"s":"f_wait","t":"Next morning, the whole bus waited at his stop.","tail":0.5,"sfx":[["whoosh",0.6],["ding","e"]]},
+  {"s":"f_thanks","t":"Then we all said thank you. At the same time.","tail":1.3,"sfx":[["cheer","e+0.1"],["pop","e+0.25"]]},
+  {"s":"f_bloom","t":"His whole bus turned into a garden.","tail":0.9,"sfx":[["holy","e-0.4"]]}],
+ [{"s":"f_quiet","t":"He did not say a word. He just smiled.","tail":0.8},
+  {"s":"f_back","t":"Then he said thank you back. To all of us.","tail":0.8,"sfx":[["pop",1.5],["pop",1.65],["pop",1.8],["pop",1.95]]},
+  {"s":"x_end","t":"Now I sneeze all the way to school.","tail":2.0,"sfx":[["boing","e+0.1"],["cheer","e+0.6"]]}]
+ ]}
