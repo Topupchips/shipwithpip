@@ -66,8 +66,8 @@ m_idea(q,U,D){const k=sm(U/D);moon();at(H,0,0,-2.6);DR.rotation.y=-1.7;put(K,-.6
 m_ride(q,U,D){const k=sm(U/D),y=lp(30,8,k);L.indoor();L.night(.85,0x2a3a7a);ST.visible=true;at(E,0,-60,-6);E.scale.setScalar(9);at(SUN,-30,-20,-90);at(H,0,y,0,.3+U*.15);DR.rotation.y=0;
  put(K,.3,-.6,{s:.85,y:y+R,f:'joy',p:'up',ry:.3+U*.15,jump:.1*Math.abs(sn(U*6))});cam(lp(3,1.5,k),y+lp(4.6,3.4,k),9.5,0,y+1.8,0,58);light(0,0,10)},
 m_door(q,U,D){const k=sm(U/D),t=1.0;town(1);at(H,0,0,-2.2);at(NB,0,0,-4);DR.rotation.y=-1.7;put(OM,0,-.15,{f:'happy',p:'idle'});put(K,-1.6,.9,{s:.85,f:'joy',p:'idle',ry:.4});
- put(GP,2.1,1.6,{f:U>t?'shock':'happy',p:U>t?'gasp':'idle',ry:-1.1,react:t});const c=sm((U-t)*2.2);at(CUP,1.7,lp(1.4,.1,c*c),2.4,0);CUP.rotation.z=lp(0,1.5,c);
- cam(lp(2.6,2.0,k),2.4,lp(8.2,7.4,k),.2,1.8,0,54);light(0,0,8)},
+ put(GP,1.5,2.3,{f:U>t?'shock':'happy',p:U>t?'gasp':'idle',ry:-1.1,react:t});const c=sm((U-t)*2.2);at(CUP,1.1,lp(1.4,.1,c*c),2.4,0);CUP.rotation.z=lp(0,1.5,c);
+ cam(lp(2.2,1.6,k),2.4,lp(8.6,7.8,k),.3,1.8,.4,56);light(0,0,8)},
 m_bro(q,U,D){const k=sm(U/D);town(1);at(H,0,0,-3.2);at(NB,0,0,-5);DR.rotation.y=-1.7;put(GP,-.5,.6,{f:'joy',p:'plead',ry:.9,react:.4,talk:U>.4&&U<1.2});put(OM,.55,.6,{f:'joy',p:'plead',ry:-.9,react:.6});put(K,1.6,1.4,{s:.85,f:'joy',p:'up',ry:-.4});
  say('BIG BROTHER?',-.5,2.8,.6,.3,.85,D-.3);cam(lp(.3,0,k),2.0,lp(6.0,5.2,k),.2,1.9,.4,52);light(0,0,6)},
 x_end(q,U,D){const k=sm((U-.2)/(D-.4));town(.38);clockAt(14,0,-9);at(H,4.4,0,-3,-.35);put(K,-.8,3.2,{s:.85,f:'shock',p:'gasp',ry:PI-.15,nod:-.45,react:.4});put(GP,.3,3.5,{s:.95,f:'shock',p:'idle',ry:PI,nod:-.45});put(OM,1.3,3.3,{f:'ask',p:'idle',ry:PI+.2,nod:-.45});
