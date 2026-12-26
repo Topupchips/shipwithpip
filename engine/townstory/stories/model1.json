@@ -1,0 +1,20 @@
+{"id":"model1","title":"Grandpa's model of our town has a tiny me in it","voice":"af_heart","speed":1.0,"song":true,
+ "caption":"Grandpa's model of our town has a tiny me in it, and the tiny me does everything I do. Send this to the grandpa who would stay up all night for you.","tags":["storytime","animation","mindbender","wholesome","shipwithpip"],
+ "score":[["groove","g_rule","g_morn"],["tense","g_drip","g_his"],["groove","g_stop","g_up"],["tense","g_hands","g_hands"],["groove","x_end","x_end"]],
+ "takes":[
+ [{"s":"g_rule","t":"Grandpa built a model of our whole town in his garage.","tail":0.5,"sfx":[["whoosh",0.3],["ding","e+0.05"]]},
+  {"s":"g_rain","t":"For a week it has rained on our school. Only there.","tail":0.6,"sfx":[["splash",0.5],["splash","e-0.3"]]}],
+ [{"s":"g_tiny","t":"His tiny garage has a tiny model. And a tiny me.","tail":0.6,"sfx":[["pop","e-0.5"]]},
+  {"s":"g_wave","t":"When I wave, he waves. Not after me. With me.","tail":0.6,"sfx":[["boing",0.3]]},
+  {"s":"g_lamp","t":"So I put a toy lamp on the dark bus stop.","tail":0.5,"sfx":[["click","e-0.3"],["ding","e+0.05"]]},
+  {"s":"g_morn","t":"The next morning, the real bus stop had a real lamp.","tail":0.8,"sfx":[["holy","e-0.4"]]}],
+ [{"s":"g_drip","t":"Then I saw it. The roof drips on the tiny school.","tail":0.6,"sfx":[["splash",1.0],["splash",1.8],["splash","e+0.2"]]},
+  {"s":"g_shake","t":"If we move the model, the whole tiny town shakes.","tail":0.5,"sfx":[["rumble","e-0.6"]]},
+  {"s":"g_flood","t":"If we leave it, the tiny school floods by morning.","tail":0.7,"sfx":[["splash","e-0.4"],["heart","e+0.1"]]},
+  {"s":"g_hold","t":"So grandpa and I held our hands over it. All night.","tail":0.7,"sfx":[["crickets",0.5]]},
+  {"s":"g_his","t":"In the model, tiny grandpa and tiny me did the same.","tail":0.7,"sfx":[["pop","e-0.2"]]}],
+ [{"s":"g_stop","t":"And in the morning, the rain on our real school stopped.","tail":0.7,"sfx":[["ding","e-0.2"]]},
+  {"s":"g_up","t":"That is when we went outside and looked up.","tail":0.8,"sfx":[["slideup","e-0.2"]]},
+  {"s":"g_hands","t":"Over our school were two giant hands, holding off the rain.","tail":1.0,"sfx":[["holy","e-0.6"],["rumble","e+0.1"]]},
+  {"s":"x_end","t":"Grandpa fixed the leak. I bet a bigger one did too.","tail":2.0,"sfx":[["click",0.6],["click",1.0],["ding","e+0.2"]]}]
+ ]}
