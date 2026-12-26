@@ -1,0 +1,21 @@
+{"id":"four1","title":"Every day at four twelve, a train stops at our closed station","voice":"af_heart","speed":1.0,"song":true,
+ "caption":"Every day at four twelve, a train stops at our closed station, and today the woman on it knew my name. Would you have got on?","tags":["mindbender","storytime","animation","timetravel","shipwithpip"],
+ "score":[["drone","f_rule","f_wish"],["tense","f_name","f_ifnot"],["drone","f_tear","x_end"]],
+ "takes":[
+ [{"s":"f_rule","t":"Every day at four twelve, a train stops at our closed station.","tail":0.5,"sfx":[["whoosh",0.2],["ding","e+0.05"]]},
+  {"s":"f_rust","t":"The tracks are rusty. The last real train ran fifty years ago.","tail":0.5},
+  {"s":"f_off","t":"One woman gets off. She wears a yellow scarf.","tail":0.5,"sfx":[["click",0.3]]},
+  {"s":"f_clock","t":"She looks at the clock. Then she gets back on.","tail":0.6,"sfx":[["click","e-0.3"]]},
+  {"s":"f_half","t":"She always holds half a ticket.","tail":0.6}],
+ [{"s":"f_wish","t":"On my birthday, I said I could not wait to grow up.","tail":0.6,"sfx":[["whoosh","e-0.4"]]}],
+ [{"s":"f_name","t":"The next day, she got off and said my name.","tail":0.7,"sfx":[["sting","e+0.05"]]},
+  {"s":"f_dont","t":"She said, please do not get on.","tail":0.6},
+  {"s":"f_door","t":"Then the door opened. For me.","tail":0.7,"sfx":[["slideup",0.3],["heart","e+0.1"]]},
+  {"s":"f_pock","t":"In my pocket was the other half of her ticket.","tail":0.8,"sfx":[["pop","e-0.2"]]},
+  {"s":"f_same","t":"Same scarf. Same ticket. She was me.","tail":0.9,"sfx":[["rumble","e+0.1"]]},
+  {"s":"f_if","t":"If I get on, I skip being a kid.","tail":0.5},
+  {"s":"f_ifnot","t":"If I do not, she was never here.","tail":0.8,"sfx":[["heart",0.3]]}],
+ [{"s":"f_tear","t":"So I tore my half in two.","tail":0.6,"sfx":[["whoosh","e-0.2"]]},
+  {"s":"f_smile","t":"She smiled at me. Then the doors closed.","tail":0.7,"sfx":[["thud","e-0.2"],["whoosh","e+0.2"]]},
+  {"s":"x_end","t":"For the first time ever, the clock said four thirteen.","tail":2.4,"sfx":[["click","e-0.6"],["holy","e+0.1"]]}]
+ ]}
