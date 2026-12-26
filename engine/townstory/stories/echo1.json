@@ -1,0 +1,21 @@
+{"id":"echo1","series":"echo","part":1,"title":"She can walk into any sound she has ever heard","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound she hears, but every sound she uses is gone for her forever. Send this to your mom.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e_card","e_laugh"],["tense","e_lost","e_tower"],["tense","e_stuck","e_home"],["groove","e_quiet","e_secret"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e_card","t":"My name is Wren. I can walk into any sound I hear.","tail":0.5,"sfx":[["ding",0.4],["whoosh","e-0.6"]]},
+  {"s":"e_bell","t":"Hear the school bell, step in, and I come out there.","tail":0.5,"sfx":[["whoosh",0.2],["pop",0.5],["ding","e+0.1"]]},
+  {"s":"e_cost","t":"But every sound I use is gone for me. Forever.","tail":0.6,"sfx":[["crickets","e-0.4"]]},
+  {"s":"e_birds","t":"I used the birds once. Spring has been quiet ever since.","tail":0.5},
+  {"s":"e_laugh","t":"The one sound I never use is my mom's laugh.","tail":0.7,"sfx":[["boing",0.6]]}],
+ [{"s":"e_lost","t":"Then a little boy got lost, and night was coming fast.","tail":0.5,"sfx":[["heart","e-0.5"]]},
+  {"s":"e_whistle","t":"Far away, very small, I heard his whistle.","tail":0.6,"sfx":[["squeak",1.4],["squeak","e+0.1"]]},
+  {"s":"e_step","t":"So I stepped in. Goodbye, whistle.","tail":0.5,"sfx":[["whoosh","e-0.7"],["pop","e-0.2"]]},
+  {"s":"e_tower","t":"He was way up on the old water tower.","tail":0.6,"sfx":[["pop",0.2],["rumble","e-0.2"]]}],
+ [{"s":"e_stuck","t":"The ladder was gone. The only way down was a sound.","tail":0.5,"sfx":[["thud",0.6]]},
+  {"s":"e_think","t":"A sound from home. I had only one left.","tail":0.8,"sfx":[["heart","e-0.3"]]},
+  {"s":"e_choose","t":"So I thought of my mom laughing, and we stepped in.","tail":0.5,"sfx":[["whoosh","e-0.6"],["pop","e-0.1"]]},
+  {"s":"e_home","t":"We came out in our kitchen, right next to Mom.","tail":0.5,"sfx":[["pop",0.2],["cheer","e-0.3"]]}],
+ [{"s":"e_quiet","t":"Mom laughed and laughed. I saw it. I could not hear it.","tail":0.8},
+  {"s":"e_secret","t":"I never told her. I just laugh with her now.","tail":0.8,"sfx":[["holy","e-0.6"]]}],
+ [{"s":"x_end","t":"That night, the whole town went silent. And I used nothing.","tail":2.0,"sfx":[["rumble",0.4],["click","e+0.3"]]}]
+ ]}

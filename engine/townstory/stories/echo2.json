@@ -1,0 +1,19 @@
+{"id":"echo2","series":"echo","part":2,"title":"Someone stole every sound in our town","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Today someone took every sound in town. Send this to the friend who always calls you back.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e2_card","e2_none"],["tense","e2_bark","e2_why"],["tense","e2_choice","e2_choice"],["groove","e2_idea","e2_town"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e2_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e2_silent","t":"This morning, our whole town woke up silent.","tail":0.6,"sfx":[["crickets","e-0.2"]]},
+  {"s":"e2_none","t":"No bells. No birds. Nothing left for me to walk into.","tail":0.5,"sfx":[["click","e-0.8"],["click","e-0.3"]]}],
+ [{"s":"e2_bark","t":"Then, very far away, a dog barked. From the lighthouse.","tail":0.5,"sfx":[["bark",1.2]]},
+  {"s":"e2_step","t":"So I stepped in. Goodbye, barking.","tail":0.5,"sfx":[["whoosh","e-0.7"],["pop","e-0.2"]]},
+  {"s":"e2_jars","t":"Inside were a thousand jars. Each one held a sound.","tail":0.6,"sfx":[["pop",0.2],["holy","e-0.5"]]},
+  {"s":"e2_boy","t":"And one boy, all alone, playing them to fill the quiet.","tail":0.5,"sfx":[["pop",1.4]]},
+  {"s":"e2_why","t":"He said, nobody ever comes here. The sounds keep me company.","tail":0.6}],
+ [{"s":"e2_choice","t":"If I took them back, he would be alone again.","tail":0.8,"sfx":[["heart","e-0.4"]]}],
+ [{"s":"e2_idea","t":"So I said, call me every night. Each hello is a new sound.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"e2_cost","t":"I can walk into every hello. I will never hear one.","tail":0.7},
+  {"s":"e2_free","t":"Then we opened every jar.","tail":0.5,"sfx":[["pop",0.4],["pop",0.7],["pop",1.0],["whoosh","e-0.1"]]},
+  {"s":"e2_town","t":"And the whole town got its sound back.","tail":0.6,"sfx":[["cheer",0.2],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"But one jar was left. It said, Wren's mom, laughing.","tail":2.0,"sfx":[["heart",0.4],["rumble","e+0.2"]]}]
+ ]}
