@@ -1,0 +1,20 @@
+{"id":"cellar1","title":"One minute in our cellar is one year up here","voice":"af_heart","speed":1.0,"song":true,
+ "caption":"One minute in our cellar is one year up here. Would you have gone down? Send this to the grandpa who would do anything for you.","tags":["mindbender","storytime","animation","wholesome","shipwithpip"],
+ "score":[["drone","c_rule","c_never"],["groove","c_wish","c_down"],["drone","c_oven","c_if"],["groove","c_go","x_end"]],
+ "takes":[
+ [{"s":"c_rule","t":"In our house, one minute in the cellar is one year up here.","tail":0.5,"sfx":[["whoosh",0.3],["click",1.2],["click",1.7],["click",2.2]]},
+  {"s":"c_cake","t":"Every year on my sister's birthday, a cake waits on the top step.","tail":0.5,"sfx":[["ding","e+0.05"]]},
+  {"s":"c_note","t":"The note always says the same thing.","tail":0.9,"sfx":[["sting","e+0.1"]]}],
+ [{"s":"c_gpa","t":"Grandpa went down for milk the day she was born.","tail":0.4},
+  {"s":"c_never","t":"He never came back up.","tail":0.9,"sfx":[["heart",0.4]]}],
+ [{"s":"c_wish","t":"This year she turned seven. Her one wish was Grandpa.","tail":0.6,"sfx":[["whoosh","e-0.3"]]},
+  {"s":"c_down","t":"So I went down. Just for one minute.","tail":0.7,"sfx":[["creak",0.2],["step",1.2],["step",1.6],["step",2.0]]}],
+ [{"s":"c_oven","t":"Down there was a warm oven, and Grandpa, in an apron.","tail":0.8,"sfx":[["holy","e-0.6"]]},
+  {"s":"c_mins","t":"For him, it had only been seven minutes.","tail":0.8,"sfx":[["heart",0.6]]},
+  {"s":"c_why","t":"One cake takes one minute. One minute is one birthday up there.","tail":0.6,"sfx":[["ding","e+0.05"]]},
+  {"s":"c_if","t":"If he goes up, no more cakes. If he stays, he misses all of her.","tail":0.9,"sfx":[["heart",0.5]]}],
+ [{"s":"c_go","t":"So I said, go up. I will bake this one.","tail":0.6},
+  {"s":"c_up","t":"He climbed into the light.","tail":0.8,"sfx":[["slideup",0.2],["holy","e-0.2"]]},
+  {"s":"c_bake","t":"I baked one cake. It took one minute.","tail":0.6,"sfx":[["ding","e+0.1"]]},
+  {"s":"x_end","t":"Up there, she was eight. I lost one year. She got her grandpa back.","tail":2.2,"sfx":[["cheer",0.3],["sting","e+0.2"]]}]
+ ]}
