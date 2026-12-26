@@ -1,0 +1,20 @@
+{"id":"moon13","title":"When our town clock strikes thirteen, one house swaps with the moon","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"When our town clock strikes thirteen, one house swaps places with the moon. Last night it was mine. Send this to your grandpa.","tags":["adventure","storytime","animation","wholesome","shipwithpip"],
+ "score":[["groove","m_rule","m_strike"],["tense","m_up","m_up"],["groove","m_moon","m_why"],["tense","m_clock","m_give"],["groove","m_idea","m_ride"],["groove","m_door","x_end"]],
+ "takes":[
+ [{"s":"m_rule","t":"When our town clock strikes thirteen, one house swaps with the moon.","tail":0.5,"sfx":[["ding",0.05],["whoosh","e-0.6"]]},
+  {"s":"m_back","t":"At sunrise it comes back. With one person inside.","tail":0.5,"sfx":[["slideup","e-0.4"],["thud","e+0.1"]]},
+  {"s":"m_roof","t":"Every summer night, I sleep on our roof.","tail":0.4,"sfx":[["crickets",0.1]]},
+  {"s":"m_strike","t":"Last night, the clock struck thirteen.","tail":0.6,"sfx":[["ding",0.5],["ding","e+0.1"]]},
+  {"s":"m_up","t":"And my whole house went up. With me on the roof.","tail":0.6,"sfx":[["rumble",0.2],["whoosh","e-0.5"]]}],
+ [{"s":"m_moon","t":"On the moon, somebody already had a garden.","tail":0.5,"sfx":[["holy","e-0.3"]]},
+  {"s":"m_old","t":"An old man. He came up fifty years ago.","tail":0.4,"sfx":[["pop",0.3]]},
+  {"s":"m_why","t":"He gave his ride home to a little boy.","tail":0.6}],
+ [{"s":"m_clock","t":"Now sunrise was one hour away. Only one could go.","tail":0.6,"sfx":[["click",0.4],["heart","e+0.1"]]},
+  {"s":"m_give","t":"He opened my front door and said, you go.","tail":0.8,"sfx":[["click",0.5]]}],
+ [{"s":"m_idea","t":"But the rule only counts who is inside.","tail":0.5,"sfx":[["ding","e-0.3"]]},
+  {"s":"m_ride","t":"So he took my bed. I rode home on the roof.","tail":0.7,"sfx":[["whoosh",0.2],["cheer","e-0.4"]]}],
+ [{"s":"m_door","t":"Grandpa opened the door, and dropped his cup.","tail":0.5,"sfx":[["thud","e-0.2"]]},
+  {"s":"m_bro","t":"That little boy, fifty years ago, was my grandpa.","tail":0.7,"sfx":[["holy","e-0.3"]]},
+  {"s":"x_end","t":"And tonight, the town clock says fourteen.","tail":2.0,"sfx":[["ding",0.3],["rumble","e+0.3"]]}]
+ ]}
