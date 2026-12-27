@@ -1,0 +1,22 @@
+{"id":"echo4","series":"echo","part":4,"title":"She gave up her own name to bring a stranger home","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight she spent her own name. Send this to the friend who always calls you back.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e4_card","e4_fog"],["tense","e4_lark","e4_lark"],["groove","e4_name","e4_horn"],["tense","e4_tide","e4_step"],["groove","e4_dock","e4_kept"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e4_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e4_jar","t":"On the dock sat Mom's hum, in a jar. And small footprints.","tail":0.5,"sfx":[["pop",0.3]]},
+  {"s":"e4_tob","t":"Tobin said, go. I will shout your name every minute.","tail":0.5,"sfx":[["ding","e-0.2"]]},
+  {"s":"e4_fog","t":"The footprints led into the fog, to the old boathouse.","tail":0.5,"sfx":[["step",0.4],["step",1.0],["step",1.6],["whoosh","e-0.4"]]}],
+ [{"s":"e4_lark","t":"Inside, a girl my size was catching a sound with a net.","tail":0.6,"sfx":[["whoosh",0.6],["pop","e-0.4"]]},
+  {"s":"e4_name","t":"Her name was Lark. She keeps every sound I give up.","tail":0.5,"sfx":[["ding",0.4]]},
+  {"s":"e4_why","t":"So they are not gone, she said. Just kept for you.","tail":0.7,"sfx":[["holy",0.4]]},
+  {"s":"e4_horn","t":"Even the foghorn. Its jar had cracked, so she fixed it.","tail":0.5,"sfx":[["click",0.5],["ding","e-0.2"]]}],
+ [{"s":"e4_tide","t":"Then the tide came in. Fast.","tail":0.6,"sfx":[["splash",0.2],["rumble",0.5],["splash","e-0.2"]]},
+  {"s":"e4_door","t":"The door went under. And Lark cannot walk into sounds.","tail":0.6,"sfx":[["splash",0.3],["heart","e-0.3"]]},
+  {"s":"e4_far","t":"Then, far away, right on the minute. Wren! Wren!","tail":0.5,"sfx":[["ding",0.9]]},
+  {"s":"e4_think","t":"My name. The sound I have heard more than any other.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e4_step","t":"I took Lark's hand. Goodbye, my name.","tail":0.7,"sfx":[["whoosh","e-0.8"],["pop","e-0.3"]]}],
+ [{"s":"e4_dock","t":"We came out on the dock. Lark, and every jar.","tail":0.5,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e4_cost","t":"Tobin yelled my name. His mouth moved. Nothing came.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e4_kept","t":"Lark handed me a new jar. It said, Wren.","tail":0.8,"sfx":[["holy",0.3],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"Then she said, your grandma gave me my first jar.","tail":2.0,"sfx":[["heart",0.4],["rumble","e+0.2"]]}]
+ ]}
