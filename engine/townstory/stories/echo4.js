@@ -48,7 +48,7 @@ e4_card(q,U,D){X.extras(3);L.board([['ECHO','#ffd928'],['EPISODE 4','#ffffff']],
  L.spin(L.ring(GOLD),.3,1.3,.6,U,.9*(U<.9?1:L.gone(.9,U)));L.burst(.3,1.3,.7,.25,U,GOLD);
  put(W,.3,.8,{s:.85*L.come(.25,U),f:'smug',p:U>1.3?'hips':'idle',talk:U>.4&&U<D-.6,react:.4});
  cam(lp(.0,.3,sm(U/D)),2.0,lp(5.4,4.9,sm(U/D)),.3,1.9,.2);light(0,0,6)},
-e4_jar(q,U,D){const k=sm(U/D);seaOut(U,-2.5);dock.visible=true;dock.position.set(0,0,1.2);post.visible=true;post.position.set(.6,0,.6);prints.visible=true;prints.position.set(1.1,0,0);prints.scale.set(1.3,1,1.3);
+e4_jar(q,U,D){const k=sm(U/D);seaOut(U,-2.5);dock.visible=true;dock.position.set(0,0,1.2);post.visible=true;post.position.set(.6,0,.6);prints.visible=true;prints.position.set(1.1,0,1.0);prints.scale.set(1.3,1,.65);
  humJar.visible=true;humJar.position.set(.6,1.38,.6);humJar.scale.setScalar(1.3);humJar.u.core.scale.setScalar(1+sn(U*5)*.15);
  put(W,-.75,1.7,{s:.85,f:'ask',p:U>1.4?'point':'idle',ry:.4,react:1.4});
  cam(lp(-.1,.1,k),lp(3.0,2.8,k),lp(6.0,5.4,k),.2,1.1,.4,56);light(0,0,6)},
@@ -60,17 +60,17 @@ e4_fog(q,U,D){const k=sm(U/D);seaOut(U,-6);rocks.visible=true;rocks.position.set
  cam(lp(-.6,-.2,k),2.6,lp(5.8,3.4,k),.2,1.6,-8,54);light(0,-4,12)},
 e4_lark(q,U,D){const k=sm(U/D);inside();
  put(LK,.6,-.3,{s:.85,f:'joy',p:'up',ry:-.2,jump:U>1.5&&U<2?.15:0});netAt(1.05,3.15,-.3,-.35);L.notes(0,4,[-3.2,3.6,-2.8],[1.05,3.2,-.3],U,JC[2],.45,.8,.4);
- put(W,-1.6,1.0,{s:.85,f:'shock',p:'gasp',ry:.6,react:.4});
+ put(W,-1.05,1.0,{s:.85,f:'shock',p:'gasp',ry:.6,react:.4});
  cam(lp(-.3,.0,k),2.1,lp(6.0,5.4,k),0,1.9,-.6,54);light(0,0,6)},
 e4_name(q,U,D){const k=sm(U/D);inside();
  put(LK,.6,.4,{s:.85,f:'happy',p:U<1.4?'wave':'idle',ry:-.5,talk:U>.2&&U<D-.4});put(W,-.6,.6,{s:.85,f:'ask',p:'idle',ry:.5});
  cam(lp(.1,-.1,k),1.95,lp(4.8,4.3,k),0,1.75,.2);light(0,0,6)},
 e4_why(q,U,D){const k=sm(U/D);inside();
- put(LK,.6,.4,{s:.85,f:'happy',p:'plead',ry:-.5,talk:U<D-.5});birdJar.visible=true;birdJar.position.set(.15,1.0,.95);birdJar.scale.setScalar(1.1);birdJar.u.core.scale.setScalar(1+sn(U*5)*.15);
+ put(LK,.6,.4,{s:.85,f:'happy',p:'plead',ry:-.5,talk:U<D-.5});birdJar.visible=true;birdJar.position.set(0,.55,1.3);birdJar.scale.setScalar(.95);birdJar.u.core.scale.setScalar(1+sn(U*5)*.15);
  put(W,-.6,.6,{s:.85,f:U>1.5?'happy':'ask',p:U>1.5?'plead':'idle',ry:.5,react:1.5});
  cam(lp(-.1,.1,k),1.9,lp(4.4,3.9,k),0,1.6,.3);light(0,0,6)},
 e4_horn(q,U,D){const k=sm(U/D);inside();stool.visible=true;stool.position.set(0,0,.2);hornJar.visible=true;hornJar.position.set(0,.9,.2);hornJar.scale.setScalar(1.6);hornJar.u.core.scale.setScalar(1+sn(U*5)*.15);
- put(LK,1.1,-.1,{s:.85,f:'smug',p:'hips',ry:-.5});put(W,-1.1,.1,{s:.85,f:'joy',p:'point',ry:.5,react:.6});
+ put(LK,.85,-.1,{s:.85,f:'smug',p:'hips',ry:-.5});put(W,-.85,.1,{s:.85,f:'joy',p:'point',ry:.5,react:.6});
  cam(lp(-.2,.1,k),2.0,lp(5.4,4.9,k),0,1.6,-.1);light(0,0,6)},
 e4_tide(q,U,D){const k=sm(U/D),h=lp(.02,.35,sm(U/D));inside(h);
  put(LK,.8,.2,{s:.85,f:'shock',p:'gasp',ry:-.3,react:.3});put(W,-.8,.4,{s:.85,f:'shock',p:'gasp',ry:.3,react:.2});
@@ -79,7 +79,7 @@ e4_door(q,U,D){const k=sm(U/D),h=lp(.4,.9,k);inside(h);
  put(LK,.7,.4,{s:.85,f:'worry',p:'plead',ry:-.4});put(W,-.7,.6,{s:.85,f:'worry',p:U>1.6?'chin':'idle',ry:.4});
  cam(lp(0,.2,k),2.3,lp(5.8,5.2,k),0,1.5,-1.4,54);light(0,0,6)},
 e4_far(q,U,D){const k=sm(U/D);inside(.9);L.notes(0,5,[-2.6,3.6,-3.1],[-.6,2.6,.6],U,GOLD,.5,.8,.3);
- put(W,-.2,.6,{s:.85,f:U>1.0?'shock':'worry',p:'ear',ry:-.3,react:1.0});put(LK,1.2,.2,{s:.85,f:'ask',p:'idle',ry:-.5});
+ put(W,-.2,.6,{s:.85,f:U>1.0?'shock':'worry',p:'ear',ry:-.3,react:1.0});put(LK,.75,.2,{s:.85,f:'ask',p:'idle',ry:-.5});
  if(U>.9)say('WREN! WREN!',-2.3,4.5,-2.9,.9,.7);cam(lp(-.3,-.5,k),2.3,lp(5.6,5.1,k),-.6,2.2,-.8,56);light(0,0,6)},
 e4_think(q,U,D){const k=sm(U/D);inside(.9);L.dim(.5);L.lamp.position.set(.4,3.0,1.6);
  put(W,0,.6,{s:.85,f:'flat',p:'chin',ry:.1,hy:sn(U*1.5)*.15});cam(lp(.2,0,k),2.0,lp(3.9,3.4,k),0,1.9,.4);light(0,0,5)},
@@ -95,7 +95,7 @@ e4_cost(q,U,D){const k=sm(U/D);seaOut(U,-3);dock.visible=true;dock.position.set(
  put(TB,.7,.6,{s:.85,f:'shout',p:'fists',ry:-.5,talk:U>.3&&U<D-.6});put(W,-.7,.8,{s:.85,f:U>1.4?'flat':'happy',p:'idle',ry:.5,react:1.4});
  if(U>.4)say('WREN!',.7,3.0,.6,.4,.75);cam(lp(.1,0,k),1.95,lp(4.8,4.3,k),0,1.75,.5);light(0,0,6)},
 e4_kept(q,U,D){const k=sm(U/D);seaOut(U,-3);dock.visible=true;dock.position.set(0,0,1.2);
- put(LK,.6,.5,{s:.85,f:'happy',p:'plead',ry:-.5});nameJar.visible=true;nameJar.position.set(.15,1.05,1.05);nameJar.scale.setScalar(1.15);nameJar.u.core.scale.setScalar(1+sn(U*5)*.15);
+ put(LK,.6,.5,{s:.85,f:'happy',p:'plead',ry:-.5});nameJar.visible=true;nameJar.position.set(0,.55,1.3);nameJar.scale.setScalar(.95);nameJar.u.core.scale.setScalar(1+sn(U*5)*.15);
  put(W,-.6,.7,{s:.85,f:U>1.2?'joy':'ask',p:U>1.2?'plead':'idle',ry:.5,react:1.2});
  cam(lp(.1,-.1,k),1.9,lp(4.4,3.9,k),0,1.6,.4);light(0,0,6)},
 x_end(q,U,D){const k=sm(U/D);seaOut(U,-3);dock.visible=true;dock.position.set(0,0,1.2);pile(2.8,-.4);
