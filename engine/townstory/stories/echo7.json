@@ -1,0 +1,21 @@
+{"id":"echo7","series":"echo","part":7,"title":"She spent her best friend's gift to bring thirty kids home","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight she spent the one her friend gave back. Send this to the friend who always shares.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e7_card","e7_cost"],["tense","e7_snow","e7_go"],["groove","e7_home","e7_paint"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e7_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e7_birds","t":"Birds sang at my window all night. And I heard them!","tail":0.6,"sfx":[["holy","e-0.3"]]},
+  {"s":"e7_gave","t":"But I gave birds up, long ago. So who gave them back?","tail":0.6},
+  {"s":"e7_lark","t":"I ran to Lark. Her jar of birds was open, and empty.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"e7_cost","t":"Lark smiled. I gave them back. Now I can never hear birds.","tail":0.8,"sfx":[["heart","e-0.3"]]}],
+ [{"s":"e7_snow","t":"That evening, a snowstorm. Thirty kids were lost on the sled hill.","tail":0.6,"sfx":[["whoosh",0.4],["rumble","e-0.4"]]},
+  {"s":"e7_bells","t":"Their sleds had bells. I heard them ringing far up the hill.","tail":0.5,"sfx":[["ding",0.8],["ding",1.6],["ding","e-0.2"]]},
+  {"s":"e7_step","t":"I walked into the bells. Goodbye, sled bells.","tail":0.7,"sfx":[["whoosh","e-0.7"],["pop","e-0.3"]]},
+  {"s":"e7_found","t":"I came out in the snow. Thirty cold kids, and no way home.","tail":0.6,"sfx":[["pop",0.1],["heart","e-0.3"]]},
+  {"s":"e7_need","t":"I needed a sound from home. Then I heard it.","tail":0.6,"sfx":[["holy","e-0.2"]]},
+  {"s":"e7_go","t":"The birds Lark gave me. Everybody hold hands. Goodbye, birds.","tail":0.7,"sfx":[["whoosh","e-0.8"],["pop","e-0.3"]]}],
+ [{"s":"e7_home","t":"We came out in my bedroom. All thirty, and me.","tail":0.6,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e7_sorry","t":"I told Lark I spent her gift. I was so sorry.","tail":0.6},
+  {"s":"e7_said","t":"Lark said, that is what gifts are for. She was not sad.","tail":0.7,"sfx":[["holy",0.4]]},
+  {"s":"e7_paint","t":"Next day, thirty kids painted thirty birds on Lark's door.","tail":0.8,"sfx":[["pop",0.6],["pop",1.0],["pop",1.4],["pop",1.8],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"Her last jar was locked. It said, for when Wren runs out.","tail":2.0,"sfx":[["click",0.6],["heart","e-0.2"],["rumble","e+0.2"]]}]
+ ]}
