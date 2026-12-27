@@ -1,0 +1,21 @@
+{"id":"echo6","series":"echo","part":6,"title":"She gave up the sound of clapping to bring twenty people down","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight it was the sound of clapping. Send this to your mom.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e6_card","e6_fair"],["tense","e6_dark","e6_go"],["groove","e6_down","e6_wave"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e6_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e6_ask","t":"Grandma said, ask your mom. So I asked.","tail":0.5},
+  {"s":"e6_mom","t":"Mom smiled. I walked into sounds too, long before you.","tail":0.7,"sfx":[["holy",0.4]]},
+  {"s":"e6_cry","t":"The last sound I ever used was your first cry.","tail":0.7,"sfx":[["ding",0.5]]},
+  {"s":"e6_stop","t":"Then I stopped, so I could hear every sound you made.","tail":0.8,"sfx":[["holy","e-0.3"]]}],
+ [{"s":"e6_fair","t":"That night, the winter fair. Music played on the big wheel.","tail":0.5,"sfx":[["cheer",0.3]]},
+  {"s":"e6_dark","t":"Then every light went out, and the big wheel stopped.","tail":0.6,"sfx":[["click",0.6],["thud",0.7],["rumble","e-0.4"]]},
+  {"s":"e6_top","t":"Twenty people were stuck at the very top, in the cold.","tail":0.6,"sfx":[["heart","e-0.3"]]},
+  {"s":"e6_step","t":"I heard that music all night. Goodbye, music.","tail":0.7,"sfx":[["whoosh","e-0.7"],["pop","e-0.3"]]},
+  {"s":"e6_up","t":"Now I needed a big sound from down on the ground.","tail":0.6,"sfx":[["pop",0.1],["heart","e-0.3"]]},
+  {"s":"e6_clap","t":"Mom knew. She got the whole town clapping.","tail":0.7,"sfx":[["click",0.5],["click",0.8],["click",1.1],["click",1.4],["click",1.7],["click","e+0.1"],["click","e+0.4"]]},
+  {"s":"e6_go","t":"Everybody hold hands. Goodbye, clapping.","tail":0.7,"sfx":[["whoosh","e-0.8"],["pop","e-0.3"]]}],
+ [{"s":"e6_down","t":"We came out on the ground. All twenty, and me.","tail":0.5,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e6_cost","t":"The town clapped for me. I could not hear one clap.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e6_wave","t":"Mom waved both hands up high. Now everyone cheers like that.","tail":0.8,"sfx":[["holy",0.3],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"That night, birds sang at my window. I gave those up.","tail":2.0,"sfx":[["heart",0.4],["rumble","e+0.2"]]}]
+ ]}
