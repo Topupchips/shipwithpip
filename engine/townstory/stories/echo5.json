@@ -1,0 +1,21 @@
+{"id":"echo5","series":"echo","part":5,"title":"She gave up her grandma's voice to bring twelve kids home","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight it was Grandma's voice. Send this to your grandma.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e5_card","e5_kept"],["tense","e5_storm","e5_chain"],["groove","e5_home","e5_note"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e5_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e5_honk","t":"Lark said Grandma gave her the first jar. So I asked.","tail":0.5,"sfx":[["squeak",0.6],["squeak",0.9]]},
+  {"s":"e5_call","t":"Grandma always calls, dinner, sweet pea. Every Sunday.","tail":0.5,"sfx":[["ding","e-0.3"]]},
+  {"s":"e5_drawer","t":"Then she opened a drawer. Empty jars. Hundreds.","tail":0.6,"sfx":[["creak",0.2],["ding","e-0.2"]]},
+  {"s":"e5_secret","t":"I walked into sounds too, she said. Long ago.","tail":0.7,"sfx":[["holy",0.4]]},
+  {"s":"e5_kept","t":"She kept just one jar. My very first cry.","tail":0.7,"sfx":[["ding",0.5]]}],
+ [{"s":"e5_storm","t":"Then a storm came, and the bridge fell in the river.","tail":0.6,"sfx":[["rumble",0.2],["splash","e-0.5"],["thud","e-0.3"]]},
+  {"s":"e5_stuck","t":"The school bus was stuck on the far side. Twelve kids.","tail":0.6,"sfx":[["heart","e-0.3"]]},
+  {"s":"e5_step","t":"I hear that bus honk every day. Goodbye, honk.","tail":0.7,"sfx":[["whoosh","e-0.7"],["pop","e-0.3"]]},
+  {"s":"e5_inbus","t":"Inside, twelve scared faces. I needed a sound from home.","tail":0.6,"sfx":[["pop",0.1],["heart","e-0.3"]]},
+  {"s":"e5_think","t":"Grandma's voice. The sound of every single Sunday.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e5_chain","t":"Everybody hold hands. Goodbye, Grandma's voice.","tail":0.7,"sfx":[["whoosh","e-0.8"],["pop","e-0.3"]]}],
+ [{"s":"e5_home","t":"We came out in Grandma's kitchen. All twelve, and me.","tail":0.5,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e5_cost","t":"Grandma said, sweet pea. I saw it. I could not hear it.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e5_note","t":"Now she writes it on my napkin. Every Sunday.","tail":0.8,"sfx":[["holy",0.3],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"Then Grandma said, I was not the first. Ask your mom.","tail":2.0,"sfx":[["heart",0.4],["rumble","e+0.2"]]}]
+ ]}
