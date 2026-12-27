@@ -3,7 +3,7 @@
  "score":[["groove","e3_card","e3_jar"],["tense","e3_shelf","e3_horn"],["tense","e3_secret","e3_step"],["groove","e3_boat","e3_cost"],["tense","x_end","x_end"]],
  "takes":[
  [{"s":"e3_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
-  {"s":"e3_jar","t":"The jar said, Mom's laugh. Tobin said it was not his.","tail":0.5,"sfx":[["pop",0.3]]}],
+  {"s":"e3_jar","t":"The jar said, Mom's laugh. The boy said, not mine.","tail":0.5,"sfx":[["pop",0.3]]}],
  [{"s":"e3_shelf","t":"Every jar on that shelf was a sound I had used.","tail":0.5,"sfx":[["click",0.4],["click",0.9],["click",1.4]]},
   {"s":"e3_who","t":"Somebody has been collecting me.","tail":0.8,"sfx":[["heart","e-0.3"]]},
   {"s":"e3_fog","t":"Then the fog came in, thick as milk.","tail":0.5,"sfx":[["whoosh",0.3],["rumble","e-0.5"]]},
@@ -11,7 +11,7 @@
   {"s":"e3_horn","t":"And the foghorn was silent. Its jar was missing.","tail":0.6,"sfx":[["thud","e-0.2"]]}],
  [{"s":"e3_secret","t":"I had one sound I never told anyone about.","tail":0.6},
   {"s":"e3_hum","t":"Mom hums when she is scared. She thinks I never hear.","tail":0.6,"sfx":[["holy",0.5]]},
-  {"s":"e3_plan","t":"I told Tobin, ring the dock bell and do not stop.","tail":0.5,"sfx":[["ding","e-0.3"]]},
+  {"s":"e3_plan","t":"I told the boy, ring the dock bell. Do not stop.","tail":0.5,"sfx":[["ding","e-0.3"]]},
   {"s":"e3_step","t":"Then I stepped into Mom's hum. Goodbye, hum.","tail":0.6,"sfx":[["whoosh","e-0.7"],["pop","e-0.2"]]}],
  [{"s":"e3_boat","t":"I came out on the ferry, right next to her.","tail":0.5,"sfx":[["pop",0.2],["boing",0.9]]},
   {"s":"e3_bell","t":"Far away, the bell rang. I said, steer to that.","tail":0.5,"sfx":[["ding",0.5],["ding",1.3],["ding","e-0.1"]]},
