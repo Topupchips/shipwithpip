@@ -56,10 +56,10 @@ m_race(q,U,D){nite(.5);extras(0);const R=[[DAD,-5,1.0,0],[P.a,-6.5,-.6,.3],[P.c,
 m_dad(q,U,D){room2(.55);L.lamp.intensity=9;const t=1.1,k=sm(U/t);
  if(U<t){bedA.visible=true;bedA.position.set(.9,0,-1.2);const x=lp(-2.4,.9,k),y=.35+ab(sn(k*PI))*1.2;put(DAD,x,lp(.4,-2.0,k),{y,f:'shout',p:'up',ry:.9});DAD.rotation.x=-1.1*k}
  else{inBed(bedA,DAD,.9,-1.2,{f:'flat'});shut(DAD);shoes.visible=true;shoes.position.set(.9,.86,.55);say('ZZZ',1.6,2.7,-1.6,t+.2,.7)}
- put(K,-1.8,.6,{s:.85,f:U>t?'grump':'shock',p:U>t?'cross':'gasp',ry:.4});
+ put(K,-1.3,.6,{s:.85,f:U>t?'grump':'shock',p:U>t?'cross':'gasp',ry:.4});
  const c=sm(U/D);cam(lp(-.3,.0,c),2.4,lp(6.6,6.0,c),-.2,1.3,-.8,56);light(0,0,7)},
 m_sis(q,U,D){L.indoor();room.visible=true;win.material.color.setHex(0xfff2a8);L.lamp.position.set(-1.8,3.2,-1);L.lamp.intensity=8;
- inBed(bedB,SIS,.4,-1.3,{f:'smug',s:.9});ck.visible=true;ck.position.set(2.2,3.3,-3.2);
+ inBed(bedB,SIS,.4,-1.3,{f:'smug',s:.9});ck.visible=true;ck.position.set(1.6,3.3,-3.2);
  const c=sm(U/D);cam(lp(.2,-.1,c),2.2,lp(5.4,4.8,c),.3,1.5,-1.4,56);light(0,0,6)},
 m_mom1(q,U,D){top(.45);lever(0,1.6,-2.2,-.2);mA(-2.6,6.8,-14,1.6);put(MOM,lp(-1.6,.7,sm(U/D)),lp(.6,-.8,sm(U/D)),{f:'flat',p:'idle',ry:2.5,walk:5});
  lan(lp(-1.15,1.15,sm(U/D)),1.15,lp(.75,-.65,sm(U/D)));const c=sm(U/D);cam(lp(.3,-.2,c),2.4,lp(7.4,6.8,c),0,2.2,-1,58);light(0,-1,8)},
@@ -67,35 +67,35 @@ m_mom2(q,U,D){top(.45);mA(-2.2,5.6,-12,1.2);put(MOM,0,0,{f:'happy',p:'hips',talk
  const c=sm(U/D);cam(lp(.1,-.1,c),2.0,lp(5.2,4.7,c),0,1.8,0);light(0,0,6)},
 m_spy(q,U,D){room2(.35);inBed(bedA,K,.0,-1.0,{s:.85,f:'ask',look:sn(U*2)>0?1:-1});
  const c=sm(U/D);cam(0,lp(2.0,1.8,c),lp(4.6,3.8,c),0,1.4,-1.6,50);light(0,0,5)},
-m_lunch(q,U,D){kit2();const n=Math.floor(U*2.2);put(MOM,.3,-1.9,{f:'happy',p:'idle',nod:.35,ry:0});box1.visible=true;box1.position.set(.3,1.21,-2.75);box1.scale.setScalar(.9);
+m_lunch(q,U,D){kit2();const n=Math.floor(U*2.2);tab.visible=true;tab.position.set(.4,0,-.7);put(MOM,1.0,-1.5,{f:'happy',p:'idle',nod:.3,ry:-.5});box1.visible=true;box1.position.set(-.1,1.18,-.5);box1.scale.setScalar(.9);
  lid.rotation.x=-1.6;sand.visible=n>=1;apple.visible=n>=2;note.visible=n>=3;cook.forEach(c=>c.visible=false);
- door.visible=true;door.position.set(-2.6,0,.8);put(K,-2.2,1.0,{s:.85,f:'ask',ry:.7,lean:.1});
- const c=sm(U/D);cam(lp(-.4,-.1,c),2.3,lp(5.8,5.2,c),-.2,1.5,-1.5,56);light(0,0,6)},
+ put(K,-1.45,1.0,{s:.85,f:'ask',ry:.6,lean:.1});
+ const c=sm(U/D);cam(lp(-.2,0,c),2.4,lp(6.8,6.2,c),-.2,1.4,-.6,56);light(0,0,6)},
 m_sew(q,U,D){kit2();tab.visible=true;tab.position.set(.5,0,-1.0);sit(MOM,.5,-2.1,{f:'happy',p:'idle',nod:.4});jack.visible=true;jack.position.set(.5,1.2,-.9);
  patch.visible=U>D-.8;patch.scale.setScalar(Math.max(.01,spring(U-D+.8,15,8)));MOM.u.RA.rotation.x=-1.2+sn(U*9)*.25;MOM.u.LA.rotation.x=-1.1;
- door.visible=true;door.position.set(-2.6,0,.8);put(K,-2.2,1.0,{s:.85,f:'ask',ry:.7,lean:.1});
- const c=sm(U/D);cam(lp(-.3,.0,c),2.5,lp(5.6,5.0,c),0,1.3,-1.0,56);light(0,0,6)},
+ put(K,-1.3,1.0,{s:.85,f:'ask',ry:.6,lean:.1});
+ const c=sm(U/D);cam(lp(-.3,.0,c),2.5,lp(6.6,6.0,c),-.3,1.3,-.8,56);light(0,0,6)},
 m_check(q,U,D){room2(.35);inBed(bedA,K,-.9,-1.4,{s:.85,f:'flat'});shut(K);const n=Math.min(3,1+Math.floor(U/.8));const vis=(U%.8)<.6;
- if(vis)put(MOM,1.9,.2,{f:'happy',p:'idle',ry:-.7,lean:.1});say(['ONE','TWO','THREE'][n-1],1.9,2.75,.2,0,.7);
+ if(vis)put(MOM,1.1,.2,{f:'happy',p:'idle',ry:-.7,lean:.1});say(['ONE','TWO','THREE'][n-1],1.1,2.75,.2,0,.7);
  const c=sm(U/D);cam(lp(.3,.1,c),2.2,lp(6.2,5.6,c),.2,1.3,-.8,56);light(0,0,6)},
 m_hill(q,U,D){L.indoor();nite(.45);L.lawn.visible=hill.visible=tl.visible=true;lever(0,0,-8.2+.0,0);sw.position.y=HY(0,-8.2);
  mA(3.4,9.5,-20,2.0);const z=lp(-1.5,-5.2,sm(U/D)),x=lp(-.6,-.2,sm(U/D));put(MOM,x,z,{y:HY(x,z),f:'flat',p:'idle',ry:PI,walk:5,s:.9});lan(x+.4,HY(x,z)+1.0,z);
  const c=sm(U/D);cam(lp(1.2,.6,c),lp(2.4,3.2,c),lp(7.5,6.5,c),0,2.8,-5,56);light(0,-4,12)},
 m_alone(q,U,D){top(.4);const t=D-1.3,k=sm((U-t)/.3);lever(k,0,-.9,0);mA(2.4,6.2,-12,1.4,U<t+.2);if(U>t+.2)L.dim(.18);
- put(MOM,.0,-.15,{f:U>t?'flat':'happy',p:'up',ry:PI,nod:.2});lan(-.7,.2,.4);
+ put(MOM,.0,-.15,{f:U>t?'flat':'happy',p:'up',ry:PI,nod:.2});
  const c=sm(U/D);cam(lp(-1.0,-1.6,c),2.3,lp(5.6,6.6,c),.2,2.4,-1,56);light(0,-1,7)},
 m_me1(q,U,D){top(.45);lever(0,0,-3.5,0);mA(-2.6,7,-14,1.5);
  put(K,lp(-.6,.3,sm(U/D)),lp(3.2,-2.4,sm(U/D)),{s:.85,f:'joy',p:'idle',ry:PI,run:10});
- put(MOM,-1.6,lp(3.6,1.2,sm(U/D)),{f:U>1?'shock':'flat',p:U>1?'gasp':'idle',ry:PI-.3,walk:U<1?5:0});lan(-1.2,1.15,lp(3.7,1.3,sm(U/D)));
+ put(MOM,-.9,lp(3.6,1.2,sm(U/D)),{f:U>1?'shock':'flat',p:U>1?'gasp':'idle',ry:PI-.3,walk:U<1?5:0});lan(-.5,1.15,lp(3.7,1.3,sm(U/D)));
  const c=sm(U/D);cam(lp(1.2,.8,c),2.5,lp(7.6,7.0,c),-.3,1.8,-.5,58);light(0,-1,8)},
 m_me2(q,U,D){top(.45);const t=D-1.2,k=sm((U-t)/.25);lever(k,-.5,-.6,.15);mA(2.4,6.4,-12,1.5,U<t+.1);if(U>t+.1)L.dim(.2);
  put(K,.35,-.2,{s:.85,f:U>t?'joy':'smug',p:'up',ry:-.5,jump:U>t+.1?ab(sn((U-t)*10))*.15:0});put(MOM,1.9,.9,{f:U>t?'joy':'shock',p:U>t?'plead':'gasp',ry:-.6});lan(2.35,1.15,1.0);
  const c=sm(U/D);cam(lp(.2,.5,c),2.2,lp(7.0,6.4,c),.4,2.2,-1,58);light(0,-1,8)},
 m_sleep(q,U,D){room2(.3);inBed(bedB,MOM,.4,-1.2,{f:'happy'});shut(MOM,'smile');const k=sm(U/1.4);
- put(K,lp(2.2,1.6,k),.3,{s:.85,f:'joy',p:U<1.4?'plead':'idle',ry:-.8,walk:U<1.4?4:0});say('ZZZ',1.3,2.8,-1.9,.8,.7);
+ put(K,lp(1.8,1.25,k),.3,{s:.85,f:'joy',p:U<1.4?'plead':'idle',ry:-.8,walk:U<1.4?4:0});say('ZZZ',1.3,2.8,-1.9,.8,.7);
  const c=sm(U/D);cam(lp(.4,.2,c),2.3,lp(5.4,4.8,c),.6,1.3,-1.2,54);light(0,0,6)},
 x_end(q,U,D){L.indoor();kit.visible=true;L.lamp.position.set(0,3.4,2);L.lamp.intensity=6;const k=spring(U-.6,12,8);
- put(K,-.9,.2,{s:.85,f:'smug',p:'hips',ry:.3});box1.visible=true;box1.position.set(.7,1.22,-2.75);box1.scale.setScalar(1);lid.rotation.x=-1.6;
+ tab.visible=true;tab.position.set(.5,0,-.4);put(K,-.9,.4,{s:.85,f:'smug',p:'hips',ry:.3});box1.visible=true;box1.position.set(.5,1.18,-.4);box1.scale.setScalar(1.3);lid.rotation.x=-1.6;
  sand.visible=apple.visible=note.visible=false;cook.forEach((c,i)=>{c.visible=U>.3+i*.08});
- const c=sm(U/D);cam(lp(-.3,.3,c),2.2,lp(5.4,4.8,c),0,1.6,-1.0,56);light(0,0,6)},
+ const c=sm(U/D);cam(lp(-.3,.1,c),2.2,lp(5.0,4.5,c),-.1,1.5,-.4,56);light(0,0,6)},
 }}
