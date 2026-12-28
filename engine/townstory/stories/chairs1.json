@@ -1,0 +1,18 @@
+{"id":"chairs1","title":"In this town, nobody sits down until everybody has a chair","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, nobody sits down until everybody has a chair. Grandpa stood for forty years. Send this to your grandpa.","tags":["storytime","animation","wholesome","grandpa","shipwithpip"],
+ "score":[["groove","c_rule","c_cin2"],["groove","c_gpa1","c_gpa2"],["tense","c_see1","c_see3"],["groove","c_bday1","x_end"]],
+ "takes":[
+ [{"s":"c_rule","t":"In this town, nobody sits down until everybody has a chair.","tail":0.6,"sfx":[["thud","e-0.3"]]},
+  {"s":"c_bus1","t":"On the bus, one kid had no seat.","tail":0.4,"sfx":[["ding",0.1]]},
+  {"s":"c_bus2","t":"So the whole bus rode home standing.","tail":0.6,"sfx":[["bump",0.3],["bump",1.1]]},
+  {"s":"c_cin1","t":"At the movies, one man came late.","tail":0.4,"sfx":[["click",0.2]]},
+  {"s":"c_cin2","t":"Nobody sat down for three hours.","tail":0.7,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"c_gpa1","t":"But my grandpa has stood at every party for forty years.","tail":0.4},
+  {"s":"c_gpa2","t":"He says his legs like it.","tail":0.6,"sfx":[["boing","e-0.1"]]}],
+ [{"s":"c_see1","t":"Then at my party, I counted. One chair short.","tail":0.5,"sfx":[["heart","e-0.3"]]},
+  {"s":"c_see2","t":"Grandpa slid his chair to a kid I did not know.","tail":0.6,"sfx":[["squeak",1.4]]},
+  {"s":"c_see3","t":"Every party. Forty years. He was always the one without.","tail":0.8,"sfx":[["holy","e-0.3"]]}],
+ [{"s":"c_bday1","t":"So for his birthday, everybody brought two chairs.","tail":0.5,"sfx":[["pop",0.6],["pop",1.0],["pop",1.4]]},
+  {"s":"c_bday2","t":"He sat down for the first time in forty years.","tail":0.8,"sfx":[["thud","e-0.6"],["cheer","e-0.3"]]},
+  {"s":"x_end","t":"Now I carry a spare chair everywhere. Just in case.","tail":2.0,"sfx":[["boing","e+0.2"]]}]
+ ]}
