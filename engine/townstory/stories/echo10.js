@@ -90,7 +90,7 @@ e10_find(q,U,D){const k=sm(U/D),t=.9;lampRoom();
  jar.visible=true;jar.u.core.scale.setScalar(1+sn(U*3)*.2);const u=sm((U-t)/.6);jar.position.set(lp(-1.8,-.2,u),lp(1.15,1.5,u),lp(-1.9,.6,u));jar.scale.setScalar(lp(1.0,1.5,u));
  put(W,.9,.9,{s:.85,f:U>t+.4?'shock':'ask',p:U>t+.4?'gasp':'chin',ry:-.4,react:t+.4});
  cam(lp(.2,0,k),2.0,lp(5.8,5.2,k),-.2,1.6,-.2,56);light(0,0,6)},
-e10_why(q,U,D){const k=sm(U/D),t=.8;lampRoom();jar.visible=true;jar.position.set(.25,.75,1.2);jar.scale.setScalar(1.15);jar.u.core.scale.setScalar(1+sn(U*3)*.2);
+e10_why(q,U,D){const k=sm(U/D),t=.8;lampRoom();jar.visible=true;jar.position.set(.0,.75,1.2);jar.scale.setScalar(1.15);jar.u.core.scale.setScalar(1+sn(U*3)*.2);
  noteWhy.visible=true;noteWhy.position.set(.55,lp(1.0,3.2,sm((U-t)/.5)),.7);noteWhy.scale.setScalar(.75*L.come(t,U));noteWhy.rotation.z=sn(U*1.3)*.04;
  put(G,1.5,.2,{s:.85,f:'joy',p:'up',ry:-.4});put(W,-.9,.6,{s:.85,f:U>t+.8?'joy':'worry',p:U>t+.8?'plead':'idle',ry:.4,react:t+.8});
  cam(lp(-.1,.1,k),2.2,lp(6.6,6.1,k),.2,1.9,.3,56);light(0,0,6)},
