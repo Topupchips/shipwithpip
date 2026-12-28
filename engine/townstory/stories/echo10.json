@@ -1,0 +1,19 @@
+{"id":"echo10","series":"echo","part":10,"title":"She gave up her grandpa's foghorn to bring a whole ferry home","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight it was the last sound her grandpa ever made. Send this to the friend who knew you when you were little.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e10_card","e10_why"],["tense","e10_fog","e10_go"],["groove","e10_home","e10_gma"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e10_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e10_rule","t":"Quiet sounds make small doors. Loud sounds make big ones.","tail":0.6,"sfx":[["pop",0.6],["boing","e-0.5"]]},
+  {"s":"e10_light","t":"Little me wrote, there is one more jar. So I looked.","tail":0.5,"sfx":[["whoosh",0.3]]},
+  {"s":"e10_find","t":"Behind Grandpa's old foghorn. In my wobbly letters.","tail":0.6,"sfx":[["click","e-0.3"],["ding","e-0.1"]]},
+  {"s":"e10_why","t":"I saved it the last night it ever blew.","tail":0.7,"sfx":[["pop","e-0.4"]]}],
+ [{"s":"e10_fog","t":"That night, fog swallowed the sea. The ferry was lost.","tail":0.6,"sfx":[["whoosh",0.4],["rumble","e-0.4"]]},
+  {"s":"e10_radio","t":"I heard the captain on the radio. Goodbye, his voice.","tail":0.7,"sfx":[["whoosh","e-0.7"],["pop","e-0.3"]]},
+  {"s":"e10_deck","t":"Two hundred people. But you can't walk a ferry through a door.","tail":0.6,"sfx":[["pop",0.1],["heart","e-0.3"]]},
+  {"s":"e10_open","t":"Unless the door is big enough. So I opened Grandpa's horn.","tail":0.7,"sfx":[["click","e-1.0"],["holy","e-0.5"]]},
+  {"s":"e10_ring","t":"The loudest sound I ever heard. The biggest door I ever made.","tail":0.6,"sfx":[["rumble",0.3],["ding","e-0.2"]]},
+  {"s":"e10_go","t":"Full speed ahead. Goodbye, Grandpa's horn.","tail":0.8,"sfx":[["whoosh","e-0.9"],["pop","e-0.3"]]}],
+ [{"s":"e10_home","t":"We sailed out right into our harbor. All two hundred, and me.","tail":0.6,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e10_gma","t":"Grandma held up a note. He would have done the same.","tail":0.9,"sfx":[["holy",0.4],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"But on the ferry list, one more name. Wren, age four.","tail":2.0,"sfx":[["click",0.4],["heart","e-0.2"],["rumble","e+0.2"]]}]
+ ]}
