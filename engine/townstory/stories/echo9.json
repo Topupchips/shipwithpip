@@ -1,0 +1,20 @@
+{"id":"echo9","series":"echo","part":9,"title":"She gave up the sound of rain to bring a hundred people home","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight it was rain on her roof. Send this to the grandma who keeps everything.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e9_card","e9_gma"],["tense","e9_tunnel","e9_go"],["groove","e9_home","e9_feel"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e9_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e9_jar","t":"The jar on my step said, from Wren. In wobbly letters.","tail":0.6,"sfx":[["click","e-0.3"]]},
+  {"s":"e9_old","t":"It was my writing. From when I was four.","tail":0.7,"sfx":[["ding","e-0.2"]]},
+  {"s":"e9_gma","t":"Grandma kept it all these years. I can't hear her, so she smiled.","tail":0.7,"sfx":[["pop","e-0.4"]]}],
+ [{"s":"e9_tunnel","t":"That night, snow shut the mountain tunnel. The night train was inside.","tail":0.6,"sfx":[["whoosh",0.5],["rumble","e-0.4"]]},
+  {"s":"e9_train","t":"A hundred people, stuck in the dark, ringing the train bell.","tail":0.6,"sfx":[["ding",0.8],["ding",1.8],["heart","e-0.3"]]},
+  {"s":"e9_step","t":"I heard the bell on the radio. Goodbye, train bells.","tail":0.7,"sfx":[["whoosh","e-0.7"],["pop","e-0.3"]]},
+  {"s":"e9_found","t":"A hundred cold faces. Too many hands to hold.","tail":0.6,"sfx":[["pop",0.1],["heart","e-0.3"]]},
+  {"s":"e9_open","t":"So I opened little me's jar. Rain on our roof.","tail":0.7,"sfx":[["click","e-1.2"],["holy","e-0.6"]]},
+  {"s":"e9_hear","t":"Rain falls everywhere. So all one hundred could hear it.","tail":0.6,"sfx":[["ding","e-0.3"]]},
+  {"s":"e9_go","t":"Everybody, follow the rain. Goodbye, rain.","tail":0.7,"sfx":[["whoosh","e-0.8"],["pop","e-0.3"]]}],
+ [{"s":"e9_home","t":"We came out in my front yard. All one hundred, and me.","tail":0.6,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e9_cost","t":"Next morning, it rained. I could not hear one drop.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e9_feel","t":"Grandma held my hand out in it. I felt every single drop.","tail":0.8,"sfx":[["holy",0.4],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"Under the lid, little me wrote one more line. There is one more jar.","tail":2.0,"sfx":[["click",0.6],["heart","e-0.2"],["rumble","e+0.2"]]}]
+ ]}
