@@ -1,0 +1,21 @@
+{"id":"echo8","series":"echo","part":8,"title":"She gave up her own first laugh to bring fifty singers home","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"Wren can walk into any sound, but each one she uses is gone for her. Tonight it was her own first laugh. Send this to the friend who always makes you laugh.","tags":["storytime","animation","superhero","wholesome","shipwithpip"],
+ "score":[["groove","e8_card","e8_note"],["tense","e8_lake","e8_go"],["groove","e8_home","e8_see"],["tense","x_end","x_end"]],
+ "takes":[
+ [{"s":"e8_card","t":"I'm Wren. I walk into sounds, but each one costs me.","tail":0.5,"sfx":[["ding",0.3],["pop",0.5]]},
+  {"s":"e8_jar","t":"Lark's last jar was locked. It said, for when Wren runs out.","tail":0.6,"sfx":[["click","e-0.3"]]},
+  {"s":"e8_who","t":"Mom and Grandma locked it. No key. Just a note.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"e8_note","t":"Open it only together. Lark put it in my coat.","tail":0.7,"sfx":[["whoosh","e-0.5"]]}],
+ [{"s":"e8_lake","t":"That night, the town choir crossed the frozen lake. Then, a whiteout.","tail":0.6,"sfx":[["whoosh",0.6],["rumble","e-0.4"]]},
+  {"s":"e8_lost","t":"Fifty singers, lost on the ice, singing so they felt brave.","tail":0.6,"sfx":[["heart","e-0.3"]]},
+  {"s":"e8_step","t":"I heard them far away. Goodbye, singing.","tail":0.7,"sfx":[["whoosh","e-0.7"],["pop","e-0.3"]]},
+  {"s":"e8_found","t":"Fifty cold faces. And no sound from home left to use.","tail":0.6,"sfx":[["pop",0.1],["heart","e-0.3"]]},
+  {"s":"e8_hands","t":"Open it only together. So fifty hands lifted one lid.","tail":0.6,"sfx":[["click","e-0.4"],["pop","e-0.2"]]},
+  {"s":"e8_laugh","t":"Inside was my very first laugh. Mom and Grandma saved it.","tail":0.7,"sfx":[["holy",0.3]]},
+  {"s":"e8_go","t":"Everybody hold hands. Goodbye, my laugh.","tail":0.7,"sfx":[["whoosh","e-0.8"],["pop","e-0.3"]]}],
+ [{"s":"e8_home","t":"We came out in my kitchen. All fifty, and me.","tail":0.6,"sfx":[["pop",0.1],["boing",0.3],["cheer",0.8]]},
+  {"s":"e8_cost","t":"Mom said, you are laughing. I could not hear it.","tail":0.8,"sfx":[["heart","e-0.4"]]},
+  {"s":"e8_sing","t":"Next night, fifty singers came to my door, and laughed for me.","tail":0.6,"sfx":[["cheer",0.6]]},
+  {"s":"e8_see","t":"I could not hear one laugh. I saw every single one.","tail":0.8,"sfx":[["holy",0.4],["ding","e-0.2"]]}],
+ [{"s":"x_end","t":"That night, a new jar sat on my step. It said, from Wren.","tail":2.0,"sfx":[["click",0.6],["heart","e-0.2"],["rumble","e+0.2"]]}]
+ ]}
