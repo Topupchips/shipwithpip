@@ -1,0 +1,19 @@
+{"id":"fight1","title":"In this town, every fight must end before dinner","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, every fight must end before dinner. Send this to your brother or sister.","tags":["storytime","animation","wholesome","family","shipwithpip"],
+ "score":[["groove","f_rule","f_bench"],["groove","f_diner","f_years"],["tense","f_ask","f_door"],["groove","f_sorry","x_end"]],
+ "takes":[
+ [{"s":"f_rule","t":"In this town, every fight must end before dinner.","tail":0.5,"sfx":[["ding","e-0.2"]]},
+  {"s":"f_float","t":"If it does not, your dinner floats away.","tail":0.7,"sfx":[["whoosh","e-0.4"]]},
+  {"s":"f_socks","t":"Mom and Dad fought about socks. Made up at five fifty nine.","tail":0.6,"sfx":[["ding","e-0.1"]]},
+  {"s":"f_bench","t":"Our neighbors fought about a fence. Now it is a bench.","tail":0.7,"sfx":[["boing","e-0.1"]]}],
+ [{"s":"f_diner","t":"Except one table at the diner. It is set for two.","tail":0.4,"sfx":[["crickets",0.3]]},
+  {"s":"f_bo","t":"Old Bo eats there alone. His plate always floats away.","tail":0.6,"sfx":[["whoosh","e-0.4"]]},
+  {"s":"f_years","t":"It has floated away every night for twenty years.","tail":0.8,"sfx":[["thud","e-0.2"]]}],
+ [{"s":"f_ask","t":"So I asked him who the other chair was for.","tail":0.4},
+  {"s":"f_bro","t":"His brother. They had a fight, then his brother moved away.","tail":0.7,"sfx":[["heart","e-0.2"]]},
+  {"s":"f_letter","t":"So I found his brother and sent him a letter.","tail":0.5,"sfx":[["pop","e-0.2"]]},
+  {"s":"f_door","t":"Tonight, the diner door opened at five fifty eight.","tail":0.9,"sfx":[["click","e-0.6"]]}],
+ [{"s":"f_sorry","t":"They both said sorry at the same time.","tail":0.6,"sfx":[["holy","e-0.3"]]},
+  {"s":"f_plates","t":"And twenty years of plates came down for dinner.","tail":0.7,"sfx":[["cheer","e-0.2"],["pop","e+0.1"],["pop","e+0.3"]]},
+  {"s":"x_end","t":"Then I ran home and hugged my sister. Just in time.","tail":2.0,"sfx":[["ding","e+0.1"]]}]
+ ]}
