@@ -1,0 +1,18 @@
+{"id":"even1","title":"In this town, you can only step on even numbers","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"In this town, you can only step on even numbers. Grandpa's door is on step fifteen. If I add one new step, how many jumps to the top? Send this to your grandma.","tags":["learnmath","storytime","animation","grandma","shipwithpip"],
+ "score":[["groove","e_rule","e_mayor"],["tense","e_odd","e_night"],["groove","e_shift","x_end"]],
+ "takes":[
+ [{"s":"e_rule","t":"In this town, you can only step on even numbers.","tail":0.4,"sfx":[["boing",0.4],["boing",1.3]]},
+  {"s":"e_count","t":"So we count by twos. Two, four, six, eight.","tail":0.5,"sfx":[["boing",1.4],["boing",1.9],["boing",2.4],["boing",2.9]]}],
+ [{"s":"e_lib","t":"The library has ten steps. That is five jumps.","tail":0.7,"sfx":[["ding","e+0.05"]]},
+  {"s":"e_mayor","t":"The mayor has twenty. Ten jumps. He packs a lunch.","tail":0.9,"sfx":[["pop","e-0.4"]]}],
+ [{"s":"e_gran","t":"But my grandma's door is on step seven.","tail":0.5},
+  {"s":"e_odd","t":"Seven is odd. Nobody can stand at her door.","tail":0.8,"sfx":[["bump","e+0.0"]]},
+  {"s":"e_wave","t":"So for years, she just waved at us from up there.","tail":0.8}],
+ [{"s":"e_night","t":"So one night, I built one new step at the bottom.","tail":0.6,"sfx":[["thud",1.6],["thud",2.1]]},
+  {"s":"e_shift","t":"Now every step moved up one. Seven became eight.","at":0.1,"tail":1.0,"sfx":[["holy","q"]]}],
+ [{"s":"e_climb","t":"Two, four, six, eight. I knocked on her door.","tail":0.7,"sfx":[["boing",0.3],["boing",0.75],["boing",1.2],["boing",1.65],["click","e+0.0"],["click","e+0.25"]]},
+  {"s":"e_cake","t":"She had a cake ready. She baked one every Sunday.","tail":0.9,"sfx":[["heart","e+0.0"]]},
+  {"s":"e_line","t":"Now the whole town comes up on Sundays.","tail":0.7,"sfx":[["cheer",0.3]]}],
+ [{"s":"x_end","t":"Grandpa's door is on step fifteen. If I add one, how many jumps?","tail":2.1,"sfx":[["pop","e+0.3"]]}]
+ ]}
