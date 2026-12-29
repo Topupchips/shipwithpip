@@ -1,0 +1,18 @@
+{"id":"umb1","title":"In this town, umbrellas only work with two people under them","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, umbrellas only work with two people under them. Send this to the friend who always walks your way.","tags":["storytime","animation","wholesome","friendship","shipwithpip"],
+ "score":[["groove","u_rule","u_gran"],["tense","u_jun","u_open"],["groove","u_big","x_end"]],
+ "takes":[
+ [{"s":"u_rule","t":"In this town, umbrellas only work with two people under them.","at":0.2,"tail":0.9,"sfx":[["step","q"],["ding","q+0.4"]]},
+  {"s":"u_strang","t":"So people here are very friendly with strangers.","at":0.1,"tail":0.7,"sfx":[["squeak","q"]]},
+  {"s":"u_mayor","t":"Our mayor once gave a speech all by himself.","tail":0.3,"sfx":[["crickets",0.4]]},
+  {"s":"u_mayor2","t":"It was a very short speech.","tail":0.7,"sfx":[["splash","e-0.2"]]},
+  {"s":"u_gran","t":"My grandma's umbrella fits eleven people.","tail":0.7,"sfx":[["cheer","e-0.3"]]}],
+ [{"s":"u_jun","t":"But Juniper always walks home alone. In the rain.","tail":0.5,"sfx":[["splash",0.6],["splash",1.6]]},
+  {"s":"u_way","t":"Everybody else lives the other way.","tail":0.5},
+  {"s":"u_ask","t":"So today, I asked if I could walk her way.","tail":0.5,"sfx":[["heart","e-0.2"]]},
+  {"s":"u_open","t":"She smiled. Then she opened her umbrella.","at":0.15,"tail":1.0,"sfx":[["whoosh","q"],["boing","q+0.2"]]}],
+ [{"s":"u_big","t":"It was big enough for our whole class.","tail":0.6,"sfx":[["cheer","e-0.3"]]},
+  {"s":"u_every","t":"She carried it every day, in case somebody asked.","tail":0.8,"sfx":[["holy","e-0.3"]]},
+  {"s":"u_walk","t":"Now our whole class walks her way.","tail":0.6,"sfx":[["step",0.3],["step",0.7],["step",1.1]]},
+  {"s":"x_end","t":"My house is the other way. I walk back wet.","tail":2.0,"sfx":[["splash","e+0.2"]]}]
+ ]}
