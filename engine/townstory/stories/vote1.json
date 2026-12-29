@@ -1,0 +1,18 @@
+{"id":"vote1","title":"In this town, dogs vote and people do not","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, dogs vote and people do not. Old Biscuit never voted, until this year. Send this to someone who loves an old dog.","tags":["storytime","animation","wholesome","dogs","shipwithpip"],
+ "score":[["groove","v_rule","v_mayor"],["groove","v_old1","v_old2"],["tense","v_tie","v_walk"],["groove","v_cast","x_end"]],
+ "takes":[
+ [{"s":"v_rule","t":"In this town, dogs vote. People do not.","tail":0.5,"sfx":[["bark","e-0.2"]]},
+  {"s":"v_park","t":"The dogs voted for more parks. We have forty.","tail":0.6,"sfx":[["pop",0.9],["pop",1.2],["pop",1.5]]},
+  {"s":"v_bath","t":"Bath day has been voted out nine years in a row.","tail":0.6,"sfx":[["splash","e-0.2"]]},
+  {"s":"v_mayor","t":"Our mayor is a very good boy.","tail":0.7,"sfx":[["bark","e-0.1"],["cheer","e+0.1"]]}],
+ [{"s":"v_old1","t":"Every dog votes. Except old Biscuit, next door.","tail":0.4},
+  {"s":"v_old2","t":"He just sits by his gate and watches the school.","tail":0.6,"sfx":[["crickets","e-0.3"]]}],
+ [{"s":"v_ask","t":"This year, the big vote was treats, or a new playground.","tail":0.5,"sfx":[["ding",0.2]]},
+  {"s":"v_tie","t":"Fifty to fifty. One vote left.","tail":0.7,"sfx":[["heart","e-0.4"]]},
+  {"s":"v_walk","t":"Then Biscuit got up. Slowly.","tail":0.8,"sfx":[["step",0.9],["step",1.5]]}],
+ [{"s":"v_cast","t":"He voted for the playground.","tail":0.6,"sfx":[["click","e-0.3"],["cheer","e+0.1"]]},
+  {"s":"v_why","t":"A whole year with no treats. For kids who were not even his.","tail":0.8,"sfx":[["holy","e-0.3"]]},
+  {"s":"v_slide","t":"On opening day, the first one down the slide was Biscuit.","tail":0.7,"sfx":[["whoosh",1.6],["cheer","e-0.1"]]},
+  {"s":"x_end","t":"Now I save him half my sandwich. Every single day.","tail":2.0,"sfx":[["bark","e+0.2"]]}]
+ ]}
