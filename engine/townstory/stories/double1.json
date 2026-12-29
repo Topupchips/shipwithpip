@@ -1,0 +1,18 @@
+{"id":"double1","title":"In this town, everything doubles at midnight","voice":"af_heart","speed":1.05,"song":true,
+ "caption":"In this town, everything doubles at midnight. If you leave out one cookie tonight, how many are there after ten nights? Send this to your grandpa.","tags":["learnmath","storytime","animation","grandpa","shipwithpip"],
+ "score":[["groove","m_rule","m_sock"],["tense","m_pa","m_note"],["groove","m_two","x_end"]],
+ "takes":[
+ [{"s":"m_rule","t":"In this town, everything doubles at midnight.","tail":0.6,"sfx":[["ding","e-0.4"],["pop","e-0.1"]]},
+  {"s":"m_one","t":"Leave one cookie out. In the morning, there are two.","tail":0.6,"sfx":[["pop","e-0.2"]]},
+  {"s":"m_four","t":"Two cookies become four. Two and two is four.","tail":0.7,"sfx":[["pop","e-0.3"],["pop","e-0.1"]]},
+  {"s":"m_eight","t":"Four become eight. Four and four is eight.","tail":0.7,"sfx":[["pop","e-0.4"],["pop","e-0.2"],["pop","e-0.0"]]},
+  {"s":"m_sock","t":"So nobody here ever leaves a sock on the floor.","tail":0.7,"sfx":[["boing","e-0.1"]]}],
+ [{"s":"m_pa","t":"My grandpa lives alone. Nobody writes to him anymore.","tail":0.6,"sfx":[["crickets","e-0.3"]]},
+  {"s":"m_note","t":"So I left one note on his step. It said, you are great.","tail":0.6,"sfx":[["click",0.4]]}],
+ [{"s":"m_two","t":"The next morning, two notes. Then four. Then eight.","tail":0.6,"sfx":[["pop","e-0.6"],["pop","e-0.3"],["pop","e-0.0"]]},
+  {"s":"m_keep","t":"He left them all out, every single night.","tail":0.5},
+  {"s":"m_128","t":"After seven nights, he had one hundred twenty eight notes.","tail":0.7,"sfx":[["ding","e-0.1"]]},
+  {"s":"m_share","t":"So he gave one to every house on our street.","tail":0.6,"sfx":[["cheer","e-0.2"]]},
+  {"s":"m_back","t":"The last one came to my door. In his writing.","tail":0.9,"sfx":[["holy","e-0.3"]]},
+  {"s":"x_end","t":"So if you leave out one cookie, how many after ten nights?","tail":2.0,"sfx":[["pop","e+0.3"]]}]
+ ]}
