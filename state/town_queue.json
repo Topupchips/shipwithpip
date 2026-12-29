@@ -96,11 +96,15 @@
  "index": 90,
  "ideas": [
   "In this town, you must give one thing away before you can buy anything. Send to: the friend who always shares",
-  "In this town, the last person awake has to turn off the moon. Send to: the night owl",
   "In this town, nobody is allowed to run, except one kid, one day a year. Send to: your little brother",
   "In this town, you must finish every fight before dinner (one table has been set for twenty years). Send to: brother or sister",
   "Two parts: In this town, your name changes every morning (Part 2: one person kept theirs)",
-  "LEARN: In this town, every shadow points to the sun's opposite side, and you tell time by it (a kid learns noon has the shortest shadow). Send to: the friend who is always late"
+  "LEARN: In this town, every shadow points to the sun's opposite side, and you tell time by it (a kid learns noon has the shortest shadow). Send to: the friend who is always late",
+  "In this town, every shop closes the moment someone says please (one baker never closes). Send to: the friend with good manners",
+  "In this town, you can only use each word once in your life (a grandpa saved one word for sixty years). Send to: your grandpa",
+  "LEARN: In this town, everything doubles at midnight (one cookie becomes two, then four, then eight; a kid learns doubling). Send to: the friend who loves cookies",
+  "In this town, your umbrella only works if someone else is under it. Send to: your best friend",
+  "LEARN: In this town, sound is not allowed to travel faster than walking (thunder arrives hours late; a kid learns light beats sound). Send to: the friend scared of storms"
  ],
  "claims": {
   "moonoff1": "2026-12-29T00:09:37.143791"
