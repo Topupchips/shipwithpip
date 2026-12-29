@@ -1,0 +1,19 @@
+{"id":"whisper1","title":"In this town, nobody is allowed to whisper","voice":"af_heart","speed":1.1,"song":true,
+ "caption":"In this town, nobody is allowed to whisper. So nobody ever had a surprise party. Send this to the friend who can never keep a secret.","tags":["storytime","animation","wholesome","surprise","shipwithpip"],
+ "score":[["groove","w_rule","w_party"],["groove","w_lib1","w_lib2"],["tense","w_note","w_dark"],["groove","w_lights","x_end"]],
+ "takes":[
+ [{"s":"w_rule","t":"In this town, nobody is allowed to whisper.","tail":0.5,"sfx":[["boing","e-0.2"]]},
+  {"s":"w_sec","t":"Secrets are told with a megaphone.","tail":0.6,"sfx":[["whoosh",0.9]]},
+  {"s":"w_bed","t":"Bedtime stories are very, very loud.","tail":0.6,"sfx":[["thud","e-0.2"]]},
+  {"s":"w_party","t":"And nobody here has ever had a surprise party.","tail":0.8,"sfx":[["crickets","e-0.3"]]}],
+ [{"s":"w_lib1","t":"Except our librarian. She has not said one word in thirty years.","tail":0.4},
+  {"s":"w_lib2","t":"People think she is just grumpy.","tail":0.6,"sfx":[["bump","e-0.1"]]}],
+ [{"s":"w_note","t":"Then a note came to every house.","tail":0.5,"sfx":[["pop",0.6]]},
+  {"s":"w_hold","t":"Nobody could talk about it. You cannot whisper here.","tail":0.6,"sfx":[["squeak","e-0.3"]]},
+  {"s":"w_dark","t":"At six, the whole town came. The library was dark.","tail":0.7,"sfx":[["heart","e-0.4"]]}],
+ [{"s":"w_lights","t":"Then the lights came on.","tail":0.6,"sfx":[["click",0.1],["cheer","e-0.1"]]},
+  {"s":"w_first","t":"Our first surprise party ever. For all of us.","tail":0.6,"sfx":[["pop",0.4],["pop",0.8]]},
+  {"s":"w_ada","t":"She stopped talking thirty years ago, so she could never spill it.","tail":0.7,"sfx":[["holy","e-0.3"]]},
+  {"s":"w_word","t":"Then she whispered her first word. And nobody said a thing.","tail":0.9},
+  {"s":"x_end","t":"Now I keep secrets too. I just write them very big.","tail":2.0,"sfx":[["boing","e+0.2"]]}]
+ ]}
