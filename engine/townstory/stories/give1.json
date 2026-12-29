@@ -1,0 +1,18 @@
+{"id":"give1","title":"In this town, you must give something away before you buy anything","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, you must give something away before you buy anything. Send this to the friend who always shares.","tags":["storytime","animation","wholesome","kindness","shipwithpip"],
+ "score":[["groove","g_rule","g_junk"],["groove","g_moss","g_gift"],["tense","g_night","g_him"],["groove","g_why","x_end"]],
+ "takes":[
+ [{"s":"g_rule","t":"In this town, you must give something away before you buy anything.","tail":0.5,"sfx":[["ding","e-0.3"]]},
+  {"s":"g_pup","t":"My sister wanted a new bike. So she gave away me.","tail":0.7,"sfx":[["boing","e-0.1"]]},
+  {"s":"g_sock","t":"Mom bought me back the next day. For one sock.","tail":0.7,"sfx":[["pop","e-0.2"]]},
+  {"s":"g_junk","t":"So everybody here keeps lots of old stuff. Just in case.","tail":0.6,"sfx":[["thud","e-0.1"]]}],
+ [{"s":"g_moss","t":"Except old Mister Moss. His house is empty.","tail":0.4,"sfx":[["crickets",0.3]]},
+  {"s":"g_poor","t":"He never buys a thing. People say he is poor.","tail":0.5},
+  {"s":"g_gift","t":"But every morning, there is a gift on every doorstep.","tail":0.6,"sfx":[["pop","e-0.2"]]}],
+ [{"s":"g_night","t":"One night, I stayed up to see who.","tail":0.5,"sfx":[["heart","e-0.2"]]},
+  {"s":"g_him","t":"It was Mister Moss. With the last thing he had.","tail":0.8,"sfx":[["holy","e-0.3"]]}],
+ [{"s":"g_why","t":"He gave it all away, so everyone could always buy bread.","tail":0.6},
+  {"s":"g_town","t":"So this morning, the whole town lined up at his door.","tail":0.6,"sfx":[["cheer","e-0.2"]]},
+  {"s":"g_full","t":"Now his house is full again.","tail":0.6,"sfx":[["pop",0.3],["pop",0.6]]},
+  {"s":"x_end","t":"I gave him my kite. Mom says I am worth two socks now.","tail":2.0,"sfx":[["boing","e+0.2"]]}]
+ ]}
