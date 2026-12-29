@@ -88,7 +88,7 @@ f_door(q,U,D){dinerSet();ceil(30,1);L.dim(.55);L.lamp.position.set(0,3.4,1);L.la
  const c=sm(U/D);cam(lp(-.3,-.4,c),2.5,lp(8.6,8.0,c),-.5,1.8,-1.4,56);light(0,-1,9)},
 f_sorry(q,U,D){dinerSet();ceil(30,1);
  put(BO,.75,-.2,{ry:-.7,f:'joy',p:'plead',lean:.1});put(JO,-.75,-.2,{ry:.7,f:'joy',p:'plead',lean:.1});
- say('SORRY!',.85,3.3,-.2,.5,.7);say('SORRY!',-.85,3.3,-.2,.5,.7);
+ say('SORRY!',0,3.4,-.2,.5,.75);
  const c=sm(U/D);cam(0,2.3,lp(6.4,5.8,c),0,2.0,-.2);light(0,0,6)},
 f_plates(q,U,D){dinerSet();
  for(let i=0;i<30;i++){const d=.2+i*.06,f=Math.min(1,Math.max(0,(U-d)/.55)),e=f*f,r=Math.floor(i/10),c=i%10;
