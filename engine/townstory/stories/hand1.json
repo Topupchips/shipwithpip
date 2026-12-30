@@ -1,0 +1,19 @@
+{"id":"hand1","title":"In this town, each hand can only hold one thing","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, each hand can only hold one thing. My big sister always kept one hand empty. Send this to your brother or sister.","tags":["storytime","animation","wholesome","siblings","shipwithpip"],
+ "score":[["groove","hd_rule","hd_walk"],["groove","hd_all","hd_ask"],["tense","hd_lost","hd_one"],["groove","hd_why","x_end"]],
+ "takes":[
+ [{"s":"hd_rule","t":"In this town, each hand can only hold one thing.","tail":0.6,"sfx":[["boing","e-0.3"]]},
+  {"s":"hd_mom","t":"My mom bought twelve eggs.","tail":0.4,"sfx":[["pop","e-0.2"]]},
+  {"s":"hd_eggs","t":"She went back to the store six times.","tail":0.6,"sfx":[["step","e-0.4"],["step","e-0.1"]]},
+  {"s":"hd_dad","t":"My dad dropped a puzzle at the store. A thousand pieces.","tail":0.5,"sfx":[["thud","e-0.3"]]},
+  {"s":"hd_walk","t":"He is still walking home.","tail":0.7,"sfx":[["crickets","e-0.2"]]}],
+ [{"s":"hd_all","t":"So everybody here always has two full hands.","tail":0.5,"sfx":[["cheer","e-0.3"]]},
+  {"s":"hd_juno","t":"Except my big sister, Juno. Her left hand is always empty.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"hd_drop","t":"So she makes twice as many trips for everything.","tail":0.6,"sfx":[["step","e-0.4"],["step","e-0.1"]]},
+  {"s":"hd_ask","t":"I asked her why. She just said, you will see.","tail":0.6,"sfx":[["pop","e-0.3"]]}],
+ [{"s":"hd_lost","t":"Then on my first day of school, I got lost.","tail":0.5,"sfx":[["heart","e-0.2"]]},
+  {"s":"hd_hands","t":"Every hand around me was full.","tail":0.4},
+  {"s":"hd_one","t":"Except one.","tail":1.0,"sfx":[["holy","e-0.1"]]}],
+ [{"s":"hd_why","t":"She kept it empty for me. Every day since I was born.","tail":0.7},
+  {"s":"x_end","t":"Now I carry her books. And she still holds my hand.","tail":2.0,"sfx":[["ding","e+0.1"]]}]
+ ]}
