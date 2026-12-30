@@ -1,0 +1,19 @@
+{"id":"warm1","title":"In this town, your house is as warm as the nicest thing said in it","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, your house is as warm as the nicest thing said in it today. Send this to your grandpa.","tags":["storytime","animation","wholesome","grandpa","shipwithpip"],
+ "score":[["groove","w_rule","w_ice"],["groove","w_town","w_warm"],["tense","w_early","w_him"],["groove","w_why","x_end"]],
+ "takes":[
+ [{"s":"w_rule","t":"In this town, your house is as warm as the nicest thing said in it.","tail":0.5,"sfx":[["ding","e-0.2"]]},
+  {"s":"w_dad","t":"My dad told my mom she looks great today.","tail":0.6,"sfx":[["slideup","e-0.3"]]},
+  {"s":"w_melt","t":"Our ice cream melted before we sat down.","tail":0.6,"sfx":[["splash","e-0.3"]]},
+  {"s":"w_sis","t":"Then my sister said my singing is bad.","tail":0.6,"sfx":[["whoosh","e-0.3"]]},
+  {"s":"w_ice","t":"Mom had to shovel the kitchen.","tail":0.6,"sfx":[["thud","e-0.1"]]}],
+ [{"s":"w_town","t":"So everybody here is very, very nice.","tail":0.5,"sfx":[["cheer","e-0.3"]]},
+  {"s":"w_fen","t":"Except at Grandpa Fen's house. He lives alone.","tail":0.5,"sfx":[["crickets",0.3]]},
+  {"s":"w_snow","t":"Nobody is there to say nice things. So it snows inside.","tail":0.6},
+  {"s":"w_warm","t":"But every morning, our house is warm before we wake up.","tail":0.6,"sfx":[["ding","e-0.2"]]}],
+ [{"s":"w_early","t":"So one morning, I got up really early.","tail":0.5,"sfx":[["heart","e-0.2"]]},
+  {"s":"w_him","t":"It was Grandpa Fen, saying nice things to our empty kitchen.","tail":0.9,"sfx":[["holy","e-0.3"]]}],
+ [{"s":"w_why","t":"He walked through the snow every morning to keep us warm.","tail":0.6},
+  {"s":"w_dinner","t":"So now we eat dinner at his house every night.","tail":0.6,"sfx":[["cheer","e-0.3"]]},
+  {"s":"x_end","t":"I told him he is the best grandpa. Now his snowman needs sunglasses.","tail":2.0,"sfx":[["boing","e+0.1"]]}]
+ ]}
