@@ -1,0 +1,19 @@
+{"id":"ott1","title":"In this town, you can never open a door for yourself","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, you can never open a door for yourself. Send this to your grandpa.","tags":["storytime","animation","wholesome","grandpa","shipwithpip"],
+ "score":[["groove","o_rule","o_fridge2"],["groove","o_town","o_count"],["tense","o_real","o_walk"],["groove","o_open","x_end"]],
+ "takes":[
+ [{"s":"o_rule","t":"In this town, you can never open a door for yourself.","tail":0.9,"sfx":[["click","e+0.3"],["ding","e+0.5"]]},
+  {"s":"o_sis","t":"My sister slammed her door and yelled, go away.","tail":0.6,"sfx":[["thud","e+0.05"]]},
+  {"s":"o_sis2","t":"Ten minutes later, she needed the bathroom.","tail":0.8,"sfx":[["squeak","e-0.2"]]},
+  {"s":"o_fridge","t":"Even the fridge counts as a door.","tail":0.6,"sfx":[["bump","e-0.4"],["bump","e-0.1"]]},
+  {"s":"o_fridge2","t":"So Dad has to say please for every snack.","tail":0.6,"sfx":[["ding","e-0.1"]]}],
+ [{"s":"o_town","t":"So here, everybody is very nice to everybody.","tail":0.5,"sfx":[["cheer","e-0.3"]]},
+  {"s":"o_ott","t":"Except Mister Ott. He lives alone, so nobody opens his door.","tail":0.5,"sfx":[["crickets",0.3]]},
+  {"s":"o_ott2","t":"Every night, he just waits on his porch.","tail":0.6},
+  {"s":"o_school","t":"But every morning, he is the first one at our school.","tail":0.5,"sfx":[["click",0.4]]},
+  {"s":"o_count","t":"He opens the door for all four hundred of us.","tail":0.6,"sfx":[["step",0.5],["step",1.0],["step",1.5]]}],
+ [{"s":"o_real","t":"And nobody ever opened one for him.","tail":1.0,"sfx":[["heart","e+0.1"]]},
+  {"s":"o_walk","t":"So last night, the whole school walked to his house.","tail":0.5,"sfx":[["step",0.3],["step",0.8],["step",1.3],["step",1.8]]}],
+ [{"s":"o_open","t":"And I opened his door.","tail":1.4,"sfx":[["click","e-0.2"],["holy","e+0.1"],["cheer","e+0.6"]]},
+  {"s":"x_end","t":"Now there is a line to open it. My turn is in March.","tail":2.0,"sfx":[["boing","e+0.1"]]}]
+ ]}
