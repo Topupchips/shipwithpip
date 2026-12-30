@@ -1,7 +1,7 @@
 /* In this town, you can never open a door for yourself.
    Kid pulls his own door, nothing; the mail carrier opens it with one finger. Sister slams her door, ten minutes later needs the bathroom.
    Even the fridge is a door, so Dad says please for every snack. So everybody is nice to everybody.
-   Except Mister Ott: he lives alone, nobody opens his door, every night he waits on his porch.
+   Except Mister Bell: he lives alone, nobody opens his door, every night he waits on his porch.
    But every morning he is first at our school and opens the door for all four hundred of us. Nobody ever opened one for him.
    So last night the whole school walked to his house, and I opened his door.
    Payoff: now there is a line to open it, my turn is in March. */
@@ -107,12 +107,12 @@ o_open(q,U,D){const t=.9;night(.38);at(ottH,0,0,-.6);openD(ottH,sm((U-t)*3));at(
  L.lamp.position.set(0,2.0,-.2);L.lamp.intensity=U>t?lp(3,10,sm((U-t)*2)):3;
  put(K,.95,-.05,{s:.82,ry:-1.0,f:'joy',p:U<t+.3?'point':'up'});
  put(OT,-1.35,.15,{ry:.35,f:U>t+.3?'joy':'shock',p:U>t+.3?'up':'gasp',react:t+.3});
- [P.a,P.b,P.c,P.d].forEach((p,i)=>put(p,-1.7+i*1.3+(i>1?1.0:0),1.6+(i%2)*.4,{s:.8,ry:PI,f:'joy',p:U>t+.6?'up':'idle',jump:U>t+.6?ab(sn(U*8+i))*.15:0}));
+ [P.a,P.b,P.c,P.d].forEach((p,i)=>put(p,[-2.9,-2.2,2.3,3.0][i],.9+(i%2)*.5,{s:.8,ry:PI,f:'joy',p:U>t+.6?'up':'idle',jump:U>t+.6?ab(sn(U*8+i))*.15:0}));
  const c=sm(U/D);cam(lp(.2,0,c),2.6,lp(7.4,6.8,c),0,1.6,-.6);light(0,0,8)},
 x_end(q,U,D){extras(0);at(ottH,0,0,-.6);openD(ottH,1);at(porch,0,0,-.2);
  put(OT,-1.0,.0,{ry:.25,f:'joy',p:'wave'});
  const line=[P.mail,P.a,P.teacher,P.b,P.mayor,P.c,P.d,P.e];
  line.forEach((p,i)=>put(p,.5+i*.95,.9+i*.55,{s:p===P.mail||p===P.teacher||p===P.mayor?1:.8,ry:-1.0,f:'happy'}));
  const t=D-2.0-.06-1.1;put(K,1.6,3.1,{s:.82,ry:-.2,f:U>t?'shock':'happy',p:U>t?'gasp':'idle',react:t});at(ticket,1.6,lp(1.35,1.35,1),3.55);ticket.visible=U>t-.4;
- const c=sm(U/D);cam(lp(1.0,.8,c),3.6,lp(10.4,9.8,c),1.4,1.2,.8,48);light(1.5,1.5,10)},
+ const c=sm(U/D);cam(lp(.6,.4,c),3.6,lp(10.8,10.2,c),.7,1.2,.6,50);light(1.5,1.5,10)},
 }}

@@ -8,7 +8,7 @@
   {"s":"o_fridge","t":"Even the fridge counts as a door.","tail":0.6,"sfx":[["bump","e-0.4"],["bump","e-0.1"]]},
   {"s":"o_fridge2","t":"So Dad has to say please for every snack.","tail":0.6,"sfx":[["ding","e-0.1"]]}],
  [{"s":"o_town","t":"So here, everybody is very nice to everybody.","tail":0.5,"sfx":[["cheer","e-0.3"]]},
-  {"s":"o_ott","t":"Except Mister Ott. He lives alone, so nobody opens his door.","tail":0.5,"sfx":[["crickets",0.3]]},
+  {"s":"o_ott","t":"Except Mister Bell. He lives alone, so nobody opens his door.","tail":0.5,"sfx":[["crickets",0.3]]},
   {"s":"o_ott2","t":"Every night, he just waits on his porch.","tail":0.6},
   {"s":"o_school","t":"But every morning, he is the first one at our school.","tail":0.5,"sfx":[["click",0.4]]},
   {"s":"o_count","t":"He opens the door for all four hundred of us.","tail":0.6,"sfx":[["step",0.5],["step",1.0],["step",1.5]]}],
