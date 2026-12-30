@@ -67,8 +67,8 @@ hd_juno(q,U,D){extras(0);const t=1.9;put(JU,0,.2,{f:'happy',p:'idle',ry:lp(.2,0,
  const c=sm(U/D);cam(lp(.2,0,c),2.1,lp(6.4,5.2,c),0,1.7,0);light(0,0,6)},
 hd_drop(q,U,D){L.indoor();kit.visible=true;at(table,1.0,0,-1.4);at(books,1.0,0,-1.4,1);books.children.forEach((m,i)=>m.visible=i<9-Math.floor(U*1.6));
  const ph=(U*.9)%2,x=ph<1?lp(.6,-2.2,sm(ph)):lp(-2.2,.6,sm(ph-1));put(JU,x,-.4,{ry:ph<1?-PI/2:PI/2,walk:5,f:'worry',p:'idle'});lift(JU,'RA',.6);if(ph<1)hand(JU,'RA','book');
- put(K,1.9,.7,{s:.82,ry:-.4,f:'ask',p:'idle'});lift(K,'RA',.6);lift(K,'LA',.6);hand(K,'RA','book');hand(K,'LA','book');
- const c=sm(U/D);cam(lp(-.2,.2,c),2.4,lp(7.4,6.8,c),0,1.8,-.8);light(0,-1,7)},
+
+ const c=sm(U/D);cam(lp(-.6,-.4,c),2.4,lp(7.6,7.0,c),-.5,1.8,-.8);light(0,-1,8)},
 hd_ask(q,U,D){extras(0);const t=1.3;put(K,-.7,.4,{s:.82,ry:.45,f:'ask',p:'shrug',talk:U<t});
  put(JU,.7,0,{ry:-.4,f:'smug',p:'idle',talk:U>t+.2&&U<D-.6,react:t});lift(JU,'RA',.6);hand(JU,'RA','book');
  say('WHY?',-.7,2.2,.4,.1,.85,t);say('YOU WILL SEE.',.7,2.75,0,t+.3,.72);
@@ -76,9 +76,9 @@ hd_ask(q,U,D){extras(0);const t=1.3;put(K,-.7,.4,{s:.82,ry:.45,f:'ask',p:'shrug'
 hd_lost(q,U,D){extras(0);at(sch,0,4.2,-6);busy.forEach((p,i)=>{const a=i*.63+U*.25,r=1.5+(i%3)*.5;put(p,Math.cos(a)*r,sn(a)*r*.7,{ry:-a+PI/2,walk:4,f:'flat',p:'idle'});full(p,i)});
  put(K,0,.1,{s:.72,f:'worry',p:'idle',look:sn(U*3)});
  const c=sm(U/D);cam(0,lp(6.0,5.0,c),lp(6.0,5.0,c),0,.8,0,52);light(0,0,8)},
-hd_hands(q,U,D){extras(0);busy.slice(0,6).forEach((p,i)=>{const a=i*1.05+U*.2;put(p,Math.cos(a)*1.6,sn(a)*1.2-.4,{ry:-a-PI/2,f:'flat',p:'idle'});lift(p,'RA',.5);lift(p,'LA',.5);full(p,i)});
+hd_hands(q,U,D){extras(0);busy.slice(0,6).forEach((p,i)=>{const a=PI+.25+i*.52+U*.1;put(p,Math.cos(a)*1.9,sn(a)*1.3-.2,{ry:-a-PI/2,f:'flat',p:'idle'});lift(p,'RA',.5);lift(p,'LA',.5);full(p,i)});
  put(K,0,.4,{s:.72,f:'worry',p:'gasp',nod:-.4});
- const c=sm(U/D);cam(lp(-.3,.3,c),1.0,lp(4.2,3.8,c),0,2.1,-.4,60);light(0,0,6)},
+ const c=sm(U/D);cam(lp(-.3,.3,c),2.4,lp(5.4,4.8,c),0,1.4,-.6,58);light(0,0,6)},
 hd_one(q,U,D){extras(0);L.dim(.8);[P.a,P.c,P.x1,P.x2].forEach((p,i)=>{put(p,(i<2?-1:1)*(1.5+(i%2)*.6),-1.2-(i%2)*.6,{ry:(i<2?.3:-.3),f:'flat',p:'idle'});full(p,i)});
  const k=sm((U-.2)/.8);put(JU,0,-.7,{f:'joy',p:'idle',lean:.12*k});lift(JU,'RA',.6);hand(JU,'RA','book');JU.u.LA.rotation.set(-1.25*k,0,-.15*k);JU.u.LA.e.rotation.set(-.2*k,0,0);
  L.lamp.position.set(0,3.5,1.5);L.lamp.intensity=8;

@@ -8,7 +8,7 @@
   {"s":"hd_dad","t":"My dad dropped a puzzle at the store. A thousand pieces.","tail":0.5,"sfx":[["thud","e-0.3"]]},
   {"s":"hd_walk","t":"He is still walking home.","tail":0.7,"sfx":[["crickets","e-0.2"]]}],
  [{"s":"hd_all","t":"So everybody here always has two full hands.","tail":0.5,"sfx":[["cheer","e-0.3"]]},
-  {"s":"hd_juno","t":"Except my big sister, Juno. Her left hand is always empty.","tail":0.6,"sfx":[["ding","e-0.2"]]},
+  {"s":"hd_juno","t":"Except my big sister, Juno. One of her hands is always empty.","tail":0.6,"sfx":[["ding","e-0.2"]]},
   {"s":"hd_drop","t":"So she makes twice as many trips for everything.","tail":0.6,"sfx":[["step","e-0.4"],["step","e-0.1"]]},
   {"s":"hd_ask","t":"I asked her why. She just said, you will see.","tail":0.6,"sfx":[["pop","e-0.3"]]}],
  [{"s":"hd_lost","t":"Then on my first day of school, I got lost.","tail":0.5,"sfx":[["heart","e-0.2"]]},
