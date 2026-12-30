@@ -1,0 +1,16 @@
+{"id":"cheer1","title":"In this town, your bike only moves if someone cheers for you","voice":"af_heart","speed":1.08,"song":true,
+ "caption":"In this town, your bike only moves if someone cheers for you. Send this to your biggest fan.","tags":["storytime","animation","wholesome","funny","shipwithpip"],
+ "score":[["groove","b_rule","b_lib"],["groove","b_benny","b_hill"],["tense","b_top","b_who"],["groove","b_all","x_end"]],
+ "takes":[
+ [{"s":"b_rule","t":"In this town, your bike only moves if someone cheers for you.","tail":0.5,"sfx":[["whoosh","e-0.4"]]},
+  {"s":"b_mail","t":"So the mailman brings his whole family to work.","tail":0.6,"sfx":[["cheer","e-0.4"]]},
+  {"s":"b_lib","t":"And nobody gets anywhere near the library.","tail":0.7,"sfx":[["crickets","e-0.3"]]}],
+ [{"s":"b_benny","t":"Then there is Benny. Benny cheers for everybody.","tail":0.5,"sfx":[["whoosh","e-0.5"],["whoosh","e-0.1"]]},
+  {"s":"b_alone","t":"But nobody ever cheers for Benny.","tail":0.7,"sfx":[["crickets",0.2]]},
+  {"s":"b_hill","t":"So every day, he walks his bike up the big hill.","tail":0.5,"sfx":[["step","e-0.4"],["step","e-0.1"]]}],
+ [{"s":"b_top","t":"Then one day, his bike flew up the hill by itself.","tail":0.6,"sfx":[["whoosh","e-0.5"]]},
+  {"s":"b_who","t":"So I looked behind him.","tail":0.8,"sfx":[["heart","e-0.1"]]}],
+ [{"s":"b_all","t":"It was every kid he ever cheered for.","tail":0.8,"sfx":[["cheer","e-0.3"],["holy","e+0.1"]]},
+  {"s":"b_joy","t":"Benny said it was the best day of his life.","tail":0.6},
+  {"s":"x_end","t":"Then Benny cheered for me. I am still looking for my bike.","tail":2.0,"sfx":[["whoosh",1.0],["boing","e+0.1"]]}]
+ ]}
