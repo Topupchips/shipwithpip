@@ -1,0 +1,19 @@
+{"id":"three1","title":"In this town, you can only buy things in threes","voice":"af_heart","speed":1.04,"song":true,
+ "caption":"In this town, you can only buy things in threes. Old Gus buys three apples every day. How many is that in one week? Send this to the friend learning times tables.","tags":["learnmath","timestables","storytime","animation","shipwithpip"],
+ "score":[["groove","t_rule","t_four"],["groove","t_bo","t_buys"],["tense","t_where","t_door"],["groove","t_next","t_end"]],
+ "takes":[
+ [{"s":"t_rule","t":"In this town, you can only buy things in threes.","tail":0.7,"sfx":[["pop","e-0.6"],["pop","e-0.35"],["pop","e-0.1"],["boing","e+0.2"]]},
+  {"s":"t_dad","t":"My dad needed one new shoe. He came home with three.","tail":0.8,"sfx":[["thud","e-0.5"],["thud","e-0.25"],["thud","e+0.0"]]}],
+ [{"s":"t_one","t":"One bag is three apples.","tail":0.6,"sfx":[["ding","e+0.05"]]},
+  {"s":"t_two","t":"Two bags. Three plus three is six.","tail":0.7,"sfx":[["pop",0.6],["ding","e+0.05"]]},
+  {"s":"t_four","t":"Four bags. Four times three is twelve.","tail":0.8,"sfx":[["pop",0.4],["pop",0.6],["ding","e+0.05"],["cheer","e+0.15"]]}],
+ [{"s":"t_bo","t":"But old Gus lives all alone.","tail":0.5,"sfx":[["crickets","e-0.3"]]},
+  {"s":"t_need","t":"He only eats one apple a day.","tail":0.5,"sfx":[["click","e+0.0"]]},
+  {"s":"t_buys","t":"Still, every morning, he buys three.","tail":0.6,"sfx":[["pop","e-0.4"],["pop","e-0.2"],["pop","e+0.0"]]}],
+ [{"s":"t_where","t":"So where do the other two go?","tail":0.7},
+  {"s":"t_early","t":"One morning, I woke up very early.","tail":0.4},
+  {"s":"t_door","t":"Old Gus was at my door, leaving an apple.","tail":0.8,"sfx":[["step",0.3],["step",0.7],["pop","e-0.4"]]}],
+ [{"s":"t_next","t":"And one more for the girl next door.","tail":0.9,"sfx":[["step",0.2],["step",0.6],["pop","e-0.3"],["ding","e+0.2"]]},
+  {"s":"t_never","t":"He has done it for years. He never told anyone.","tail":0.9,"sfx":[["heart","e-0.2"]]},
+  {"s":"t_end","t":"Gus buys three apples a day. How many in one week?","tail":2.0,"sfx":[["pop","e+0.3"]]}]
+ ]}
